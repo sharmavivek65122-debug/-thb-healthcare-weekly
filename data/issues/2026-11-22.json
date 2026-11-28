@@ -4,17 +4,16 @@
   "rangeLabel": "Nov 22 - Nov 28, 2026",
   "startDate": "2026-11-21T18:30:00.000Z",
   "endDate": "2026-11-27T18:30:00.000Z",
-  "status": "live",
-  "updatedAt": "2026-11-28T13:26:18.643Z",
+  "status": "published",
+  "updatedAt": "2026-11-28T21:12:55.926Z",
   "coverage": {
-    "pharma": 41,
-    "providers": 13,
-    "diagnostics": 5,
+    "pharma": 43,
+    "providers": 11,
+    "diagnostics": 4,
     "healthtech": 0
   },
   "sourcesUsed": [
     "ET Healthworld",
-    "ET Healthworld Diagnostics",
     "Economic Times Pharma",
     "Express Healthcare",
     "Healthcare MEA",
@@ -127,6 +126,23 @@
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-drug-bodies-oppose-government-move-seeking-swift-suspension-of-licence-o"
       },
       {
+        "id": "2026-11-22-govt-approves-19-983-health-infrastructure-units-under-pm-abhim",
+        "title": "Govt approves 19,983 health infrastructure units under PM-ABHIM",
+        "summary": "Addressing a national-level orientation workshop on the National Health Mission (NHM) and PM-ABHIM in Bengaluru, Union Health Secretary Punya Salila Srivastava stressed the need to strengthen public health infrastructure, disease surveillance and emergency...",
+        "source": "ET Healthworld",
+        "sourceHost": "health.economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-27T02:17:44.000Z",
+        "publishedLabel": "November 27, 2026",
+        "category": "Industry Update",
+        "image": "https://etimg.etb2bimg.com/thumb/msid-136207228,imgsize-88722,width-1200,height=627,overlay-ethealth,resizemode-75/policy/govt-approves-19983-health-infrastructure-units-under-pm-abhim.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://health.economictimes.indiatimes.com/news/policy/govt-approves-19983-health-infrastructure-units-under-pm-abhim/136207228",
+        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-govt-approves-19-983-health-infrastructure-units-under-pm-abhim"
+      },
+      {
         "id": "2026-11-22-hetero-begins-shipments-of-generic-hiv-prevention-drug-to-africa",
         "title": "Hetero begins shipments of generic HIV prevention drug to Africa",
         "summary": "Hetero has initiated shipments of generic lenacapavir to Africa and plans to supply 300,000 vials to Zambia, Uganda, and Zimbabwe. The World Health Organization recommended lenacapavir as an HIV prevention option after successful clinical trials. Generic...",
@@ -207,7 +223,7 @@
         "category": "Industry Update",
         "image": "https://etimg.etb2bimg.com/thumb/msid-136236446,imgsize-112781,width-1200,height=627,overlay-ethealth,resizemode-75/industry/global-measles-deaths-fall-to-historic-low-in-2025-who-says.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://health.economictimes.indiatimes.com/news/industry/global-measles-deaths-fall-to-historic-low-in-2025-who-says/136236446",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-global-measles-deaths-fall-to-historic-low-in-2025-who-says"
       },
@@ -331,23 +347,6 @@
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-india-s-dermatologist-led-skincare-market-set-to-nearly-double-by-2030"
       },
       {
-        "id": "2026-11-22-aiims-bhubaneswar-named-national-training-centre-for-burn-injury-managem",
-        "title": "AIIMS-Bhubaneswar named national training centre for burn injury management",
-        "summary": "The recognition follows approval from the Union Ministry of Health and Family Welfare under the National Programme for Prevention and Management of Trauma and Burn Injuries (NPPMT&BI), they said.",
-        "source": "ET Healthworld",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-23T02:10:19.000Z",
-        "publishedLabel": "November 23, 2026",
-        "category": "Approval",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-136086708,imgsize-110643,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/aiims-bhubaneswar-named-national-training-centre-for-burn-injury-management.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/aiims-bhubaneswar-named-national-training-centre-for-burn-injury-management/136086708",
-        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-aiims-bhubaneswar-named-national-training-centre-for-burn-injury-managem"
-      },
-      {
         "id": "2026-11-22-biocon-secures-brazil-approval-for-breast-cancer-biosimilar-hertuzo",
         "title": "Biocon Secures Brazil Approval for Breast Cancer Biosimilar Hertuzo",
         "summary": "New Delhi: Biocon Ltd. has announced that Hertuzo, a biosimilar Pertuzumab licensed to its partner Bionovis, has been approved by the Brazilian regulator ANVISA for the treatment of HER2-positive...",
@@ -411,7 +410,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2026/01/31/324694-gland-pharma.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/gland-pharma-gets-usfda-eir-with-no-action-indicated-status-for-visakhapatnam-facility-184180",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-gland-pharma-gets-usfda-eir-with-no-action-indicated-status-for-visakhap"
       },
@@ -620,6 +619,23 @@
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-usfda-extends-review-of-vertex-s-kidney-disease-drug-povetacicept-by-3-m"
       },
       {
+        "id": "2026-11-22-emirates-growth-fund-invests-10-5mln-in-uae-built-ai-company-xebo-ai",
+        "title": "Emirates Growth Fund invests $10.5mln in UAE-built AI company XEBO.ai",
+        "summary": "Proposed investment will support the Dubai-headquartered company's AI product development, expansion across the UAE and GCC as well as planned US market entry",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-11-26T05:58:34.780Z",
+        "publishedLabel": "November 26, 2026",
+        "category": "Market",
+        "image": "https://media.zawya.com/prod/images/gm_preview/a62d0f213048-hr-20261111-egf-deal-signing-ceremony-28v2.jpg",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": false,
+        "originalUrl": "https://www.zawya.com/en/press-release/emirates-growth-fund-invests-10.5mln-in-uae-built-ai-company-xebo.ai-2549439",
+        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-emirates-growth-fund-invests-10-5mln-in-uae-built-ai-company-xebo-ai"
+      },
+      {
         "id": "2026-11-22-alembic-pharma-gets-usfda-final-nod-for-400-mg-generic-cancer-drug-bosut",
         "title": "Alembic Pharma Gets USFDA Final Nod for 400 mg Generic Cancer Drug Bosutinib",
         "summary": "New Delhi: Alembic Pharmaceuticals Ltd on Tuesday said it has received final approval from the US health regulator for an additional strength of its generic leukaemia drug Bosutinib.The US Food and...",
@@ -635,6 +651,23 @@
         "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/alembic-pharma-gets-usfda-final-nod-for-400-mg-generic-cancer-drug-bosutinib-183987",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-alembic-pharma-gets-usfda-final-nod-for-400-mg-generic-cancer-drug-bosut"
+      },
+      {
+        "id": "2026-11-22-infosys-sees-eightfold-jump-in-us-h-1b-approvals-to-2-088-in-fy26-as-tex",
+        "title": "Infosys sees eightfold jump in US H-1B approvals to 2,088 in FY26 as Texas plans to lift hiring curbs: Report",
+        "summary": "Infosys received 2,088 approvals for new H-1B employment in the US in FY26, more than eight times the 257 approvals recorded in the previous financial year, according to federal immigration data. The increase comes as Texas governor-elect Gina Hinojosa plans...",
+        "source": "Lupin Updates",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-28T05:15:37.000Z",
+        "publishedLabel": "November 28, 2026",
+        "category": "Approval",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-136878,resizemode-75,msid-136238970/nri/work/infosys-sees-eightfold-jump-in-us-h-1b-approvals-to-2088-in-fy26-as-texas-plans-to-lift-hiring-curbs-report.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://economictimes.indiatimes.com/nri/work/infosys-sees-eightfold-jump-in-us-h-1b-approvals-to-2088-in-fy26-as-texas-plans-to-lift-hiring-curbs-report/articleshow/136238970.cms",
+        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-infosys-sees-eightfold-jump-in-us-h-1b-approvals-to-2-088-in-fy26-as-tex"
       },
       {
         "id": "2026-11-22-bristol-myers-lupus-drug-sotyktu-shows-mixed-results-in-late-stage-trial",
@@ -666,7 +699,7 @@
         "category": "Market",
         "image": "https://medicaldialogues.in/h-upload/2023/01/10/197257-lupin-4.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/lupin-enters-us-sitagliptin-market-with-generic-version-of-mercks-januvia-184182",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-lupin-enters-us-sitagliptin-market-with-generic-version-of-merck-s-januv"
       },
@@ -683,7 +716,7 @@
         "category": "Launch",
         "image": "https://medicaldialogues.in/h-upload/2024/01/25/230934-novo-nordisk-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/novo-nordisk-expands-wegovy-pill-rollout-to-sweden-ahead-of-year-end-184179",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-novo-nordisk-expands-wegovy-pill-rollout-to-sweden-ahead-of-year-end"
       },
@@ -843,23 +876,6 @@
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-who-commits-us-1m-to-strengthen-haiti-s-hospital-capacity-amid-humanitar"
       },
       {
-        "id": "2026-11-22-cambridge-health-group-and-emirates-islamic-enter-into-aed-450mln-financ",
-        "title": "Cambridge Health Group and Emirates Islamic enter into AED 450mln financing agreement to accelerate growth plans",
-        "summary": "Seven-year Shariah-compliant financing provides additional financial flexibility to support CHG's continued expansion, following growth to more than 1,000 beds and over AED 1 billion deployed and committed towards expanding its operations, with a medium-term...",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "Middle East",
-        "country": "United Arab Emirates",
-        "publishedAt": "2026-11-27T06:01:25.840Z",
-        "publishedLabel": "November 27, 2026",
-        "category": "Expansion",
-        "image": "https://media.zawya.com/prod/images/gm_preview/e26001e04fa0-cambridge-health-group-and-emirates-islamic-enter-into-aed-450-million-financing.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/press-release/cambridge-health-group-and-emirates-islamic-enter-into-aed-450mln-financing-agreement-to-accelerate-growth-plans-2563825",
-        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-cambridge-health-group-and-emirates-islamic-enter-into-aed-450mln-financ"
-      },
-      {
         "id": "2026-11-22-oris-dental-center-launches-home-dental-care-service-across-dubai-health",
         "title": "Oris Dental Center launches home dental care service across Dubai | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
         "summary": "The service covers general dental examinations and oral health assessments, teeth cleaning, scaling and tartar removal, dental fillings, and evaluations of dental pain.",
@@ -906,7 +922,7 @@
         "category": "Provider Update",
         "image": "https://media.zawya.com/prod/images/gm_preview/ac382319de73-oori-x-oumla.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.zawya.com/en/press-release/companies-news/oori-announces-a-strategic-partnership-with-oumla-to-advance-digital-investment-infrastructure-for-banks-and-financial-institutions-2448822",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-oori-announces-a-strategic-partnership-with-oumla-to-advance-digital-inv"
       },
@@ -926,43 +942,9 @@
         "justIn": false,
         "originalUrl": "https://www.zawya.com/en/press-release/companies-news/nakheel-awards-contract-worth-over-aed-1.4-billion-to-deliver-176-villas-on-palm-jebel-ali-2551948",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-nakheel-awards-contract-worth-over-aed-1-4-billion-to-deliver-176-villas"
-      },
-      {
-        "id": "2026-11-22-nfg-partners-launches-in-dubai-one-adviser-the-full-picture",
-        "title": "NFG Partners launches in Dubai: one adviser, the full picture",
-        "summary": "Swiss investment group brings the independent Geneva model to families and family offices across the Middle East",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "Middle East",
-        "country": "United Arab Emirates",
-        "publishedAt": "2026-11-26T06:55:51.430Z",
-        "publishedLabel": "November 26, 2026",
-        "category": "AI Care Delivery",
-        "image": "https://media.zawya.com/prod/images/gm_preview/f8d22b63f09a-john-barrowmanfounding-partner-and-senior-executive-officernfg-partners-difc.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/press-release/nfg-partners-launches-in-dubai-one-adviser-the-full-picture-2549546",
-        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-nfg-partners-launches-in-dubai-one-adviser-the-full-picture"
       }
     ],
     "diagnostics": [
-      {
-        "id": "2026-11-22-strand-life-eyes-market-share-in-multi-cancer-early-detection",
-        "title": "Strand Life Eyes Market Share in Multi-cancer Early Detection",
-        "summary": "The company estimates a ₹2,600-crore addressable opportunity at just 5% adoption, based on an eligible population of about 52 million people aged 50-75. In an independent validation cohort from Strand's 1,480-participant EMERGE case-control study -underlying...",
-        "source": "ET Healthworld Diagnostics",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-27T02:11:41.000Z",
-        "publishedLabel": "November 27, 2026",
-        "category": "Cancer Testing",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-136206818,imgsize-61276,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/strand-life-eyes-market-share-in-multi-cancer-early-detection.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": true,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/strand-life-eyes-market-share-in-multi-cancer-early-detection/136206818",
-        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-strand-life-eyes-market-share-in-multi-cancer-early-detection"
-      },
       {
         "id": "2026-11-22-cancer-clinical-trials-what-determines-patient-access-to-new-treatments",
         "title": "Cancer clinical trials: What determines patient access to new treatments?",
@@ -1114,14 +1096,6 @@
       "source": "Express Healthcare",
       "solution": "THB Provider CRM",
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-11-22-strand-life-eyes-market-share-in-multi-cancer-early-detection",
-      "title": "Strand Life Eyes Market Share in Multi-cancer Early Detection",
-      "source": "ET Healthworld Diagnostics",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     },
     {
       "segment": "diagnostics",
