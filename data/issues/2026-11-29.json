@@ -5,20 +5,39 @@
   "startDate": "2026-11-28T18:30:00.000Z",
   "endDate": "2026-12-04T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-11-29T13:40:17.469Z",
+  "updatedAt": "2026-11-29T21:25:37.478Z",
   "coverage": {
-    "pharma": 8,
-    "providers": 0,
+    "pharma": 10,
+    "providers": 1,
     "diagnostics": 0,
     "healthtech": 1
   },
   "sourcesUsed": [
     "ET Healthworld",
+    "Economic Times Pharma",
     "Healthcare MEA",
-    "Medical Dialogues Pharma"
+    "Medical Dialogues Pharma",
+    "Zawya Pharmaceuticals"
   ],
   "segments": {
     "pharma": [
+      {
+        "id": "2026-11-29-pharma-department-seeks-1-year-extension-of-import-price-protection-for-",
+        "title": "Pharma department seeks 1-year extension of import-price protection for key inputs",
+        "summary": "The Department of Pharmaceuticals is proposing to extend minimum import price protection for key pharmaceutical inputs. This protection aims to support domestic manufacturers against low-priced imports. Previously, the government set minimum import prices to...",
+        "source": "Economic Times Pharma",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-29T19:28:07.000Z",
+        "publishedLabel": "November 30, 2026",
+        "category": "Industry Update",
+        "image": "https://img.etimg.com/thumb/msid-136275132,width-1200,height-900,imgsize-138961,overlay-economictimes/articleshow.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/pharma-department-seeks-1-year-extension-of-import-price-protection-for-key-inputs/articleshow/136275109.cms",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-pharma-department-seeks-1-year-extension-of-import-price-protection-for-"
+      },
       {
         "id": "2026-11-29-india-s-growing-capabilities-opening-new-healthcare-frontiers-worldwide-",
         "title": "India's growing capabilities opening new healthcare frontiers worldwide: Minister Jitendra Singh",
@@ -122,6 +141,23 @@
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-african-countries-urged-to-increase-domestic-hiv-funding-as-donor-suppor"
       },
       {
+        "id": "2026-11-29-cestat-sets-aside-sun-pharma-tax-demands-on-patent-compensation-includin",
+        "title": "CESTAT Sets Aside Sun Pharma Tax Demands on Patent Compensation, Including Rs 43.39 Crore Settlement",
+        "summary": "New Delhi: The Customs, Excise and Service Tax Appellate Tribunal (CESTAT) has set aside service-tax demands against Sun Pharmaceutical Industries Limited on compensation paid to overseas patent...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-29T13:45:48.000Z",
+        "publishedLabel": "November 29, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2024/01/16/230297-sun-pharma-new-50.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/cestat-sets-aside-sun-pharma-tax-demands-on-patent-compensation-including-rs-4339-crore-settlement-184212",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-cestat-sets-aside-sun-pharma-tax-demands-on-patent-compensation-includin"
+      },
+      {
         "id": "2026-11-29-india-s-pharma-cleanroom-market-set-to-nearly-triple-to-rs-7-000-cr-in-2",
         "title": "India's Pharma Cleanroom Market Set to Nearly Triple to Rs 7,000 Cr in 2 Years",
         "summary": "New Delhi: India's pharmaceutical cleanroom market is projected to grow nearly threefold to Rs 6,000-7,000 crore over the next two years, up from Rs 2,000-2,500 crore currently, industry experts...",
@@ -156,7 +192,25 @@
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-ebola-outbreak-in-dr-congo-moderna-serum-institute-vaccines-advance-in-r"
       }
     ],
-    "providers": [],
+    "providers": [
+      {
+        "id": "2026-11-29-uae-government-issues-federal-decree-law-regarding-financial-free-zones",
+        "title": "UAE Government issues Federal Decree-Law Regarding Financial Free Zones",
+        "summary": "Enhancing the UAE’s competitiveness and attractiveness to financial institutions and international and regional companies",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-11-29T10:37:04.940Z",
+        "publishedLabel": "November 29, 2026",
+        "category": "Provider Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/86470b85bd59-sdss.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.zawya.com/en/press-release/government-news/uae-government-issues-federal-decree-law-regarding-financial-free-zones-2621172",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-uae-government-issues-federal-decree-law-regarding-financial-free-zones"
+      }
+    ],
     "diagnostics": [],
     "healthtech": [
       {
@@ -179,6 +233,14 @@
     ]
   },
   "thbActions": [
+    {
+      "segment": "pharma",
+      "articleId": "2026-11-29-pharma-department-seeks-1-year-extension-of-import-price-protection-for-",
+      "title": "Pharma department seeks 1-year extension of import-price protection for key inputs",
+      "source": "Economic Times Pharma",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
     {
       "segment": "pharma",
       "articleId": "2026-11-29-india-s-growing-capabilities-opening-new-healthcare-frontiers-worldwide-",
@@ -212,12 +274,12 @@
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
     },
     {
-      "segment": "pharma",
-      "articleId": "2026-11-29-who-issues-conditional-zoliflodacin-recommendation-for-gonorrhoea-health",
-      "title": "WHO issues conditional Zoliflodacin recommendation for gonorrhoea | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-      "source": "Healthcare MEA",
-      "solution": "THB Commercial Analytics",
-      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
+      "segment": "providers",
+      "articleId": "2026-11-29-uae-government-issues-federal-decree-law-regarding-financial-free-zones",
+      "title": "UAE Government issues Federal Decree-Law Regarding Financial Free Zones",
+      "source": "Zawya Pharmaceuticals",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     }
   ]
 }
