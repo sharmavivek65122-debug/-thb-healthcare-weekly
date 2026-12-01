@@ -5,14 +5,15 @@
   "startDate": "2026-11-14T18:30:00.000Z",
   "endDate": "2026-11-20T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-01T04:04:56.330Z",
+  "updatedAt": "2026-12-01T22:58:03.564Z",
   "coverage": {
-    "pharma": 6,
+    "pharma": 7,
     "providers": 3,
-    "diagnostics": 2,
+    "diagnostics": 3,
     "healthtech": 0
   },
   "sourcesUsed": [
+    "BioSpectrum India Healthcare",
     "ET Healthworld",
     "ET Healthworld Diagnostics",
     "ET Healthworld Hospitals",
@@ -107,6 +108,23 @@
         "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-ai-powered-diet-plans-needs-a-clinical-reality-check"
       },
       {
+        "id": "2026-11-15-can-weight-loss-injection-replace-bariatric-surgery-what-the-evidence-sa",
+        "title": "Can weight loss injection replace Bariatric surgery: What the evidence says",
+        "summary": "Brand Connect Initiative",
+        "source": "ET Healthworld",
+        "sourceHost": "health.economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-19T11:28:28.000Z",
+        "publishedLabel": "November 19, 2026",
+        "category": "Industry Update",
+        "image": "https://etimg.etb2bimg.com/thumb/msid-135988626,imgsize-112368,width-1200,height=627,overlay-ethealth,resizemode-75/industry/can-weight-loss-injection-replace-bariatric-surgery-what-the-evidence-says.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://health.economictimes.indiatimes.com/news/industry/can-weight-loss-injection-replace-bariatric-surgery-what-the-evidence-says/135988626",
+        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-can-weight-loss-injection-replace-bariatric-surgery-what-the-evidence-sa"
+      },
+      {
         "id": "2026-11-15-johnson-and-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecif",
         "title": "Johnson & Johnson to acquire Ollin Biosciences and late-stage bispecific antibody with best-in-class potential in ophthalmology",
         "summary": "•Acquisition adds OLN324, a Phase 3 investigational bispecific antibody for retinal vascular diseases, including wet AMD and diabetic macular edema •Accelerates Company’s ambition to preserve, restore and enhance vision •Builds on Johnson & Johnson’s...",
@@ -114,7 +132,7 @@
         "sourceHost": "janssen.com",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-11-16T07:32:15.119Z",
+        "publishedAt": "2026-11-16T13:02:15.119Z",
         "publishedLabel": "November 16, 2026",
         "category": "Industry Update",
         "image": "https://jnj-content-lab2.brightspotcdn.com/ac/25/bd2078f54d5992dd486ed26140ce/johnson-johnson-logo.svg",
@@ -211,6 +229,23 @@
         "justIn": false,
         "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/max-lab-opens-new-diagnostic-laboratory-in-panipat/135918748",
         "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-max-lab-opens-new-diagnostic-laboratory-in-panipat"
+      },
+      {
+        "id": "2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b",
+        "title": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
+        "summary": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
+        "source": "BioSpectrum India Healthcare",
+        "sourceHost": "biospectrumindia.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-20T18:30:00.000Z",
+        "publishedLabel": "November 21, 2026",
+        "category": "Industry Update",
+        "image": "https://www.biospectrumindia.com/uploads/articles/bbc-28879.jpg",
+        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
+        "justIn": false,
+        "originalUrl": "https://www.biospectrumindia.com/news/16/28879/bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-biotech-sector.html",
+        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b"
       }
     ],
     "healthtech": []
@@ -293,6 +328,14 @@
       "articleId": "2026-11-15-max-lab-opens-new-diagnostic-laboratory-in-panipat",
       "title": "Max Lab opens new diagnostic laboratory in Panipat",
       "source": "ET Healthworld Diagnostics",
+      "solution": "THB Diagnostics CRM",
+      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
+    },
+    {
+      "segment": "diagnostics",
+      "articleId": "2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b",
+      "title": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
+      "source": "BioSpectrum India Healthcare",
       "solution": "THB Diagnostics CRM",
       "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     }

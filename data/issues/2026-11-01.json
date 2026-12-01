@@ -5,15 +5,14 @@
   "startDate": "2026-10-31T18:30:00.000Z",
   "endDate": "2026-11-06T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-01T04:04:56.330Z",
+  "updatedAt": "2026-12-01T22:58:03.564Z",
   "coverage": {
-    "pharma": 3,
-    "providers": 12,
-    "diagnostics": 1,
+    "pharma": 2,
+    "providers": 11,
+    "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
-    "BioSpectrum Asia Middle East",
     "ET Healthworld Hospitals",
     "Janssen India Media",
     "Lupin Updates"
@@ -28,7 +27,7 @@
         "sourceHost": "janssen.com",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-11-07T09:41:22.578Z",
+        "publishedAt": "2026-11-07T15:11:22.578Z",
         "publishedLabel": "November 7, 2026",
         "category": "Industry Update",
         "image": "https://jnj-content-lab2.brightspotcdn.com/ac/25/bd2078f54d5992dd486ed26140ce/johnson-johnson-logo.svg",
@@ -53,23 +52,6 @@
         "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/pills-are-paying-off-pharma-stocks-lead-2026-rally-with-up-to-112-return/articleshow/135561757.cms",
         "articlePath": "/article.html?issue=2026-11-01&article=2026-11-01-pills-are-paying-off-pharma-stocks-lead-2026-rally-with-up-to-112-return"
-      },
-      {
-        "id": "2026-11-01-johnson-and-johnson-announces-new-phase-2-nipocalimab-study-data-in-sj-g",
-        "title": "Johnson & Johnson announces new Phase 2 nipocalimab study data in Sjögren’s disease that reveal insights on importance of symptom improvements most valued by patients",
-        "summary": "· New patient experience dataa to be presented at ACR 2026 show mouth dryness was reported as the most important symptom to improve, followed by eye dryness, fatigue and joint pain · Patient insights complement Phase 2 study results demonstrating a 50%...",
-        "source": "Janssen India Media",
-        "sourceHost": "janssen.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-07T09:44:42.920Z",
-        "publishedLabel": "November 7, 2026",
-        "category": "Industry Update",
-        "image": "https://jnj-content-lab2.brightspotcdn.com/ac/25/bd2078f54d5992dd486ed26140ce/johnson-johnson-logo.svg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-new-phase-2-nipocalimab-study-data-in-sjogrens-disease-that-reveal-insights-on-importance-of-symptom-improvements-most-valued-by-patients",
-        "articlePath": "/article.html?issue=2026-11-01&article=2026-11-01-johnson-and-johnson-announces-new-phase-2-nipocalimab-study-data-in-sj-g"
       }
     ],
     "providers": [
@@ -259,44 +241,9 @@
         "justIn": false,
         "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/gujarat-cm-inaugurates-cancer-hospital-in-patan/135452027",
         "articlePath": "/article.html?issue=2026-11-01&article=2026-11-01-gujarat-cm-inaugurates-cancer-hospital-in-patan"
-      },
-      {
-        "id": "2026-11-01-asia-pacific-unites-to-rewrite-the-breast-cancer-equation",
-        "title": "Asia Pacific Unites to Rewrite the Breast Cancer Equation",
-        "summary": "Asia Pacific Unites to Rewrite the Breast Cancer Equation",
-        "source": "BioSpectrum Asia Middle East",
-        "sourceHost": "biospectrumasia.com",
-        "region": "Middle East",
-        "country": "Oman",
-        "publishedAt": "2026-10-31T18:30:00.000Z",
-        "publishedLabel": "November 1, 2026",
-        "category": "Provider Update",
-        "image": "https://www.biospectrumasia.com/uploads/articles/ahmed_elhusseiny_headshot-28609.jpg?v=20261029230800",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.biospectrumasia.com/opinion/29/28609/asia-pacific-unites-to-rewrite-the-breast-cancer-equation-.html",
-        "articlePath": "/article.html?issue=2026-11-01&article=2026-11-01-asia-pacific-unites-to-rewrite-the-breast-cancer-equation"
       }
     ],
-    "diagnostics": [
-      {
-        "id": "2026-11-01-the-algorithm-gap-why-ai-is-failing-asian-women-and-what-must-change",
-        "title": "The Algorithm Gap: Why AI is Failing Asian Women and What Must Change",
-        "summary": "The Algorithm Gap: Why AI is Failing Asian Women and What Must Change",
-        "source": "BioSpectrum Asia Middle East",
-        "sourceHost": "biospectrumasia.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-10-31T18:30:00.000Z",
-        "publishedLabel": "November 1, 2026",
-        "category": "Industry Update",
-        "image": "https://www.biospectrumasia.com/uploads/articles/reenita-28608.png?v=20261029230511",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://www.biospectrumasia.com/opinion/29/28608/the-algorithm-gap-why-ai-is-failing-asian-women-and-what-must-change.html",
-        "articlePath": "/article.html?issue=2026-11-01&article=2026-11-01-the-algorithm-gap-why-ai-is-failing-asian-women-and-what-must-change"
-      }
-    ],
+    "diagnostics": [],
     "healthtech": []
   },
   "thbActions": [
@@ -313,14 +260,6 @@
       "articleId": "2026-11-01-pills-are-paying-off-pharma-stocks-lead-2026-rally-with-up-to-112-return",
       "title": "Pills are paying off! Pharma stocks lead 2026 rally with up to 112% return",
       "source": "Lupin Updates",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "pharma",
-      "articleId": "2026-11-01-johnson-and-johnson-announces-new-phase-2-nipocalimab-study-data-in-sj-g",
-      "title": "Johnson & Johnson announces new Phase 2 nipocalimab study data in Sjögren’s disease that reveal insights on importance of symptom improvements most valued by patients",
-      "source": "Janssen India Media",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
     },
@@ -363,14 +302,6 @@
       "source": "ET Healthworld Hospitals",
       "solution": "THB Provider CRM",
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-11-01-the-algorithm-gap-why-ai-is-failing-asian-women-and-what-must-change",
-      "title": "The Algorithm Gap: Why AI is Failing Asian Women and What Must Change",
-      "source": "BioSpectrum Asia Middle East",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     }
   ]
 }
