@@ -5,18 +5,19 @@
   "startDate": "2026-11-28T18:30:00.000Z",
   "endDate": "2026-12-04T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-11-30T15:58:16.453Z",
+  "updatedAt": "2026-12-01T04:04:56.330Z",
   "coverage": {
-    "pharma": 22,
-    "providers": 3,
+    "pharma": 25,
+    "providers": 5,
     "diagnostics": 1,
-    "healthtech": 2
+    "healthtech": 1
   },
   "sourcesUsed": [
     "ET Healthworld",
     "Economic Times Pharma",
     "Express Healthcare",
     "Healthcare MEA",
+    "Janssen India Media",
     "Lupin Updates",
     "Medical Dialogues Pharma",
     "Zawya Pharmaceuticals"
@@ -41,8 +42,8 @@
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-pharma-department-seeks-1-year-extension-of-import-price-protection-for-"
       },
       {
-        "id": "2026-11-29-zydus-expands-european-presence-with-rs-2-108-crore-sintetica-buy",
-        "title": "Zydus expands European presence with Rs 2,108-crore Sintetica buy",
+        "id": "2026-11-29-zydus-lifesciences-expands-european-presence-with-rs-2-108-crore-sinteti",
+        "title": "Zydus Lifesciences expands European presence with Rs 2,108-crore Sintetica buy",
         "summary": "Zydus Pharmaceuticals UK has signed an agreement to acquire Sintetica SA for 190 million Swiss francs. This acquisition will enhance Zydus' platform for injectable medicines and expand its presence in the DACH region. Sintetica focuses on sterile injectable...",
         "source": "Economic Times Pharma",
         "sourceHost": "economictimes.indiatimes.com",
@@ -55,7 +56,7 @@
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
         "justIn": true,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-expands-european-presence-with-rs-2108-crore-sintetica-buy/articleshow/136295860.cms",
-        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-zydus-expands-european-presence-with-rs-2-108-crore-sintetica-buy"
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-zydus-lifesciences-expands-european-presence-with-rs-2-108-crore-sinteti"
       },
       {
         "id": "2026-11-29-zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million",
@@ -70,26 +71,43 @@
         "category": "Deal",
         "image": "https://img.etimg.com/thumb/msid-136288641,width-1200,height-900,imgsize-60334,overlay-economictimes/articleshow.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million/articleshow/136288472.cms",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million"
       },
       {
-        "id": "2026-11-29-india-s-growing-capabilities-opening-new-healthcare-frontiers-worldwide-",
-        "title": "India's growing capabilities opening new healthcare frontiers worldwide: Minister Jitendra Singh",
-        "summary": "India is making significant advancements in healthcare through indigenous research and medical innovations. The country is becoming a cost-effective destination for quality healthcare and advanced treatments. India's growing scientific capabilities are...",
-        "source": "ET Healthworld",
-        "sourceHost": "health.economictimes.indiatimes.com",
+        "id": "2026-11-29-government-extends-mip-on-potassium-clavulanate-amine-salts-till-january",
+        "title": "Government extends MIP on potassium clavulanate, amine salts till January 31, 2027",
+        "summary": "The government has extended the minimum import price restrictions on potassium clavulanate and its intermediates until January 31, 2027. This decision aims to protect domestic manufacturers in the pharmaceutical industry from low-priced imports, particularly...",
+        "source": "Economic Times Pharma",
+        "sourceHost": "economictimes.indiatimes.com",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-11-29T08:32:33.000Z",
-        "publishedLabel": "November 29, 2026",
+        "publishedAt": "2026-11-30T19:27:27.000Z",
+        "publishedLabel": "December 1, 2026",
         "category": "Industry Update",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-136262954,imgsize-171056,width-1200,height=627,overlay-ethealth,resizemode-75/policy/indias-growing-capabilities-opening-new-healthcare-frontiers-worldwide-minister-jitendra-singh.jpg",
+        "image": "https://img.etimg.com/thumb/msid-136306987,width-1200,height-900,imgsize-52758,overlay-economictimes/articleshow.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/policy/indias-growing-capabilities-opening-new-healthcare-frontiers-worldwide-minister-jitendra-singh/136262954",
-        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-india-s-growing-capabilities-opening-new-healthcare-frontiers-worldwide-"
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/government-extends-mip-on-potassium-clavulanate-amine-salts-till-january-31-2027/articleshow/136306847.cms",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-government-extends-mip-on-potassium-clavulanate-amine-salts-till-january"
+      },
+      {
+        "id": "2026-11-29-dr-reddy-s-resumes-semaglutide-supplies-after-five-month-disruption",
+        "title": "Dr Reddy's resumes semaglutide supplies after five-month disruption",
+        "summary": "Dr Reddy's Laboratories has resumed commercial supplies of semaglutide after resolving an impurity issue. The disruption lasted nearly five months, affecting availability in India and Canada. Following the drug's patent expiration, domestic manufacturers...",
+        "source": "Economic Times Pharma",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-01T03:02:43.000Z",
+        "publishedLabel": "December 1, 2026",
+        "category": "Industry Update",
+        "image": "https://img.etimg.com/thumb/msid-136312122,width-1200,height-900,imgsize-95850,overlay-economictimes/articleshow.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/dr-reddys-resumes-semaglutide-supplies-after-5-month-hiatus-aiming-for-growth-in-generic-market/articleshow/136312083.cms",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-dr-reddy-s-resumes-semaglutide-supplies-after-five-month-disruption"
       },
       {
         "id": "2026-11-29-strand-life-sciences-aims-to-bring-multi-cancer-blood-test-prices-below-",
@@ -104,7 +122,7 @@
         "category": "Industry Update",
         "image": "https://etimg.etb2bimg.com/thumb/msid-136286809,imgsize-23229,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/strand-life-sciences-aims-to-bring-multi-cancer-blood-test-prices-below-rs-10000-in-2-3-years.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/strand-life-sciences-aims-to-bring-multi-cancer-blood-test-prices-below-rs-10000-in-2-3-years/136286809",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-strand-life-sciences-aims-to-bring-multi-cancer-blood-test-prices-below-"
       },
@@ -121,7 +139,7 @@
         "category": "Manufacturing",
         "image": "https://etimg.etb2bimg.com/thumb/msid-136291271,imgsize-156850,width-1200,height=627,overlay-ethealth,resizemode-75/medical-devices/intuitive-to-set-up-first-india-manufacturing-plant-in-tamil-nadu.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://health.economictimes.indiatimes.com/news/medical-devices/intuitive-to-set-up-first-india-manufacturing-plant-in-tamil-nadu/136291271",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-intuitive-to-set-up-first-india-manufacturing-plant-in-tamil-nadu"
       },
@@ -138,26 +156,26 @@
         "category": "Industry Update",
         "image": "https://etimg.etb2bimg.com/thumb/msid-136279084,imgsize-50328,width-1200,height=627,overlay-ethealth,resizemode-75/industry/ebola-deaths-in-congo-exceed-6000-government-data-show.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://health.economictimes.indiatimes.com/news/industry/ebola-deaths-in-congo-exceed-6000-government-data-show/136279084",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-ebola-deaths-in-congo-exceed-6-000-government-data-show"
       },
       {
-        "id": "2026-11-29-a-dose-of-vit-d-could-make-iron-work-better-against-anaemia-aiims-study",
-        "title": "A dose of vit D could make iron work better against anaemia: AIIMS study",
-        "summary": "Published inThe Journal of Nutrition, a journal of American Society for Nutrition, the research found that adults with iron-deficiency anaemia and low vitamin D levels experienced better recovery when the vitamin was added to their treatment.",
+        "id": "2026-11-29-integris-medtech-to-float-1-113-cr-ipo-on-dec-4-price-band-set-at-450-47",
+        "title": "Integris Medtech to float ₹1,113 cr IPO on Dec 4, price band set at ₹450-473",
+        "summary": "The public offering comprises a fresh issue of up to Rs 600 crore, while the remaining portion will be raised through an OFS of up to 1.08 crore equity shares by promoter selling shareholder Evercure Holdings, valued at around ₹513 crore at the upper end of...",
         "source": "ET Healthworld",
         "sourceHost": "health.economictimes.indiatimes.com",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-11-30T02:08:17.000Z",
-        "publishedLabel": "November 30, 2026",
+        "publishedAt": "2026-12-01T02:22:27.000Z",
+        "publishedLabel": "December 1, 2026",
         "category": "Industry Update",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-136279052,imgsize-55053,width-1200,height=627,overlay-ethealth,resizemode-75/industry/a-dose-of-vit-d-could-make-iron-work-better-against-anaemia-aiims-study.jpg",
+        "image": "https://etimg.etb2bimg.com/thumb/msid-136311512,imgsize-224960,width-1200,height=627,overlay-ethealth,resizemode-75/medical-devices/integris-medtech-to-float-1113-cr-ipo-on-dec-4-price-band-set-at-450-473.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
         "justIn": true,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/industry/a-dose-of-vit-d-could-make-iron-work-better-against-anaemia-aiims-study/136279052",
-        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-a-dose-of-vit-d-could-make-iron-work-better-against-anaemia-aiims-study"
+        "originalUrl": "https://health.economictimes.indiatimes.com/news/medical-devices/integris-medtech-to-float-1113-cr-ipo-on-dec-4-price-band-set-at-450-473/136311512",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-integris-medtech-to-float-1-113-cr-ipo-on-dec-4-price-band-set-at-450-47"
       },
       {
         "id": "2026-11-29-roche-launches-us-fda-approved-alzheimer-s-blood-test-in-india",
@@ -172,7 +190,7 @@
         "category": "Launch",
         "image": "https://etimg.etb2bimg.com/thumb/msid-136291118,imgsize-175064,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/roche-launches-us-fda-approved-alzheimers-blood-test-in-india.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/roche-launches-us-fda-approved-alzheimers-blood-test-in-india/136291118",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-roche-launches-us-fda-approved-alzheimer-s-blood-test-in-india"
       },
@@ -189,26 +207,9 @@
         "category": "Industry Update",
         "image": "https://etimg.etb2bimg.com/thumb/msid-136279129,imgsize-59646,width-1200,height=627,overlay-ethealth,resizemode-75/industry/indian-researchers-identify-blood-based-marker-to-distinguish-two-causes-of-early-puberty-in-girls.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://health.economictimes.indiatimes.com/news/industry/indian-researchers-identify-blood-based-marker-to-distinguish-two-causes-of-early-puberty-in-girls/136279129",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-indian-researchers-identify-blood-based-marker-to-distinguish-two-causes"
-      },
-      {
-        "id": "2026-11-29-probe-into-oasis-fertility-widens-two-senior-executives-held-in-hyderaba",
-        "title": "Probe into Oasis Fertility widens, two senior executives held in Hyderabad; Rs 487 cr deals under lens",
-        "summary": "The inquiry into Sadguru Healthcare Pvt Ltd has widened to encompass the financial dealings of Oasis Fertility. Authorities have detained two senior officials as they investigate the company's corporate framework and financial activities. Serious allegations...",
-        "source": "ET Healthworld",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-29T08:57:43.000Z",
-        "publishedLabel": "November 29, 2026",
-        "category": "Deal",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-136263277,imgsize-59092,width-1200,height=627,overlay-ethealth,resizemode-75/industry/probe-into-oasis-fertility-widens-two-senior-executives-held-in-hyderabad-rs-487-cr-deals-under-lens.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/industry/probe-into-oasis-fertility-widens-two-senior-executives-held-in-hyderabad-rs-487-cr-deals-under-lens/136263277",
-        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-probe-into-oasis-fertility-widens-two-senior-executives-held-in-hyderaba"
       },
       {
         "id": "2026-11-29-pli-md-2-0-to-accelerate-india-s-medtech-manufacturing-ambitions-secreta",
@@ -223,9 +224,26 @@
         "category": "Manufacturing",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/11/30110731/New-Project-16.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/pli-md-2-0-to-accelerate-indias-medtech-manufacturing-ambitions-secretary-dop/456055/",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-pli-md-2-0-to-accelerate-india-s-medtech-manufacturing-ambitions-secreta"
+      },
+      {
+        "id": "2026-11-29-schr-dinger-acquires-enpicom-for-us-24m-to-expand-into-biologics-discove",
+        "title": "Schrödinger acquires Enpicom for US$24M to expand into biologics discovery | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "The acquisition will combine these capabilities with Schrödinger's computational chemistry platform, which has primarily supported small molecule drug discovery.",
+        "source": "Healthcare MEA",
+        "sourceHost": "healthcaremea.com",
+        "region": "Middle East",
+        "country": "Middle East",
+        "publishedAt": "2026-11-30T07:02:44.000Z",
+        "publishedLabel": "November 30, 2026",
+        "category": "Manufacturing",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/11/image-1600x900-2026-11-30T095901.065.png",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/11/30/schrodinger-acquires-enpicom-for-us24m-to-expand-into-biologics-discovery/",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-schr-dinger-acquires-enpicom-for-us-24m-to-expand-into-biologics-discove"
       },
       {
         "id": "2026-11-29-zydus-lifesciences-receives-usfda-eirs-for-two-gujarat-manufacturing-fac",
@@ -257,7 +275,7 @@
         "category": "Deal",
         "image": "https://medicaldialogues.in/h-upload/2024/02/09/231917-zydus-lifesciences-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/zydus-lifesciences-to-acquire-swiss-injectable-drugmaker-sintetica-sa-in-100-stake-deal-184298",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-zydus-lifesciences-to-acquire-swiss-injectable-drugmaker-sintetica-sa-in"
       },
@@ -291,7 +309,7 @@
         "category": "Manufacturing",
         "image": "https://medicaldialogues.in/h-upload/2024/01/20/230651-dr-reddys-new-50.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/dr-reddys-faces-manufacturing-licence-suspension-at-andhra-pradesh-facility-184301",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-dr-reddy-s-faces-manufacturing-licence-suspension-at-andhra-pradesh-faci"
       },
@@ -308,9 +326,26 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2022/11/28/192158-akums-drugs-and-pharma.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/akums-gets-court-relief-punjab-and-haryana-hc-quashes-rs-7344-crore-tax-demand-184300",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-akums-gets-court-relief-punjab-and-haryana-hc-quashes-rs-73-44-crore-tax"
+      },
+      {
+        "id": "2026-11-29-nppa-drug-overcharging-dues-reach-rs-8-447-crore-nearly-70-under-litigat",
+        "title": "NPPA Drug Overcharging Dues Reach Rs 8,447 Crore, Nearly 70% Under Litigation",
+        "summary": "New Delhi: The National Pharmaceutical Pricing Authority (NPPA) reported that Rs 8,447.4 crore remained outstanding against drug overcharging demands across India as of March 31, 2026.The regulator...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-30T13:30:02.000Z",
+        "publishedLabel": "November 30, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2024/06/07/240441-nppa.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/nppa-drug-overcharging-dues-reach-rs-8447-crore-nearly-70-under-litigation-184303",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-nppa-drug-overcharging-dues-reach-rs-8-447-crore-nearly-70-under-litigat"
       },
       {
         "id": "2026-11-29-delhi-drug-control-dept-finds-43-firms-violating-drug-sale-rules-mtp-kit",
@@ -325,9 +360,26 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2022/05/09/175959-mtp-kits.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/delhi-drug-control-dept-finds-43-firms-violating-drug-sale-rules-mtp-kits-antibiotics-sold-illegally-184297",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-delhi-drug-control-dept-finds-43-firms-violating-drug-sale-rules-mtp-kit"
+      },
+      {
+        "id": "2026-11-29-johnson-and-johnson-announces-positive-topline-results-for-investigation",
+        "title": "Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis",
+        "summary": "Study met its primary endpoint of EASI-75, showing JNJ-7528-treated patients achieved statistically significant and clinically meaningful improvement in the extent and severity of their atopic dermatitis at Week 12 Positive Phase 2b results support...",
+        "source": "Janssen India Media",
+        "sourceHost": "janssen.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-30T07:12:30.196Z",
+        "publishedLabel": "November 30, 2026",
+        "category": "Industry Update",
+        "image": "https://jnj-content-lab2.brightspotcdn.com/ac/25/bd2078f54d5992dd486ed26140ce/johnson-johnson-logo.svg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-johnson-and-johnson-announces-positive-topline-results-for-investigation"
       },
       {
         "id": "2026-11-29-stocks-in-news-tata-steel-apl-apollo-tubes-bpcl-dalmia-bharat-zeel-and-l",
@@ -342,7 +394,7 @@
         "category": "Industry Update",
         "image": "https://img.etimg.com/thumb/msid-136277946,width-1200,height-900,imgsize-167542,overlay-etmarkets/articleshow.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-steel-apl-apollo-tubes-bpcl-dalmia-bharat-zeel-and-lupin/articleshow/136277906.cms",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-stocks-in-news-tata-steel-apl-apollo-tubes-bpcl-dalmia-bharat-zeel-and-l"
       },
@@ -412,26 +464,26 @@
         "category": "Hospital",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2021/06/29113543/Partnership.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/deep-hospital-and-ujala-cygnus-announce-strategic-partnership/456061/",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-deep-hospital-and-ujala-cygnus-announce-strategic-partnership"
       },
       {
-        "id": "2026-11-29-uae-government-issues-federal-decree-law-regarding-financial-free-zones",
-        "title": "UAE Government issues Federal Decree-Law Regarding Financial Free Zones",
-        "summary": "Enhancing the UAE’s competitiveness and attractiveness to financial institutions and international and regional companies",
+        "id": "2026-11-29-uae-issues-new-law-allowing-financial-free-zone-firms-wider-mainland-acc",
+        "title": "UAE issues new law allowing financial free zone firms wider mainland access",
+        "summary": "New legislation also widens access to dirham transactions, strengthens links between securities markets and supports regional treasury operations",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
         "country": "United Arab Emirates",
-        "publishedAt": "2026-11-29T10:37:04.940Z",
-        "publishedLabel": "November 29, 2026",
-        "category": "Provider Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/86470b85bd59-sdss.jpg",
+        "publishedAt": "2026-11-30T03:29:45.909Z",
+        "publishedLabel": "November 30, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/5c4c00ad3934-gettyimages-497576408.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/press-release/government-news/uae-government-issues-federal-decree-law-regarding-financial-free-zones-2621172",
-        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-uae-government-issues-federal-decree-law-regarding-financial-free-zones"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/economy/uae-issues-new-law-allowing-financial-free-zone-firms-wider-mainland-access-2621149",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-uae-issues-new-law-allowing-financial-free-zone-firms-wider-mainland-acc"
       },
       {
         "id": "2026-11-29-cambridge-health-group-secures-us-122-5m-financing-from-emirates-islamic",
@@ -446,9 +498,43 @@
         "category": "Expansion",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/11/image-1600x900-2026-11-30T092609.295.png",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/11/30/cambridge-health-group-secures-us122-5m-financing-from-emirates-islamic-to-fund-expansion/",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-cambridge-health-group-secures-us-122-5m-financing-from-emirates-islamic"
+      },
+      {
+        "id": "2026-11-29-dubai-holding-community-management-to-unveil-transformed-al-ittihad-park",
+        "title": "Dubai Holding Community Management to unveil transformed Al Ittihad Park on Eid Al Etihad",
+        "summary": "Bringing 25 new experiences to Palm Jumeirah",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-11-30T13:59:41.748Z",
+        "publishedLabel": "November 30, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/160d2a038a66-al-ittihad-park-lr-image.png",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/dubai-holding-community-management-to-unveil-transformed-al-ittihad-park-on-eid-al-etihad-2650573",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-dubai-holding-community-management-to-unveil-transformed-al-ittihad-park"
+      },
+      {
+        "id": "2026-11-29-ziina-raises-us-52mln-series-b-from-leading-u-s-investors-following-18x-",
+        "title": "Ziina raises US$52mln Series B from leading U.S. investors, following 18x revenue growth",
+        "summary": "The round was co-led by U.S,-based investors Altos Ventures and Spice Expeditions",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-11-30T06:15:55.367Z",
+        "publishedLabel": "November 30, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/acc5a88cd80a-ziina-founders-landscape-2-1.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/ziina-raises-us52mln-series-b-from-leading-u.s.-investors-following-18x-revenue-growth-2621861",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-ziina-raises-us-52mln-series-b-from-leading-u-s-investors-following-18x-"
       }
     ],
     "diagnostics": [
@@ -487,23 +573,6 @@
         "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/11/29/purehealth-partners-with-whoop-to-develop-ai-powered-hypertension-care-programme-in-uae/",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-purehealth-partners-with-whoop-to-develop-ai-powered-hypertension-care-p"
-      },
-      {
-        "id": "2026-11-29-whoop-launches-in-egypt",
-        "title": "WHOOP launches in Egypt",
-        "summary": "WHOOP is now available in retail through XPRS and directly through the WHOOP website",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "Middle East",
-        "country": "Qatar",
-        "publishedAt": "2026-11-29T12:31:24.590Z",
-        "publishedLabel": "November 29, 2026",
-        "category": "AI",
-        "image": "https://media.zawya.com/prod/images/gm_preview/ba2e2fa23e8d-2ad43a91-bcd9-4ec4-9834-3129fcf993c9.jpg",
-        "thbAction": "",
-        "justIn": true,
-        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/whoop-launches-in-egypt-2621210",
-        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-whoop-launches-in-egypt"
       }
     ]
   },
@@ -518,8 +587,8 @@
     },
     {
       "segment": "pharma",
-      "articleId": "2026-11-29-zydus-expands-european-presence-with-rs-2-108-crore-sintetica-buy",
-      "title": "Zydus expands European presence with Rs 2,108-crore Sintetica buy",
+      "articleId": "2026-11-29-zydus-lifesciences-expands-european-presence-with-rs-2-108-crore-sinteti",
+      "title": "Zydus Lifesciences expands European presence with Rs 2,108-crore Sintetica buy",
       "source": "Economic Times Pharma",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
@@ -534,17 +603,17 @@
     },
     {
       "segment": "pharma",
-      "articleId": "2026-11-29-india-s-growing-capabilities-opening-new-healthcare-frontiers-worldwide-",
-      "title": "India's growing capabilities opening new healthcare frontiers worldwide: Minister Jitendra Singh",
-      "source": "ET Healthworld",
+      "articleId": "2026-11-29-government-extends-mip-on-potassium-clavulanate-amine-salts-till-january",
+      "title": "Government extends MIP on potassium clavulanate, amine salts till January 31, 2027",
+      "source": "Economic Times Pharma",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
     },
     {
       "segment": "pharma",
-      "articleId": "2026-11-29-strand-life-sciences-aims-to-bring-multi-cancer-blood-test-prices-below-",
-      "title": "Strand Life Sciences aims to bring multi-cancer blood test prices below Rs 10,000 in 2-3 years",
-      "source": "ET Healthworld",
+      "articleId": "2026-11-29-dr-reddy-s-resumes-semaglutide-supplies-after-five-month-disruption",
+      "title": "Dr Reddy's resumes semaglutide supplies after five-month disruption",
+      "source": "Economic Times Pharma",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
     },
@@ -558,8 +627,8 @@
     },
     {
       "segment": "providers",
-      "articleId": "2026-11-29-uae-government-issues-federal-decree-law-regarding-financial-free-zones",
-      "title": "UAE Government issues Federal Decree-Law Regarding Financial Free Zones",
+      "articleId": "2026-11-29-uae-issues-new-law-allowing-financial-free-zone-firms-wider-mainland-acc",
+      "title": "UAE issues new law allowing financial free zone firms wider mainland access",
       "source": "Zawya Pharmaceuticals",
       "solution": "THB Provider CRM",
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
@@ -569,6 +638,22 @@
       "articleId": "2026-11-29-cambridge-health-group-secures-us-122-5m-financing-from-emirates-islamic",
       "title": "Cambridge Health Group secures US$122.5M financing from Emirates Islamic to fund expansion",
       "source": "Healthcare MEA",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-11-29-dubai-holding-community-management-to-unveil-transformed-al-ittihad-park",
+      "title": "Dubai Holding Community Management to unveil transformed Al Ittihad Park on Eid Al Etihad",
+      "source": "Zawya Pharmaceuticals",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-11-29-ziina-raises-us-52mln-series-b-from-leading-u-s-investors-following-18x-",
+      "title": "Ziina raises US$52mln Series B from leading U.S. investors, following 18x revenue growth",
+      "source": "Zawya Pharmaceuticals",
       "solution": "THB Provider CRM",
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     },
