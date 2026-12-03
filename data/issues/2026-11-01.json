@@ -5,9 +5,9 @@
   "startDate": "2026-10-31T18:30:00.000Z",
   "endDate": "2026-11-06T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-03T04:06:46.122Z",
+  "updatedAt": "2026-12-03T16:01:04.691Z",
   "coverage": {
-    "pharma": 2,
+    "pharma": 3,
     "providers": 11,
     "diagnostics": 0,
     "healthtech": 0
@@ -15,7 +15,8 @@
   "sourcesUsed": [
     "ET Healthworld Hospitals",
     "Janssen India Media",
-    "Lupin Updates"
+    "Lupin Updates",
+    "Zawya Pharmaceuticals"
   ],
   "segments": {
     "pharma": [
@@ -52,6 +53,23 @@
         "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/pills-are-paying-off-pharma-stocks-lead-2026-rally-with-up-to-112-return/articleshow/135561757.cms",
         "articlePath": "/article.html?issue=2026-11-01&article=2026-11-01-pills-are-paying-off-pharma-stocks-lead-2026-rally-with-up-to-112-return"
+      },
+      {
+        "id": "2026-11-01-nadec-approves-five-year-strategic-plan-with-approximately-sar-5bln-in-c",
+        "title": "NADEC approves five-year strategic plan with approximately SAR 5bln in capital investments",
+        "summary": "5-Year Plan focuses on leveraging existing investments and operational capabilities to drive commercial growth and enhance long-term returns",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "Saudi Arabia",
+        "publishedAt": "2026-11-03T09:08:42.266Z",
+        "publishedLabel": "November 3, 2026",
+        "category": "Industry Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/86aba3fe7d37-screenshot-2026-11-03-130439.png",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": false,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/nadec-approves-five-year-strategic-plan-with-approximately-sar-5bln-in-capital-investments-1886248",
+        "articlePath": "/article.html?issue=2026-11-01&article=2026-11-01-nadec-approves-five-year-strategic-plan-with-approximately-sar-5bln-in-c"
       }
     ],
     "providers": [
@@ -262,6 +280,14 @@
       "source": "Lupin Updates",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-11-01-nadec-approves-five-year-strategic-plan-with-approximately-sar-5bln-in-c",
+      "title": "NADEC approves five-year strategic plan with approximately SAR 5bln in capital investments",
+      "source": "Zawya Pharmaceuticals",
+      "solution": "THB Commercial Analytics",
+      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
     },
     {
       "segment": "providers",
