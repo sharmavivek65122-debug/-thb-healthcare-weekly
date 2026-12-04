@@ -5,9 +5,9 @@
   "startDate": "2026-11-14T18:30:00.000Z",
   "endDate": "2026-11-20T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-03T16:01:04.691Z",
+  "updatedAt": "2026-12-04T05:27:08.637Z",
   "coverage": {
-    "pharma": 3,
+    "pharma": 2,
     "providers": 4,
     "diagnostics": 3,
     "healthtech": 0
@@ -17,28 +17,10 @@
     "ET Healthworld",
     "ET Healthworld Diagnostics",
     "ET Healthworld Hospitals",
-    "Economic Times Pharma",
     "Janssen India Media"
   ],
   "segments": {
     "pharma": [
-      {
-        "id": "2026-11-15-usfda-issues-7-observations-to-natco-pharma-s-hyderabad-facility",
-        "title": "USFDA issues 7 observations to NATCO Pharma's Hyderabad facility",
-        "summary": "NATCO Pharma Limited reported receiving seven observations from the USFDA following an inspection of its manufacturing facility. The inspection took place from November 12 to November 20 in Hyderabad. The company stated that the issued Form 483 highlights...",
-        "source": "Economic Times Pharma",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-21T10:14:38.000Z",
-        "publishedLabel": "November 21, 2026",
-        "category": "Manufacturing",
-        "image": "https://img.etimg.com/thumb/msid-136051175,width-1200,height-900,imgsize-72026,overlay-economictimes/articleshow.jpg",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/usfda-issues-7-observations-to-natco-pharmas-hyderabad-facility/articleshow/136049608.cms",
-        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-usfda-issues-7-observations-to-natco-pharma-s-hyderabad-facility"
-      },
       {
         "id": "2026-11-15-can-weight-loss-injection-replace-bariatric-surgery-what-the-evidence-sa",
         "title": "Can weight loss injection replace Bariatric surgery: What the evidence says",
@@ -200,14 +182,6 @@
     "healthtech": []
   },
   "thbActions": [
-    {
-      "segment": "pharma",
-      "articleId": "2026-11-15-usfda-issues-7-observations-to-natco-pharma-s-hyderabad-facility",
-      "title": "USFDA issues 7 observations to NATCO Pharma's Hyderabad facility",
-      "source": "Economic Times Pharma",
-      "solution": "THB Commercial Analytics",
-      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
-    },
     {
       "segment": "pharma",
       "articleId": "2026-11-15-can-weight-loss-injection-replace-bariatric-surgery-what-the-evidence-sa",
