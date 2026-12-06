@@ -5,18 +5,19 @@
   "startDate": "2026-12-05T18:30:00.000Z",
   "endDate": "2026-12-11T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-06T13:49:22.613Z",
+  "updatedAt": "2026-12-06T21:26:34.452Z",
   "coverage": {
-    "pharma": 11,
-    "providers": 0,
-    "diagnostics": 0,
+    "pharma": 10,
+    "providers": 1,
+    "diagnostics": 1,
     "healthtech": 0
   },
   "sourcesUsed": [
     "ET Healthworld",
     "Economic Times Pharma",
-    "Healthcare MEA",
-    "Medical Dialogues Pharma"
+    "Lupin Updates",
+    "Medical Dialogues Pharma",
+    "Zawya Pharmaceuticals"
   ],
   "segments": {
     "pharma": [
@@ -33,7 +34,7 @@
         "category": "Approval",
         "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-45226,resizemode-75,msid-136497681/industry/healthcare/biotech/pharmaceuticals/glenmark-usa-settles-antitrust-litigation-for-usd-6-6-million.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/glenmark-usa-settles-antitrust-litigation-for-usd-6-6-million/articleshow/136497681.cms",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-glenmark-usa-settles-antitrust-litigation-for-usd-6-6-million"
       },
@@ -50,7 +51,7 @@
         "category": "Industry Update",
         "image": "https://etimg.etb2bimg.com/thumb/msid-136494849,imgsize-347677,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/aiims-nagpur-set-for-expansion-bed-strength-to-reach-1500.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/aiims-nagpur-set-for-expansion-bed-strength-to-reach-1500/136494849",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-aiims-nagpur-set-for-expansion-bed-strength-to-reach-1-500"
       },
@@ -67,26 +68,9 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2023/01/10/197265-aurobindo-pharma-2.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/aurobindo-pharmas-auroactive-pharma-facility-receives-usfda-eir-after-2-observations-184713",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-aurobindo-pharma-s-auroactive-pharma-facility-receives-usfda-eir-after-2"
-      },
-      {
-        "id": "2026-12-06-ono-pharma-secures-fda-accelerated-approval-for-velexbru-in-us-brain-can",
-        "title": "Ono Pharma secures FDA accelerated approval for Velexbru in US brain cancer market | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "Velexbru's approval adds another marketed oncology product to Ono's portfolio following its 2024 acquisition of Deciphera Pharmaceuticals for approximately US$2.4 billion.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-06T07:42:22.000Z",
-        "publishedLabel": "December 6, 2026",
-        "category": "Approval",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-06T103628.765.png",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/06/ono-pharma-secures-fda-accelerated-approval-for-velexbru-in-us-brain-cancer-market/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-ono-pharma-secures-fda-accelerated-approval-for-velexbru-in-us-brain-can"
       },
       {
         "id": "2026-12-06-zydus-healthcare-secures-partial-relief-in-rs-3-87-million-gst-demand-an",
@@ -101,43 +85,9 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2024/05/04/237509-gst.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/zydus-healthcare-secures-partial-relief-in-rs-387-million-gst-demand-and-penalty-184716",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-zydus-healthcare-secures-partial-relief-in-rs-3-87-million-gst-demand-an"
-      },
-      {
-        "id": "2026-12-06-jeyou-pharmaceutical-raises-us-255m-to-advance-40-drug-pipeline-in-china",
-        "title": "JeYou Pharmaceutical raises US$255M to advance 40-drug pipeline in China | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "The latest funding follows a 1.85-billion-yuan (US$280 million) Series A round completed in January, bringing the company's fundraising activity this year to US$535 million.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-06T08:00:50.000Z",
-        "publishedLabel": "December 6, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-06T105752.727.png",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/06/jeyou-pharmaceutical-raises-us255m-to-advance-40-drug-pipeline-in-china/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-jeyou-pharmaceutical-raises-us-255m-to-advance-40-drug-pipeline-in-china"
-      },
-      {
-        "id": "2026-12-06-bristol-myers-squibb-opens-us-530m-cancer-research-centre-in-san-diego-h",
-        "title": "Bristol Myers Squibb opens US$530M cancer research centre in San Diego | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "The five-storey facility covers 427,000 square feet and was designed primarily for cancer research, with a focus on targeted protein degradation.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-06T07:34:40.000Z",
-        "publishedLabel": "December 6, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-06T102720.864.png",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/06/bristol-myers-squibb-opens-us530m-cancer-research-centre-in-san-diego/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-bristol-myers-squibb-opens-us-530m-cancer-research-centre-in-san-diego-h"
       },
       {
         "id": "2026-12-06-piramal-pharma-closes-usfda-inspection-at-uk-s-morpeth-facility-with-vai",
@@ -152,7 +102,7 @@
         "category": "Manufacturing",
         "image": "https://medicaldialogues.in/h-upload/2024/02/29/233282-usfda-inspection-50-1.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/piramal-pharma-closes-usfda-inspection-at-uks-morpeth-facility-with-vai-classification-184715",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-piramal-pharma-closes-usfda-inspection-at-uk-s-morpeth-facility-with-vai"
       },
@@ -169,7 +119,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2024/01/20/230651-dr-reddys-new-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/dr-reddys-appoints-former-sun-pharma-executive-s-damodharan-as-api-business-ceo-184714",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-dr-reddy-s-appoints-former-sun-pharma-executive-s-damodharan-as-api-busi"
       },
@@ -186,9 +136,26 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2025/09/06/300073-essential-medicines.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/maharashtra-fda-flags-medicines-sold-at-over-1000-markup-seeks-major-drug-pricing-reforms-184712",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-maharashtra-fda-flags-medicines-sold-at-over-1-000-markup-seeks-major-dr"
+      },
+      {
+        "id": "2026-12-06-nclt-initiates-insolvency-proceedings-against-delius-pharmaceuticals-ove",
+        "title": "NCLT Initiates Insolvency Proceedings Against Delius Pharmaceuticals Over Rs 3.18 Crore Unpaid Dues",
+        "summary": "New Delhi: The National Company Law Tribunal (NCLT), Principal Bench, New Delhi, has admitted an insolvency petition filed by Boston Ivy Healthcare Solutions Private Limited against Delius...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-06T12:45:26.000Z",
+        "publishedLabel": "December 6, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2026/08/10/364319-images-2026-08-10t120404100.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/nclt-initiates-insolvency-proceedings-against-delius-pharmaceuticals-over-rs-318-crore-unpaid-dues-184719",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-nclt-initiates-insolvency-proceedings-against-delius-pharmaceuticals-ove"
       },
       {
         "id": "2026-12-06-karnataka-flags-72-fold-medical-supply-price-gap-calls-for-stronger-nppa",
@@ -206,10 +173,63 @@
         "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/karnataka-flags-72-fold-medical-supply-price-gap-calls-for-stronger-nppa-monitoring-184709",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-karnataka-flags-72-fold-medical-supply-price-gap-calls-for-stronger-nppa"
+      },
+      {
+        "id": "2026-12-06-rbi-s-account-aggregator-expansion-may-help-small-businesses-cross-loan-",
+        "title": "RBI's account aggregator expansion may help small businesses cross loan approval hurdle",
+        "summary": "Digital lenders expect the expansion of the Account Aggregator framework to enhance lending to small businesses. The Reserve Bank of India aims to include jointly held accounts in the framework to facilitate this process. Executives believe this move will...",
+        "source": "Lupin Updates",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-06T19:30:00.000Z",
+        "publishedLabel": "December 7, 2026",
+        "category": "Approval",
+        "image": "https://img.etimg.com/thumb/msid-136508669,width-1200,height-900,imgsize-98880,overlay-economictimes/articleshow.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/news/economy/policy/rbis-expanded-account-aggregator-framework-set-to-revolutionize-loan-approval-for-small-businesses/articleshow/136508622.cms",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-rbi-s-account-aggregator-expansion-may-help-small-businesses-cross-loan-"
       }
     ],
-    "providers": [],
-    "diagnostics": [],
+    "providers": [
+      {
+        "id": "2026-12-06-dubai-records-aed-31-66bln-in-november-property-sales-as-average-home-sa",
+        "title": "Dubai records AED 31.66bln in November property sales as average home sale values rise",
+        "summary": "Dubai recorded AED 31.66 billion in property sales, including AED 24.39 billion in residential sales and AED 7.27 billion in commercial sales",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-05T20:03:51.596Z",
+        "publishedLabel": "December 6, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/88cc989d4fea-untitled-1.gif",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.zawya.com/en/press-release/research-studies/dubai-records-aed-31.66bln-in-november-property-sales-as-average-home-sale-values-rise-2825252",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-dubai-records-aed-31-66bln-in-november-property-sales-as-average-home-sa"
+      }
+    ],
+    "diagnostics": [
+      {
+        "id": "2026-12-06-ferrari-luce-debuts-in-the-middle-east",
+        "title": "Ferrari Luce debuts in the Middle East",
+        "summary": "The latest innovative car was launched at a stunning ceremony at Yas Links Golf Club in Abu Dhabi, ahead of Casa Ferrari.",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-05T20:15:47.814Z",
+        "publishedLabel": "December 6, 2026",
+        "category": "Industry Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/013d2455a819-img-26-hero-shot-1.jpg",
+        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
+        "justIn": false,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/ferrari-luce-debuts-in-the-middle-east-2825255",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-ferrari-luce-debuts-in-the-middle-east"
+      }
+    ],
     "healthtech": []
   },
   "thbActions": [
@@ -239,19 +259,35 @@
     },
     {
       "segment": "pharma",
-      "articleId": "2026-12-06-ono-pharma-secures-fda-accelerated-approval-for-velexbru-in-us-brain-can",
-      "title": "Ono Pharma secures FDA accelerated approval for Velexbru in US brain cancer market | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-      "source": "Healthcare MEA",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "pharma",
       "articleId": "2026-12-06-zydus-healthcare-secures-partial-relief-in-rs-3-87-million-gst-demand-an",
       "title": "Zydus Healthcare Secures Partial Relief in Rs 3.87 Million GST Demand and Penalty",
       "source": "Medical Dialogues Pharma",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-12-06-piramal-pharma-closes-usfda-inspection-at-uk-s-morpeth-facility-with-vai",
+      "title": "Piramal Pharma Closes USFDA Inspection at UK's Morpeth Facility with VAI Classification",
+      "source": "Medical Dialogues Pharma",
+      "solution": "THB Commercial Analytics",
+      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-12-06-dubai-records-aed-31-66bln-in-november-property-sales-as-average-home-sa",
+      "title": "Dubai records AED 31.66bln in November property sales as average home sale values rise",
+      "source": "Zawya Pharmaceuticals",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+    },
+    {
+      "segment": "diagnostics",
+      "articleId": "2026-12-06-ferrari-luce-debuts-in-the-middle-east",
+      "title": "Ferrari Luce debuts in the Middle East",
+      "source": "Zawya Pharmaceuticals",
+      "solution": "THB Diagnostics CRM",
+      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     }
   ]
 }

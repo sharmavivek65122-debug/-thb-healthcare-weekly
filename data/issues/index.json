@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:49:22.613Z",
+  "updatedAt": "2026-12-06T21:26:34.452Z",
   "latestIssueKey": "2026-12-06",
   "issues": [
     {
@@ -32,7 +32,7 @@
       "rangeLabel": "Nov 1 - Nov 7, 2026",
       "status": "published",
       "coverage": {
-        "pharma": 3,
+        "pharma": 2,
         "providers": 11,
         "diagnostics": 0,
         "healthtech": 0
@@ -80,9 +80,9 @@
       "rangeLabel": "Nov 29 - Dec 5, 2026",
       "status": "published",
       "coverage": {
-        "pharma": 34,
-        "providers": 3,
-        "diagnostics": 8,
+        "pharma": 35,
+        "providers": 2,
+        "diagnostics": 7,
         "healthtech": 0
       }
     },
@@ -92,9 +92,9 @@
       "rangeLabel": "Dec 6 - Dec 12, 2026",
       "status": "live",
       "coverage": {
-        "pharma": 11,
-        "providers": 0,
-        "diagnostics": 0,
+        "pharma": 10,
+        "providers": 1,
+        "diagnostics": 1,
         "healthtech": 0
       }
     }
