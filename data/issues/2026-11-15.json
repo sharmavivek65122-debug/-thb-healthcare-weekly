@@ -5,17 +5,15 @@
   "startDate": "2026-11-14T18:30:00.000Z",
   "endDate": "2026-11-20T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-06T21:26:34.452Z",
+  "updatedAt": "2026-12-07T15:58:01.160Z",
   "coverage": {
     "pharma": 1,
-    "providers": 4,
-    "diagnostics": 3,
+    "providers": 0,
+    "diagnostics": 1,
     "healthtech": 0
   },
   "sourcesUsed": [
     "BioSpectrum India Healthcare",
-    "ET Healthworld Diagnostics",
-    "ET Healthworld Hospitals",
     "Janssen India Media"
   ],
   "segments": {
@@ -38,111 +36,8 @@
         "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-johnson-and-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecif"
       }
     ],
-    "providers": [
-      {
-        "id": "2026-11-15-aiims-bhubaneswar-inaugurates-advanced-diagnostic-labs-boosts-testing-ca",
-        "title": "AIIMS Bhubaneswar inaugurates advanced diagnostic labs, boosts testing capabilities",
-        "summary": "Antenatal and newborn screening, immunology and high-performance liquid chromatography laboratories, established under the department of biochemistry, were inaugurated by Ashutosh Biswas, executive director and CEO of AIIMS Bhubaneswar.",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-17T02:16:39.000Z",
-        "publishedLabel": "November 17, 2026",
-        "category": "AI Care Delivery",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135907490,imgsize-114114,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/aiims-bhubaneswar-inaugurates-advanced-diagnostic-labs-boosts-testing-capabilities.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/aiims-bhubaneswar-inaugurates-advanced-diagnostic-labs-boosts-testing-capabilities/135907490",
-        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-aiims-bhubaneswar-inaugurates-advanced-diagnostic-labs-boosts-testing-ca"
-      },
-      {
-        "id": "2026-11-15-apollo-homecare-launches-90-minute-doctor-at-home-service-in-gurugram",
-        "title": "Apollo Homecare launches 90 minute doctor-at-home service in Gurugram",
-        "summary": "The service, which carries a flat consultation fee of R s3,500, is being rolled out as a pilot alongside the opening of Apollo Hospitals Gurgaon.",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-16T09:45:22.000Z",
-        "publishedLabel": "November 16, 2026",
-        "category": "Hospital",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135881628,imgsize-55600,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/apollo-homecare-launches-90-minute-doctor-at-home-service-in-gurugram.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/apollo-homecare-launches-90-minute-doctor-at-home-service-in-gurugram/135881628",
-        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-apollo-homecare-launches-90-minute-doctor-at-home-service-in-gurugram"
-      },
-      {
-        "id": "2026-11-15-aster-dm-quality-care-to-open-300-bed-hospital-in-hyderabad",
-        "title": "Aster DM Quality Care to open 300-bed hospital in Hyderabad",
-        "summary": "The healthcare major said the upcoming facility was developed with an investment of Rs 500 crore and spread across 3 lakh sq. ft.",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-16T02:15:12.000Z",
-        "publishedLabel": "November 16, 2026",
-        "category": "Hospital",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135869845,imgsize-81799,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/aster-dm-quality-care-to-open-300-bed-hospital-in-hyderabad.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/aster-dm-quality-care-to-open-300-bed-hospital-in-hyderabad/135869845",
-        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-aster-dm-quality-care-to-open-300-bed-hospital-in-hyderabad"
-      },
-      {
-        "id": "2026-11-15-blackstone-backed-aster-dm-in-talks-to-acquire-rival-hospitals-in-deeper",
-        "title": "Blackstone-backed Aster DM in talks to acquire rival hospitals in deeper India push",
-        "summary": "Aster DM Quality Care Ltd. is currently in discussions to purchase hospitals from Narayana Hrudayalaya Ltd. The deal is valued at approximately $150 million and could enhance Aster DM's market position. Interest in consolidation within India's healthcare...",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-20T06:10:50.000Z",
-        "publishedLabel": "November 20, 2026",
-        "category": "Hospital",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-136015710,imgsize-122780,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/blackstone-backed-aster-dm-in-talks-to-acquire-rival-hospitals-in-deeper-india-push.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/blackstone-backed-aster-dm-in-talks-to-acquire-rival-hospitals-in-deeper-india-push/136015710",
-        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-blackstone-backed-aster-dm-in-talks-to-acquire-rival-hospitals-in-deeper"
-      }
-    ],
+    "providers": [],
     "diagnostics": [
-      {
-        "id": "2026-11-15-white-blood-cell-dna-may-strengthen-not-dilute-cancer-signals-in-blood-t",
-        "title": "White blood cell DNA may strengthen, not dilute, cancer signals in blood tests: Indian Study",
-        "summary": "A four-year study spanning 43 hospitals across India has uncovered an unexpected biological link between tumour DNA and immune-cell activity, offering new insights into blood-based early cancer detection. Published in the Proceedings of the National Academy...",
-        "source": "ET Healthworld Diagnostics",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-19T07:17:03.000Z",
-        "publishedLabel": "November 19, 2026",
-        "category": "Cancer Testing",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135981120,imgsize-83934,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/white-blood-cell-dna-may-strengthen-not-dilute-cancer-signals-in-blood-tests-indian-study.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/white-blood-cell-dna-may-strengthen-not-dilute-cancer-signals-in-blood-tests-indian-study/135981120",
-        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-white-blood-cell-dna-may-strengthen-not-dilute-cancer-signals-in-blood-t"
-      },
-      {
-        "id": "2026-11-15-max-lab-opens-new-diagnostic-laboratory-in-panipat",
-        "title": "Max Lab opens new diagnostic laboratory in Panipat",
-        "summary": "The new laboratory aims to address the growing demand for reliable and advanced diagnostic services in Tier II cities, Max Lab said.",
-        "source": "ET Healthworld Diagnostics",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-17T09:16:44.000Z",
-        "publishedLabel": "November 17, 2026",
-        "category": "Diagnostics",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135918748,imgsize-174724,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/max-lab-opens-new-diagnostic-laboratory-in-panipat.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/max-lab-opens-new-diagnostic-laboratory-in-panipat/135918748",
-        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-max-lab-opens-new-diagnostic-laboratory-in-panipat"
-      },
       {
         "id": "2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b",
         "title": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
@@ -171,54 +66,6 @@
       "source": "Janssen India Media",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-11-15-aiims-bhubaneswar-inaugurates-advanced-diagnostic-labs-boosts-testing-ca",
-      "title": "AIIMS Bhubaneswar inaugurates advanced diagnostic labs, boosts testing capabilities",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-11-15-apollo-homecare-launches-90-minute-doctor-at-home-service-in-gurugram",
-      "title": "Apollo Homecare launches 90 minute doctor-at-home service in Gurugram",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-11-15-aster-dm-quality-care-to-open-300-bed-hospital-in-hyderabad",
-      "title": "Aster DM Quality Care to open 300-bed hospital in Hyderabad",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-11-15-blackstone-backed-aster-dm-in-talks-to-acquire-rival-hospitals-in-deeper",
-      "title": "Blackstone-backed Aster DM in talks to acquire rival hospitals in deeper India push",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-11-15-white-blood-cell-dna-may-strengthen-not-dilute-cancer-signals-in-blood-t",
-      "title": "White blood cell DNA may strengthen, not dilute, cancer signals in blood tests: Indian Study",
-      "source": "ET Healthworld Diagnostics",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-11-15-max-lab-opens-new-diagnostic-laboratory-in-panipat",
-      "title": "Max Lab opens new diagnostic laboratory in Panipat",
-      "source": "ET Healthworld Diagnostics",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     },
     {
       "segment": "diagnostics",

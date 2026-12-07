@@ -5,175 +5,19 @@
   "startDate": "2026-11-07T18:30:00.000Z",
   "endDate": "2026-11-13T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-06T21:26:34.452Z",
+  "updatedAt": "2026-12-07T15:58:01.160Z",
   "coverage": {
     "pharma": 0,
-    "providers": 4,
-    "diagnostics": 2,
+    "providers": 0,
+    "diagnostics": 0,
     "healthtech": 0
   },
-  "sourcesUsed": [
-    "ET Healthworld Diagnostics",
-    "ET Healthworld Hospitals"
-  ],
+  "sourcesUsed": [],
   "segments": {
     "pharma": [],
-    "providers": [
-      {
-        "id": "2026-11-08-manipal-posts-3-399-cr-in-q2-fy27-net-profit-rises-21-6",
-        "title": "Manipal posts ₹ 3,399 cr in Q2 FY27, net profit rises 21.6%",
-        "summary": "Consolidated ARPOB stood at Rs 70,600 per day; excluding Sahyadri, ARPOB was Rs 76,600 per day, up 8.5 per cent. Inpatient volumes grew 35.0 per cent to approximately 169,000 and outpatient volumes rose 27.2 per cent to approximately 1.74 million.",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-13T11:33:27.000Z",
-        "publishedLabel": "November 13, 2026",
-        "category": "Patient Care",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135801358,imgsize-154983,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/manipal-posts-3399-cr-in-q2-fy27-net-profit-rises-21-6.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/manipal-posts-3399-cr-in-q2-fy27-net-profit-rises-21-6/135801358",
-        "articlePath": "/article.html?issue=2026-11-08&article=2026-11-08-manipal-posts-3-399-cr-in-q2-fy27-net-profit-rises-21-6"
-      },
-      {
-        "id": "2026-11-08-metropolis-3-0-to-build-a-profitable-business-through-capacity-science-a",
-        "title": "Metropolis 3.0 to Build a Profitable Business Through Capacity, Science and Technology Investments",
-        "summary": "Metropolis Healthcare is banking on a richer test mix, higher network utilisation and operational efficiencies to drive growth and margin expansion, following a 10 per cent rise in patient volumes and 11 per cent growth in test volumes without a price...",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-12T06:14:05.000Z",
-        "publishedLabel": "November 12, 2026",
-        "category": "Expansion",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135757927,imgsize-113492,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/metropolis-3-0-to-build-a-profitable-business-through-capacity-science-and-technology-investments.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/metropolis-3-0-to-build-a-profitable-business-through-capacity-science-and-technology-investments/135757927",
-        "articlePath": "/article.html?issue=2026-11-08&article=2026-11-08-metropolis-3-0-to-build-a-profitable-business-through-capacity-science-a"
-      },
-      {
-        "id": "2026-11-08-cci-clears-advent-international-s-rs-3-150-crore-investment-in-yatharth-",
-        "title": "CCI clears Advent International's Rs 3,150 crore investment in Yatharth Hospital",
-        "summary": "In September, Yatharth Hospital and Trauma Care Services announced that Advent International has entered into a definitive agreement to invest Rs 3,150 crore of primary capital in the company.",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-11T05:34:35.000Z",
-        "publishedLabel": "November 11, 2026",
-        "category": "Hospital",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135727072,imgsize-83631,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/cci-clears-advent-internationals-rs-3150-crore-investment-in-yatharth-hospital.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/cci-clears-advent-internationals-rs-3150-crore-investment-in-yatharth-hospital/135727072",
-        "articlePath": "/article.html?issue=2026-11-08&article=2026-11-08-cci-clears-advent-international-s-rs-3-150-crore-investment-in-yatharth-"
-      },
-      {
-        "id": "2026-11-08-new-aiims-hospitals-record-over-6-crore-opd-consultations-since-2021-22",
-        "title": "New AIIMS hospitals record over 6 crore OPD consultations since 2021-22",
-        "summary": "The achievement reflects the growing reach of these institutions and their contribution to bringing specialised tertiary healthcare services closer to people across the country, the ministry said.",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-11T02:22:09.000Z",
-        "publishedLabel": "November 11, 2026",
-        "category": "Hospital",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135722784,imgsize-85613,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/new-aiims-hospitals-record-over-6-crore-opd-consultations-since-2021-22.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/new-aiims-hospitals-record-over-6-crore-opd-consultations-since-2021-22/135722784",
-        "articlePath": "/article.html?issue=2026-11-08&article=2026-11-08-new-aiims-hospitals-record-over-6-crore-opd-consultations-since-2021-22"
-      }
-    ],
-    "diagnostics": [
-      {
-        "id": "2026-11-08-liquid-biopsy-can-significantly-ease-financial-burden-for-cancer-patient",
-        "title": "'Liquid Biopsy can Significantly Ease Financial Burden for Cancer Patients'",
-        "summary": "Liquid biopsy, a blood-based test that detects and analyses cancer-related biomarkers, is gaining ground as a tool to monitor disease progression and guide treatment decisions. Scientists Catherine Alix-Panabieres and Klaus Pantel, who coined the term in...",
-        "source": "ET Healthworld Diagnostics",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-09T05:16:40.000Z",
-        "publishedLabel": "November 9, 2026",
-        "category": "Cancer Testing",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135671766,imgsize-23300,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/liquid-biopsy-can-significantly-ease-financial-burden-for-cancer-patients.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/liquid-biopsy-can-significantly-ease-financial-burden-for-cancer-patients/135671766",
-        "articlePath": "/article.html?issue=2026-11-08&article=2026-11-08-liquid-biopsy-can-significantly-ease-financial-burden-for-cancer-patient"
-      },
-      {
-        "id": "2026-11-08-urine-biomarker-may-offer-new-way-to-flag-cancer-risk-in-india-study-sug",
-        "title": "Urine biomarker may offer new way to flag cancer risk in India, study suggests",
-        "summary": "The research, published in Cancer Epidemiology, Biomarkers & Prevention last week, found that the profile of certain molecules in urine could help predict the risk of developing multiple cancers over five years.",
-        "source": "ET Healthworld Diagnostics",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-13T10:00:28.000Z",
-        "publishedLabel": "November 13, 2026",
-        "category": "Cancer Testing",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135798116,imgsize-67916,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/urine-biomarker-may-offer-new-way-to-flag-cancer-risk-in-india-study-suggests.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/urine-biomarker-may-offer-new-way-to-flag-cancer-risk-in-india-study-suggests/135798116",
-        "articlePath": "/article.html?issue=2026-11-08&article=2026-11-08-urine-biomarker-may-offer-new-way-to-flag-cancer-risk-in-india-study-sug"
-      }
-    ],
+    "providers": [],
+    "diagnostics": [],
     "healthtech": []
   },
-  "thbActions": [
-    {
-      "segment": "providers",
-      "articleId": "2026-11-08-manipal-posts-3-399-cr-in-q2-fy27-net-profit-rises-21-6",
-      "title": "Manipal posts ₹ 3,399 cr in Q2 FY27, net profit rises 21.6%",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-11-08-metropolis-3-0-to-build-a-profitable-business-through-capacity-science-a",
-      "title": "Metropolis 3.0 to Build a Profitable Business Through Capacity, Science and Technology Investments",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-11-08-cci-clears-advent-international-s-rs-3-150-crore-investment-in-yatharth-",
-      "title": "CCI clears Advent International's Rs 3,150 crore investment in Yatharth Hospital",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-11-08-new-aiims-hospitals-record-over-6-crore-opd-consultations-since-2021-22",
-      "title": "New AIIMS hospitals record over 6 crore OPD consultations since 2021-22",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-11-08-liquid-biopsy-can-significantly-ease-financial-burden-for-cancer-patient",
-      "title": "'Liquid Biopsy can Significantly Ease Financial Burden for Cancer Patients'",
-      "source": "ET Healthworld Diagnostics",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-11-08-urine-biomarker-may-offer-new-way-to-flag-cancer-risk-in-india-study-sug",
-      "title": "Urine biomarker may offer new way to flag cancer risk in India, study suggests",
-      "source": "ET Healthworld Diagnostics",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    }
-  ]
+  "thbActions": []
 }

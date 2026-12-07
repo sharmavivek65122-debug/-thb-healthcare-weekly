@@ -5,16 +5,14 @@
   "startDate": "2026-10-17T18:30:00.000Z",
   "endDate": "2026-10-23T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-06T21:26:34.452Z",
+  "updatedAt": "2026-12-07T15:58:01.160Z",
   "coverage": {
     "pharma": 1,
-    "providers": 4,
-    "diagnostics": 4,
+    "providers": 0,
+    "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
-    "ET Healthworld Diagnostics",
-    "ET Healthworld Hospitals",
     "Lupin Updates"
   ],
   "segments": {
@@ -37,146 +35,8 @@
         "articlePath": "/article.html?issue=2026-10-18&article=2026-10-18-pharma-q2-outlook-pricing-pressure-us-competition-to-weigh-on-select-pla"
       }
     ],
-    "providers": [
-      {
-        "id": "2026-10-18-what-india-s-affordability-debate-is-missing-the-real-cost-behind-the-ro",
-        "title": "What India's Affordability Debate Is Missing: The Real Cost Behind the Room",
-        "summary": "Why hospital costs go beyond room tariffs and why patients choose private healthcare.",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-10-24T08:33:03.000Z",
-        "publishedLabel": "October 24, 2026",
-        "category": "Hospital",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135165992,imgsize-95995,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/what-indias-affordability-debate-is-missing-the-real-cost-behind-the-room.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/what-indias-affordability-debate-is-missing-the-real-cost-behind-the-room/135165992",
-        "articlePath": "/article.html?issue=2026-10-18&article=2026-10-18-what-india-s-affordability-debate-is-missing-the-real-cost-behind-the-ro"
-      },
-      {
-        "id": "2026-10-18-aiims-madurai-set-to-start-150-bed-services-in-january-2027-mp-confirms",
-        "title": "AIIMS Madurai set to start 150-bed services in January 2027, MP confirms",
-        "summary": "AIIMS Madurai is preparing to launch its first phase with 150 beds in January 2027. The Centre has separately told the Madras High Court that full-fledged outpatient services are expected to begin on January 1.",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-10-22T06:00:48.000Z",
-        "publishedLabel": "October 22, 2026",
-        "category": "Patient Care",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135108818,imgsize-80684,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/aiims-madurai-set-to-start-150-bed-services-in-january-2027-mp-confirms.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/aiims-madurai-set-to-start-150-bed-services-in-january-2027-mp-confirms/135108818",
-        "articlePath": "/article.html?issue=2026-10-18&article=2026-10-18-aiims-madurai-set-to-start-150-bed-services-in-january-2027-mp-confirms"
-      },
-      {
-        "id": "2026-10-18-tata-trusts-plans-network-of-40-50-not-for-profit-hospitals-across-india",
-        "title": "Tata Trusts plans network of 40-50 not-for-profit hospitals across India: Noel Tata",
-        "summary": "Tata Trusts is working towards establishing a network of 40 to 50 not-for-profit general hospitals across India to make quality healthcare more affordable and accessible, Chairman Noel Tata said in the Trusts' Annual Report for 2025-26.",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-10-19T02:00:04.000Z",
-        "publishedLabel": "October 19, 2026",
-        "category": "Hospital",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135037647,imgsize-88488,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/tata-trusts-plans-network-of-40-50-not-for-profit-hospitals-across-india-noel-tata.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/tata-trusts-plans-network-of-40-50-not-for-profit-hospitals-across-india-noel-tata/135037647",
-        "articlePath": "/article.html?issue=2026-10-18&article=2026-10-18-tata-trusts-plans-network-of-40-50-not-for-profit-hospitals-across-india"
-      },
-      {
-        "id": "2026-10-18-supreme-court-dismisses-appeals-by-dcb-bank-and-ubs-against-fortis-audit",
-        "title": "Supreme Court dismisses appeals by DCB Bank and UBS against Fortis audit",
-        "summary": "The Supreme Court recently dismissed appeals by DCB Bank and UBS Management Services regarding a forensic audit. This audit pertains to transactions linked to Fortis Healthcare and its former promoters. The audit was initially ordered by the Delhi High Court...",
-        "source": "ET Healthworld Hospitals",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-10-18T17:10:47.000Z",
-        "publishedLabel": "October 18, 2026",
-        "category": "AI Care Delivery",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135032219,imgsize-121778,width-1200,height=627,overlay-ethealth,resizemode-75/hospitals/supreme-court-dismisses-appeals-by-dcb-bank-and-ubs-against-fortis-audit.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/hospitals/supreme-court-dismisses-appeals-by-dcb-bank-and-ubs-against-fortis-audit/135032219",
-        "articlePath": "/article.html?issue=2026-10-18&article=2026-10-18-supreme-court-dismisses-appeals-by-dcb-bank-and-ubs-against-fortis-audit"
-      }
-    ],
-    "diagnostics": [
-      {
-        "id": "2026-10-18-indian-ai-based-test-helps-identify-early-stage-breast-cancer-patients-w",
-        "title": "Indian AI-based test helps identify early-stage breast cancer patients who may avoid chemotherapy",
-        "summary": "OncoStem Diagnostics’ CanAssist Breast test assesses the risk of cancer recurrence in certain early-stage breast cancer patients, helping doctors make more informed decisions about chemotherapy.",
-        "source": "ET Healthworld Diagnostics",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-10-21T11:36:18.000Z",
-        "publishedLabel": "October 21, 2026",
-        "category": "Diagnostics",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135091135,imgsize-130285,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/indian-ai-based-test-helps-identify-early-stage-breast-cancer-patients-who-may-avoid-chemotherapy.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/indian-ai-based-test-helps-identify-early-stage-breast-cancer-patients-who-may-avoid-chemotherapy/135091135",
-        "articlePath": "/article.html?issue=2026-10-18&article=2026-10-18-indian-ai-based-test-helps-identify-early-stage-breast-cancer-patients-w"
-      },
-      {
-        "id": "2026-10-18-stricter-diagnostic-lab-rules-for-cghs-fuel-double-standards-charge",
-        "title": "Stricter diagnostic lab rules for CGHS fuel double standards charge",
-        "summary": "Under the Clinical Establishment Rules, laboratories are divided into three categories - basic composite, medium and advanced. The standards prescribe the scope of services, infrastructure, equipment, human resources, record maintenance and other operational...",
-        "source": "ET Healthworld Diagnostics",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-10-22T05:50:37.000Z",
-        "publishedLabel": "October 22, 2026",
-        "category": "Diagnostics",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135108829,imgsize-82680,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/stricter-diagnostic-lab-rules-for-cghs-fuel-double-standards-charge.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/stricter-diagnostic-lab-rules-for-cghs-fuel-double-standards-charge/135108829",
-        "articlePath": "/article.html?issue=2026-10-18&article=2026-10-18-stricter-diagnostic-lab-rules-for-cghs-fuel-double-standards-charge"
-      },
-      {
-        "id": "2026-10-18-buyout-firm-eqt-to-acquire-qiagen-for-10-8-billion",
-        "title": "Buyout firm EQT to acquire Qiagen for $10.8 billion",
-        "summary": "The buyout ends years of takeover speculation surrounding the European diagnostics firm and reflects increasing private-equity appetite in the sector, where growing demand for molecular testing has made companies attractive acquisition targets.",
-        "source": "ET Healthworld Diagnostics",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-10-22T10:24:15.000Z",
-        "publishedLabel": "October 22, 2026",
-        "category": "Diagnostics",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135115711,imgsize-132536,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/buyout-firm-eqt-to-acquire-qiagen-for-10-8-billion.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/buyout-firm-eqt-to-acquire-qiagen-for-10-8-billion/135115711",
-        "articlePath": "/article.html?issue=2026-10-18&article=2026-10-18-buyout-firm-eqt-to-acquire-qiagen-for-10-8-billion"
-      },
-      {
-        "id": "2026-10-18-leucine-rich-bio-launches-vaginal-microbiome-test",
-        "title": "Leucine Rich Bio launches vaginal microbiome test",
-        "summary": "The microbiome company said the test marks the first vaginal microbiome diagnostic available across South and Middle East Asia and builds on the company’s previous tests including, the BugSpeaks gut microbiome test and facial skin microbiome test.",
-        "source": "ET Healthworld Diagnostics",
-        "sourceHost": "health.economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-10-22T07:24:34.000Z",
-        "publishedLabel": "October 22, 2026",
-        "category": "Diagnostics",
-        "image": "https://etimg.etb2bimg.com/thumb/msid-135111395,imgsize-75016,width-1200,height=627,overlay-ethealth,resizemode-75/diagnostics/leucine-rich-bio-launches-vaginal-microbiome-test.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://health.economictimes.indiatimes.com/news/diagnostics/leucine-rich-bio-launches-vaginal-microbiome-test/135111395",
-        "articlePath": "/article.html?issue=2026-10-18&article=2026-10-18-leucine-rich-bio-launches-vaginal-microbiome-test"
-      }
-    ],
+    "providers": [],
+    "diagnostics": [],
     "healthtech": []
   },
   "thbActions": [
@@ -187,70 +47,6 @@
       "source": "Lupin Updates",
       "solution": "THB Commercial Analytics",
       "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-10-18-what-india-s-affordability-debate-is-missing-the-real-cost-behind-the-ro",
-      "title": "What India's Affordability Debate Is Missing: The Real Cost Behind the Room",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-10-18-aiims-madurai-set-to-start-150-bed-services-in-january-2027-mp-confirms",
-      "title": "AIIMS Madurai set to start 150-bed services in January 2027, MP confirms",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-10-18-tata-trusts-plans-network-of-40-50-not-for-profit-hospitals-across-india",
-      "title": "Tata Trusts plans network of 40-50 not-for-profit hospitals across India: Noel Tata",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-10-18-supreme-court-dismisses-appeals-by-dcb-bank-and-ubs-against-fortis-audit",
-      "title": "Supreme Court dismisses appeals by DCB Bank and UBS against Fortis audit",
-      "source": "ET Healthworld Hospitals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-10-18-indian-ai-based-test-helps-identify-early-stage-breast-cancer-patients-w",
-      "title": "Indian AI-based test helps identify early-stage breast cancer patients who may avoid chemotherapy",
-      "source": "ET Healthworld Diagnostics",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-10-18-stricter-diagnostic-lab-rules-for-cghs-fuel-double-standards-charge",
-      "title": "Stricter diagnostic lab rules for CGHS fuel double standards charge",
-      "source": "ET Healthworld Diagnostics",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-10-18-buyout-firm-eqt-to-acquire-qiagen-for-10-8-billion",
-      "title": "Buyout firm EQT to acquire Qiagen for $10.8 billion",
-      "source": "ET Healthworld Diagnostics",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-10-18-leucine-rich-bio-launches-vaginal-microbiome-test",
-      "title": "Leucine Rich Bio launches vaginal microbiome test",
-      "source": "ET Healthworld Diagnostics",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     }
   ]
 }

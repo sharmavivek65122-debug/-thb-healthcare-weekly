@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:26:34.452Z",
+  "updatedAt": "2026-12-07T15:58:01.160Z",
   "latestIssueKey": "2026-12-06",
   "issues": [
     {
@@ -9,8 +9,8 @@
       "status": "published",
       "coverage": {
         "pharma": 1,
-        "providers": 4,
-        "diagnostics": 4,
+        "providers": 0,
+        "diagnostics": 0,
         "healthtech": 0
       }
     },
@@ -21,8 +21,8 @@
       "status": "published",
       "coverage": {
         "pharma": 0,
-        "providers": 6,
-        "diagnostics": 1,
+        "providers": 0,
+        "diagnostics": 0,
         "healthtech": 0
       }
     },
@@ -33,7 +33,7 @@
       "status": "published",
       "coverage": {
         "pharma": 2,
-        "providers": 11,
+        "providers": 0,
         "diagnostics": 0,
         "healthtech": 0
       }
@@ -45,8 +45,8 @@
       "status": "published",
       "coverage": {
         "pharma": 0,
-        "providers": 4,
-        "diagnostics": 2,
+        "providers": 0,
+        "diagnostics": 0,
         "healthtech": 0
       }
     },
@@ -57,8 +57,8 @@
       "status": "published",
       "coverage": {
         "pharma": 1,
-        "providers": 4,
-        "diagnostics": 3,
+        "providers": 0,
+        "diagnostics": 1,
         "healthtech": 0
       }
     },
@@ -68,9 +68,9 @@
       "rangeLabel": "Nov 22 - Nov 28, 2026",
       "status": "published",
       "coverage": {
-        "pharma": 12,
-        "providers": 1,
-        "diagnostics": 1,
+        "pharma": 10,
+        "providers": 0,
+        "diagnostics": 0,
         "healthtech": 0
       }
     },
@@ -80,9 +80,9 @@
       "rangeLabel": "Nov 29 - Dec 5, 2026",
       "status": "published",
       "coverage": {
-        "pharma": 35,
-        "providers": 2,
-        "diagnostics": 7,
+        "pharma": 20,
+        "providers": 1,
+        "diagnostics": 2,
         "healthtech": 0
       }
     },
@@ -92,9 +92,9 @@
       "rangeLabel": "Dec 6 - Dec 12, 2026",
       "status": "live",
       "coverage": {
-        "pharma": 10,
-        "providers": 1,
-        "diagnostics": 1,
+        "pharma": 23,
+        "providers": 6,
+        "diagnostics": 3,
         "healthtech": 0
       }
     }
