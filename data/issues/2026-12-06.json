@@ -5,11 +5,11 @@
   "startDate": "2026-12-05T18:30:00.000Z",
   "endDate": "2026-12-11T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-08T03:07:10.020Z",
+  "updatedAt": "2026-12-08T15:46:56.752Z",
   "coverage": {
-    "pharma": 26,
-    "providers": 6,
-    "diagnostics": 3,
+    "pharma": 28,
+    "providers": 10,
+    "diagnostics": 4,
     "healthtech": 0
   },
   "sourcesUsed": [
@@ -22,6 +22,57 @@
   ],
   "segments": {
     "pharma": [
+      {
+        "id": "2026-12-06-indian-pharma-firms-seek-china-style-drug-reimbursement-system-to-boost-",
+        "title": "Indian pharma firms seek China-style drug reimbursement system to boost innovation",
+        "summary": "Indian pharmaceutical companies are seeking a China-style reimbursement system to make investments in innovative drug discovery commercially viable. An IPA-Bain report has proposed a Rs 2,000-3,000 crore national innovation fund, value-based pricing and...",
+        "source": "Economic Times Pharma",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-08T11:38:46.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Industry Update",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-95850,resizemode-75,msid-136559217/industry/healthcare/biotech/pharmaceuticals/indian-pharma-firms-seek-china-style-drug-reimbursement-system-to-boost-innovation.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/indian-pharma-firms-seek-china-style-drug-reimbursement-system-to-boost-innovation/articleshow/136559217.cms",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-indian-pharma-firms-seek-china-style-drug-reimbursement-system-to-boost-"
+      },
+      {
+        "id": "2026-12-06-astrazeneca-gets-cdsco-approval-for-breast-cancer-treatment-drug",
+        "title": "AstraZeneca gets CDSCO approval for breast cancer treatment drug",
+        "summary": "AstraZeneca Pharma India announced the approval from Central Drugs Standard Control Organisation for its drug trastuzumab deruxtecan. This drug is intended for adults with HER2-positive breast cancer who have residual cancer cells. Patients can receive this...",
+        "source": "Economic Times Pharma",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-08T07:42:50.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Approval",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-55694,resizemode-75,msid-136551741/industry/healthcare/biotech/pharmaceuticals/astrazeneca-gets-cdsco-approval-for-breast-cancer-treatment-drug.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/astrazeneca-gets-cdsco-approval-for-breast-cancer-treatment-drug/articleshow/136551741.cms",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-astrazeneca-gets-cdsco-approval-for-breast-cancer-treatment-drug"
+      },
+      {
+        "id": "2026-12-06-bharat-biotech-biofabri-to-start-late-stage-tb-vaccine-trial-in-india-ey",
+        "title": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch",
+        "summary": "Bharat Biotech plans to begin a late-stage efficacy trial of its tuberculosis vaccine MTBVAC next year. The trial will involve nearly 26,000 subjects and is expected to last three years. Bharat Biotech aims to launch the vaccine by 2031, targeting a minimum...",
+        "source": "Economic Times Pharma",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-08T09:19:15.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Launch",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-63980,resizemode-75,msid-136555118/industry/healthcare/biotech/pharmaceuticals/bharat-biotech-biofabri-to-start-late-stage-tb-vaccine-trial-in-india-eye-2031-launch.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/bharat-biotech-biofabri-to-start-late-stage-tb-vaccine-trial-in-india-eye-2031-launch/articleshow/136555118.cms",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-bharat-biotech-biofabri-to-start-late-stage-tb-vaccine-trial-in-india-ey"
+      },
       {
         "id": "2026-12-06-glenmark-usa-settles-antitrust-litigation-for-usd-6-6-million",
         "title": "Glenmark USA settles antitrust litigation for USD 6.6 million",
@@ -52,7 +103,7 @@
         "category": "Market",
         "image": "https://img.etimg.com/photo/42031747.cms",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/affordable-generics-look-to-inject-fresh-growth-in-glp-1-market/articleshow/136539871.cms",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-affordable-generics-look-to-inject-fresh-growth-in-glp-1-market"
       },
@@ -69,7 +120,7 @@
         "category": "Industry Update",
         "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-159538,resizemode-75,msid-136539712/industry/healthcare/biotech/pharmaceuticals/cancer-drug-price-cuts-show-up-in-declining-november-sales-value-data.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/cancer-drug-price-cuts-show-up-in-declining-november-sales-value-data/articleshow/136539712.cms",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-cancer-drug-price-cuts-show-up-in-declining-november-sales-value-data"
       },
@@ -91,21 +142,38 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-zydus-life-to-buy-global-rights-to-richter-s-proposed-copy-of-blood-diso"
       },
       {
-        "id": "2026-12-06-fda-approves-roche-s-gazyva-for-systemic-lupus-erythematosus-healthcare-",
-        "title": "FDA approves Roche’s Gazyva for systemic lupus erythematosus | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "Gazyva, originally developed for cancer, now offers another biologic treatment option for SLE, the most common form of lupus.",
+        "id": "2026-12-06-government-of-maharashtra-join-hands-with-medtronic-to-strengthen-stroke",
+        "title": "Government of Maharashtra join hands with Medtronic to strengthen stroke care pathways across the state",
+        "summary": "Medtronic and the Government of Maharashtra have signed a Memorandum of Understanding (MoU) to strengthen stroke care across government medical colleges and hospitals in the state through a Hub-and-Spoke model. This partnership builds on the proposal approved...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-08T06:48:47.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Partnership",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/08121838/New-Project-3-2.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/government-of-maharashtra-join-hands-with-medtronic-to-strengthen-stroke-care-pathways-across-the-state/456164/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-government-of-maharashtra-join-hands-with-medtronic-to-strengthen-stroke"
+      },
+      {
+        "id": "2026-12-06-us-fda-reviews-mrna-quality-standards-ahead-of-moderna-cancer-vaccine-su",
+        "title": "US FDA reviews mRNA quality standards ahead of Moderna cancer vaccine submission | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "In February 2026, the FDA initially declined to review Moderna's seasonal influenza vaccine, mFlusiva, before the agency eventually approved it in August following a positive recommendation f ...",
         "source": "Healthcare MEA",
         "sourceHost": "healthcaremea.com",
         "region": "Middle East",
         "country": "Middle East",
-        "publishedAt": "2026-12-07T08:41:26.000Z",
-        "publishedLabel": "December 7, 2026",
+        "publishedAt": "2026-12-08T08:15:19.000Z",
+        "publishedLabel": "December 8, 2026",
         "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-07T102848.114.png",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-08T111141.008.png",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/07/fda-approves-roches-gazyva-for-systemic-lupus-erythematosus/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-fda-approves-roche-s-gazyva-for-systemic-lupus-erythematosus-healthcare-"
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/08/us-fda-reviews-mrna-quality-standards-ahead-of-moderna-cancer-vaccine-submission/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-us-fda-reviews-mrna-quality-standards-ahead-of-moderna-cancer-vaccine-su"
       },
       {
         "id": "2026-12-06-aurobindo-pharma-s-auroactive-pharma-facility-receives-usfda-eir-after-2",
@@ -125,21 +193,21 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-aurobindo-pharma-s-auroactive-pharma-facility-receives-usfda-eir-after-2"
       },
       {
-        "id": "2026-12-06-ono-pharma-secures-fda-accelerated-approval-for-velexbru-in-us-brain-can",
-        "title": "Ono Pharma secures FDA accelerated approval for Velexbru in US brain cancer market | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "Velexbru's approval adds another marketed oncology product to Ono's portfolio following its 2024 acquisition of Deciphera Pharmaceuticals for approximately US$2.4 billion.",
+        "id": "2026-12-06-dr-reddy-s-secures-us-fda-approval-for-two-denosumab-biosimilars-healthc",
+        "title": "Dr. Reddy’s secures US FDA approval for two denosumab biosimilars | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "The FDA based its approval on the totality of evidence demonstrating biosimilarity, including comparative analytical assessments, clinical efficacy, immunogenicity, pharmacokinetic and pharmacodyn ...",
         "source": "Healthcare MEA",
         "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-06T07:42:22.000Z",
-        "publishedLabel": "December 6, 2026",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-08T08:09:30.000Z",
+        "publishedLabel": "December 8, 2026",
         "category": "Approval",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-06T103628.765.png",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-08T105858.774.png",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/06/ono-pharma-secures-fda-accelerated-approval-for-velexbru-in-us-brain-cancer-market/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-ono-pharma-secures-fda-accelerated-approval-for-velexbru-in-us-brain-can"
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/08/dr-reddys-secures-us-fda-approval-for-two-denosumab-biosimilars/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-dr-reddy-s-secures-us-fda-approval-for-two-denosumab-biosimilars-healthc"
       },
       {
         "id": "2026-12-06-zydus-healthcare-secures-partial-relief-in-rs-3-87-million-gst-demand-an",
@@ -159,6 +227,23 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-zydus-healthcare-secures-partial-relief-in-rs-3-87-million-gst-demand-an"
       },
       {
+        "id": "2026-12-06-alpha-tau-invests-us-7m-in-new-hampshire-manufacturing-expansion-healthc",
+        "title": "Alpha Tau invests US$7M in New Hampshire manufacturing expansion | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "The investment will increase production capacity as Alpha Tau advances clinical development and prepares for the potential commercial launch of its treatment for solid tumours.",
+        "source": "Healthcare MEA",
+        "sourceHost": "healthcaremea.com",
+        "region": "Middle East",
+        "country": "Middle East",
+        "publishedAt": "2026-12-08T08:21:38.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Manufacturing",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-08T111645.444.png",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/08/alpha-tau-invests-us7m-in-new-hampshire-manufacturing-expansion/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-alpha-tau-invests-us-7m-in-new-hampshire-manufacturing-expansion-healthc"
+      },
+      {
         "id": "2026-12-06-glenmark-launches-generic-version-of-abbvie-s-carafate-oral-suspension-i",
         "title": "Glenmark Launches Generic Version of AbbVie's Carafate Oral Suspension in US, Targets USD 63.6 Million...",
         "summary": "New Delhi: Glenmark Pharmaceuticals Inc., USA (Glenmark) has announced the launch1 of Sucralfate Oral Suspension, 1 g/10 mL. Glenmark's Sucralfate Oral Suspension is bioequivalent and therapeutically...",
@@ -174,40 +259,6 @@
         "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/glenmark-launches-generic-version-of-abbvies-carafate-oral-suspension-in-us-targets-usd-636-million-market-184871",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-glenmark-launches-generic-version-of-abbvie-s-carafate-oral-suspension-i"
-      },
-      {
-        "id": "2026-12-06-jeyou-pharmaceutical-raises-us-255m-to-advance-40-drug-pipeline-in-china",
-        "title": "JeYou Pharmaceutical raises US$255M to advance 40-drug pipeline in China | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "The latest funding follows a 1.85-billion-yuan (US$280 million) Series A round completed in January, bringing the company's fundraising activity this year to US$535 million.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-06T08:00:50.000Z",
-        "publishedLabel": "December 6, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-06T105752.727.png",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/06/jeyou-pharmaceutical-raises-us255m-to-advance-40-drug-pipeline-in-china/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-jeyou-pharmaceutical-raises-us-255m-to-advance-40-drug-pipeline-in-china"
-      },
-      {
-        "id": "2026-12-06-bristol-myers-squibb-opens-us-530m-cancer-research-centre-in-san-diego-h",
-        "title": "Bristol Myers Squibb opens US$530M cancer research centre in San Diego | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "The five-storey facility covers 427,000 square feet and was designed primarily for cancer research, with a focus on targeted protein degradation.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-06T07:34:40.000Z",
-        "publishedLabel": "December 6, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-06T102720.864.png",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/06/bristol-myers-squibb-opens-us530m-cancer-research-centre-in-san-diego/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-bristol-myers-squibb-opens-us-530m-cancer-research-centre-in-san-diego-h"
       },
       {
         "id": "2026-12-06-sartorius-stedim-biotech-partners-with-enquyst-technologies-on-novel-pur",
@@ -239,26 +290,9 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2025/04/09/282262-autism-spectrum-disorder-2.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/cdsco-to-publish-stem-cell-trial-framework-and-caregiver-guide-for-autism-184890",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-cdsco-to-publish-stem-cell-trial-framework-and-caregiver-guide-for-autis"
-      },
-      {
-        "id": "2026-12-06-fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-medical",
-        "title": "FDA awards ECRI contract to monitor real-world performance of AI medical devices | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "The FDA has authorised more than 1,600 AI-enabled medical devices to date, increasing the need for continuous monitoring beyond pre-market testing and regulatory approval.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-07T08:39:21.000Z",
-        "publishedLabel": "December 7, 2026",
-        "category": "Approval",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-07T102848.114.png",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/07/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-medical-devices/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-medical"
       },
       {
         "id": "2026-12-06-piramal-pharma-closes-usfda-inspection-at-uk-s-morpeth-facility-with-vai",
@@ -312,6 +346,40 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-maharashtra-fda-flags-medicines-sold-at-over-1-000-markup-seeks-major-dr"
       },
       {
+        "id": "2026-12-06-botswana-vaccine-institute-appoints-dr-keabetswe-moagabo-as-substantive-",
+        "title": "Botswana Vaccine Institute appoints Dr Keabetswe Moagabo as substantive CEO | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "BVI plays a role in vaccine manufacturing and veterinary disease control, supporting animal health programmes in Botswana and the wider region.",
+        "source": "Healthcare MEA",
+        "sourceHost": "healthcaremea.com",
+        "region": "Middle East",
+        "country": "Middle East",
+        "publishedAt": "2026-12-08T07:46:57.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Manufacturing",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x902-2.png",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/08/botswana-vaccine-institute-appoints-dr-keabetswe-moagabo-as-substantive-ceo/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-botswana-vaccine-institute-appoints-dr-keabetswe-moagabo-as-substantive-"
+      },
+      {
+        "id": "2026-12-06-sidra-medicine-convenes-global-genomics-leaders-in-qatar-for-precision-h",
+        "title": "Sidra Medicine convenes global genomics leaders in Qatar for Precision Health Summit | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "Running until December 9, the summit brings together scientists, clinicians, policymakers, patient advocates and industry leaders to discuss developments in genomics, personalised healthcare and e ...",
+        "source": "Healthcare MEA",
+        "sourceHost": "healthcaremea.com",
+        "region": "Middle East",
+        "country": "Qatar",
+        "publishedAt": "2026-12-08T07:42:11.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Manufacturing",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x902-1-1.png",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/08/sidra-medicine-convenes-global-genomics-leaders-in-qatar-for-precision-health-summit/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-sidra-medicine-convenes-global-genomics-leaders-in-qatar-for-precision-h"
+      },
+      {
         "id": "2026-12-06-darknet-drug-trafficking-syndicate-busted-in-chhattisgarh-bitcoin-paymen",
         "title": "Darknet Drug Trafficking Syndicate Busted in Chhattisgarh, Bitcoin Payments, Overseas Links Under Scanner",
         "summary": "Raipur: The Raipur unit of the Narcotics Control Bureau (NCB) has busted an alleged drug trafficking syndicate operating through the darknet after conducting simultaneous raids at four locations in...",
@@ -363,6 +431,23 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-karnataka-flags-72-fold-medical-supply-price-gap-calls-for-stronger-nppa"
       },
       {
+        "id": "2026-12-06-who-reports-3-8m-lives-saved-through-improved-wash-services-since-2000-h",
+        "title": "WHO reports 3.8M lives saved through improved WASH services since 2000 | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "Unsafe WASH remains a preventable cause of death and disability, contributing to diarrhoeal diseases, undernutrition, neglected tropical diseases and respiratory infections.",
+        "source": "Healthcare MEA",
+        "sourceHost": "healthcaremea.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-08T12:48:00.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Manufacturing",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/11/image-1600x900-75.png",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/08/who-reports-3-8-million-lives-saved-through-improved-wash-services-since-2000/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-who-reports-3-8m-lives-saved-through-improved-wash-services-since-2000-h"
+      },
+      {
         "id": "2026-12-06-zydus-lifesciences-enters-deal-with-gedeon-richter-for-nplate-biosimilar",
         "title": "Zydus Lifesciences Enters Deal with Gedeon Richter for Nplate Biosimilar Targeting USD1.5 Billion Market",
         "summary": "New Delhi: India's Zydus Lifesciences said on Monday it will acquire worldwide rights to RGB-17, Gedeon Richter's proposed biosimilar of blockbuster blood disorder drug Nplate, expanding the Indian...",
@@ -397,40 +482,6 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-former-drug-control-officer-acquitted-in-2021-bribery-case-contractual-p"
       },
       {
-        "id": "2026-12-06-mauritius-updates-public-health-emergency-risk-assessment-for-2027-2032-",
-        "title": "Mauritius updates public health emergency risk assessment for 2027–2032 | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "The updated assessment will inform the development of Mauritius' National Action Plan for Health Security (NAPHS) 2027–2032.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-07T07:50:44.000Z",
-        "publishedLabel": "December 7, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-07T104619.815.png",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/07/mauritius-updates-public-health-emergency-risk-assessment-for-2027-2032/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-mauritius-updates-public-health-emergency-risk-assessment-for-2027-2032-"
-      },
-      {
-        "id": "2026-12-06-neuranova-raises-us-3-6m-to-advance-brain-monitoring-technology-after-fd",
-        "title": "NeuraNova raises US$3.6M to advance brain monitoring technology after FDA clearance | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "NeuraNova is targeting unmet analytical needs across emergency medicine, critical care and neurosurgery.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-07T07:27:26.000Z",
-        "publishedLabel": "December 7, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-07T102442.494.png",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/07/neuranova-raises-us3-6m-to-advance-brain-monitoring-technology-after-fda-clearance/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-neuranova-raises-us-3-6m-to-advance-brain-monitoring-technology-after-fd"
-      },
-      {
         "id": "2026-12-06-wise-expands-in-the-middle-east-launches-multi-currency-account-in-the-u",
         "title": "Wise expands in the Middle East, launches multi-currency account in the UAE",
         "summary": "Wise brings fast, low-cost international money transfers and multi-currency account to the UAE, following regulatory approval from the Central Bank",
@@ -446,26 +497,26 @@
         "justIn": false,
         "originalUrl": "https://www.zawya.com/en/press-release/wise-expands-in-the-middle-east-launches-multi-currency-account-in-the-uae-2825987",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-wise-expands-in-the-middle-east-launches-multi-currency-account-in-the-u"
-      },
-      {
-        "id": "2026-12-06-eha-signs-medentech-partnership-to-localise-infection-prevention-product",
-        "title": "EHA signs Medentech partnership to localise infection prevention products in Egypt | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "Medentech currently exports its products to more than 120 countries.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-07T08:30:03.000Z",
-        "publishedLabel": "December 7, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-07T112548.357.png",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/07/eha-signs-medentech-partnership-to-localise-infection-prevention-products-in-egypt/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-eha-signs-medentech-partnership-to-localise-infection-prevention-product"
       }
     ],
     "providers": [
+      {
+        "id": "2026-12-06-fortis-to-acquire-gleneagles-for-rs-2-182-crore-ihh-to-infuse-additional",
+        "title": "Fortis to acquire Gleneagles for Rs 2,182 crore; IHH to infuse additional Rs 2,000 crore",
+        "summary": "IHH Healthcare has announced two definitive agreements to accelerate its next phase of growth in India through its Fortis Healthcare (“Fortis”) platform. Under the proposed transactions, Northern TK Venture Pte. Ltd. (“NTK”), an indirect wholly-owned...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-08T04:05:01.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Provider Update",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/08093451/Acquisition.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/fortis-to-acquire-gleneagles-for-rs-2182-crore-ihh-to-infuse-additional-rs-2000-crore/456158/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-fortis-to-acquire-gleneagles-for-rs-2-182-crore-ihh-to-infuse-additional"
+      },
       {
         "id": "2026-12-06-healthquad-leads-inr-1-050-mn-funding-in-pathnsitu-biotechnologies",
         "title": "HealthQuad leads INR 1,050 Mn funding in PathnSitu Biotechnologies",
@@ -484,21 +535,21 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-healthquad-leads-inr-1-050-mn-funding-in-pathnsitu-biotechnologies"
       },
       {
-        "id": "2026-12-06-mubadala-and-aldar-to-commence-aed-60-bln-mixed-use-expansion-of-al-mary",
-        "title": "Mubadala and Aldar to commence AED 60+ bln mixed-use expansion of Al Maryah Island in 2027",
-        "summary": "The 1.5 million sqm city-scale development will substantially expand Al Maryah Island, the established home of Abu Dhabi Global Market (ADGM), strengthening Abu Dhabi's position as a leading international financial centre",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
+        "id": "2026-12-06-kenya-hospitals-graduate-19-surgical-specialists-at-cosecsa-2026-ceremon",
+        "title": "Kenya hospitals graduate 19 surgical specialists at COSECSA 2026 ceremony | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "The ceremony took place at the Bingu International Convention Centre (BICC) in collaboration with the Surgical Association of Malawi.",
+        "source": "Healthcare MEA",
+        "sourceHost": "healthcaremea.com",
         "region": "Middle East",
-        "country": "United Arab Emirates",
-        "publishedAt": "2026-12-07T04:27:27.554Z",
-        "publishedLabel": "December 7, 2026",
-        "category": "Expansion",
-        "image": "https://media.zawya.com/prod/images/gm_preview/13540124318e-aldar-x-mubadala-ami-expansion3.png",
+        "country": "Middle East",
+        "publishedAt": "2026-12-08T07:34:04.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Hospital",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x902-1.png",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/press-release/mubadala-and-aldar-to-commence-aed-60-bln-mixed-use-expansion-of-al-maryah-island-in-2027-2825942",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-mubadala-and-aldar-to-commence-aed-60-bln-mixed-use-expansion-of-al-mary"
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/08/kenya-hospitals-graduate-19-surgical-specialists-at-cosecsa-2026-ceremony/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-kenya-hospitals-graduate-19-surgical-specialists-at-cosecsa-2026-ceremon"
       },
       {
         "id": "2026-12-06-saudi-arabia-launches-rfq-for-umm-al-qura-university-hospital-ppp-projec",
@@ -518,6 +569,40 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-saudi-arabia-launches-rfq-for-umm-al-qura-university-hospital-ppp-projec"
       },
       {
+        "id": "2026-12-06-modon-announces-almarkaz-adgm-a-1-3-million-square-metre-masterplan-brea",
+        "title": "Modon announces AlMarkaz ADGM, a 1.3-million-square-metre masterplan, breaking ground on L’IMAD Towers",
+        "summary": "More than 14,000 homes for more than 50,000 residents and seven hotels and resorts, across three districts in one integrated masterplan",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-08T05:07:11.592Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Provider Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/ba074acabe10-almarkaz-adgmmasterplan.png",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/modon-announces-almarkaz-adgm-a-1.3-million-square-metre-masterplan-breaking-ground-on-limad-towers-2857349",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-modon-announces-almarkaz-adgm-a-1-3-million-square-metre-masterplan-brea"
+      },
+      {
+        "id": "2026-12-06-global-ports-and-logistics-company-names-albedah-as-group-ceo",
+        "title": "Global Ports and Logistics Company names AlBedah as Group CEO",
+        "summary": "GPLC will contribute to the development of the transport and logistics sector by supporting faster trade and more efficient, reliable supply chains",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "Saudi Arabia",
+        "publishedAt": "2026-12-08T04:57:00.696Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/1f2139cedfb6-faisal-saad-albedah.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/business/global-ports-and-logistics-company-names-albedah-as-group-ceo-2856838",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-global-ports-and-logistics-company-names-albedah-as-group-ceo"
+      },
+      {
         "id": "2026-12-06-wio-bank-launches-wio-islamic-on-uae-national-day",
         "title": "Wio Bank launches Wio Islamic on UAE National Day",
         "summary": "Bringing the UAE’s most loved banking experience to Islamic banking",
@@ -530,9 +615,26 @@
         "category": "Provider Update",
         "image": "https://media.zawya.com/prod/images/gm_preview/78d39c5c8599-wio-islamic-early-access-gazelle-1920x1080.png",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.zawya.com/en/press-release/companies-news/wio-bank-launches-wio-islamic-on-uae-national-day-2826200",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-wio-bank-launches-wio-islamic-on-uae-national-day"
+      },
+      {
+        "id": "2026-12-06-flydubai-confirms-order-for-150-airbus-a321neo-aircraft-worth-24bln",
+        "title": "Flydubai confirms order for 150 Airbus A321neo aircraft worth $24bln",
+        "summary": "Deliveries of the new aircraft are expected to commence in 2031",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-08T13:12:27.200Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/095f3895dfcf-2026-12-03t204319z1576317517rc280paeltehrtrmadp3emirates-aviation-flydubai.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/business/flydubai-confirms-order-for-150-airbus-a321neo-aircraft-worth-24bln-2865520",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-flydubai-confirms-order-for-150-airbus-a321neo-aircraft-worth-24bln"
       },
       {
         "id": "2026-12-06-adnoc-s-xrg-midocean-explore-joint-bid-for-australia-s-santos-bloomberg-",
@@ -547,7 +649,7 @@
         "category": "Provider Update",
         "image": "https://media.zawya.com/prod/images/gm_preview/1738e9acadf1-2026-11-11t083754z839851178rc2auga5mo8qrtrmadp3australia-energy-gas.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.zawya.com/en/business/oil-gas/adnocs-xrg-midocean-explore-joint-bid-for-australias-santos-bloomberg-news-reports-2825951",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-adnoc-s-xrg-midocean-explore-joint-bid-for-australia-s-santos-bloomberg-"
       },
@@ -570,6 +672,23 @@
       }
     ],
     "diagnostics": [
+      {
+        "id": "2026-12-06-j-p-nadda-reviews-nipah-situation-in-telangana",
+        "title": "J.P. Nadda reviews Nipah situation in Telangana",
+        "summary": "Union Minister of Health and Family Welfare, J.P. Nadda, has reviewed the evolving Nipah Virus Disease (NiVD) situation in Telangana and directed senior officials of the Union Health Ministry to ensure that all necessary technical, logistical and public...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-08T03:51:50.000Z",
+        "publishedLabel": "December 8, 2026",
+        "category": "Industry Update",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/08092140/New-Project-1-1.jpg",
+        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/j-p-nadda-reviews-nipah-situation-in-telangana/456155/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-j-p-nadda-reviews-nipah-situation-in-telangana"
+      },
       {
         "id": "2026-12-06-shankara-hospitals-joins-healthwyn-platform-to-expand-specialist-care-in",
         "title": "Shankara Hospitals joins Healthwyn platform to expand specialist care in Vidarbha",
@@ -627,6 +746,30 @@
   "thbActions": [
     {
       "segment": "pharma",
+      "articleId": "2026-12-06-indian-pharma-firms-seek-china-style-drug-reimbursement-system-to-boost-",
+      "title": "Indian pharma firms seek China-style drug reimbursement system to boost innovation",
+      "source": "Economic Times Pharma",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-12-06-astrazeneca-gets-cdsco-approval-for-breast-cancer-treatment-drug",
+      "title": "AstraZeneca gets CDSCO approval for breast cancer treatment drug",
+      "source": "Economic Times Pharma",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-12-06-bharat-biotech-biofabri-to-start-late-stage-tb-vaccine-trial-in-india-ey",
+      "title": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch",
+      "source": "Economic Times Pharma",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
       "articleId": "2026-12-06-glenmark-usa-settles-antitrust-litigation-for-usd-6-6-million",
       "title": "Glenmark USA settles antitrust litigation for USD 6.6 million",
       "source": "Economic Times Pharma",
@@ -642,28 +785,12 @@
       "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
     },
     {
-      "segment": "pharma",
-      "articleId": "2026-12-06-cancer-drug-price-cuts-show-up-in-declining-november-sales-value-data",
-      "title": "Cancer drug price cuts show up in declining November sales value data",
-      "source": "Economic Times Pharma",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "pharma",
-      "articleId": "2026-12-06-zydus-life-to-buy-global-rights-to-richter-s-proposed-copy-of-blood-diso",
-      "title": "Zydus Life to buy global rights to Richter's proposed copy of blood disorder drug Nplate",
-      "source": "Economic Times Pharma",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "pharma",
-      "articleId": "2026-12-06-fda-approves-roche-s-gazyva-for-systemic-lupus-erythematosus-healthcare-",
-      "title": "FDA approves Roche’s Gazyva for systemic lupus erythematosus | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-      "source": "Healthcare MEA",
-      "solution": "THB Commercial Analytics",
-      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
+      "segment": "providers",
+      "articleId": "2026-12-06-fortis-to-acquire-gleneagles-for-rs-2-182-crore-ihh-to-infuse-additional",
+      "title": "Fortis to acquire Gleneagles for Rs 2,182 crore; IHH to infuse additional Rs 2,000 crore",
+      "source": "Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     },
     {
       "segment": "providers",
@@ -675,9 +802,9 @@
     },
     {
       "segment": "providers",
-      "articleId": "2026-12-06-mubadala-and-aldar-to-commence-aed-60-bln-mixed-use-expansion-of-al-mary",
-      "title": "Mubadala and Aldar to commence AED 60+ bln mixed-use expansion of Al Maryah Island in 2027",
-      "source": "Zawya Pharmaceuticals",
+      "articleId": "2026-12-06-kenya-hospitals-graduate-19-surgical-specialists-at-cosecsa-2026-ceremon",
+      "title": "Kenya hospitals graduate 19 surgical specialists at COSECSA 2026 ceremony | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+      "source": "Healthcare MEA",
       "solution": "THB Provider CRM",
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     },
@@ -691,19 +818,19 @@
     },
     {
       "segment": "providers",
-      "articleId": "2026-12-06-wio-bank-launches-wio-islamic-on-uae-national-day",
-      "title": "Wio Bank launches Wio Islamic on UAE National Day",
+      "articleId": "2026-12-06-modon-announces-almarkaz-adgm-a-1-3-million-square-metre-masterplan-brea",
+      "title": "Modon announces AlMarkaz ADGM, a 1.3-million-square-metre masterplan, breaking ground on L’IMAD Towers",
       "source": "Zawya Pharmaceuticals",
       "solution": "THB Provider CRM",
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     },
     {
-      "segment": "providers",
-      "articleId": "2026-12-06-adnoc-s-xrg-midocean-explore-joint-bid-for-australia-s-santos-bloomberg-",
-      "title": "ADNOC's XRG, MidOcean explore joint bid for Australia's Santos, Bloomberg News reports",
-      "source": "Zawya Pharmaceuticals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+      "segment": "diagnostics",
+      "articleId": "2026-12-06-j-p-nadda-reviews-nipah-situation-in-telangana",
+      "title": "J.P. Nadda reviews Nipah situation in Telangana",
+      "source": "Express Healthcare",
+      "solution": "THB Diagnostics CRM",
+      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     },
     {
       "segment": "diagnostics",
