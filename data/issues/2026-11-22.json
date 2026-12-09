@@ -5,17 +5,18 @@
   "startDate": "2026-11-21T18:30:00.000Z",
   "endDate": "2026-11-27T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-09T00:16:00.431Z",
+  "updatedAt": "2026-12-09T18:14:30.509Z",
   "coverage": {
-    "pharma": 6,
-    "providers": 0,
+    "pharma": 5,
+    "providers": 1,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
     "BioSpectrum India Healthcare",
     "Economic Times Pharma",
-    "Lupin Updates"
+    "Lupin Updates",
+    "Zawya Pharmaceuticals"
   ],
   "segments": {
     "pharma": [
@@ -35,23 +36,6 @@
         "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast-cancer-treatment/articleshow/136212101.cms",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast"
-      },
-      {
-        "id": "2026-11-22-hetero-begins-shipments-of-generic-hiv-prevention-drug-to-africa",
-        "title": "Hetero begins shipments of generic HIV prevention drug to Africa",
-        "summary": "Hetero has initiated shipments of generic lenacapavir to Africa and plans to supply 300,000 vials to Zambia, Uganda, and Zimbabwe. The World Health Organization recommended lenacapavir as an HIV prevention option after successful clinical trials. Generic...",
-        "source": "Economic Times Pharma",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-26T12:24:33.000Z",
-        "publishedLabel": "November 26, 2026",
-        "category": "Clinical Trial",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-2221340,resizemode-75,msid-136191679/industry/healthcare/biotech/pharmaceuticals/hetero-begins-shipments-of-generic-hiv-prevention-drug-to-africa.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/hetero-begins-shipments-of-generic-hiv-prevention-drug-to-africa/articleshow/136191679.cms",
-        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-hetero-begins-shipments-of-generic-hiv-prevention-drug-to-africa"
       },
       {
         "id": "2026-11-22-strand-life-eyes-market-share-in-multi-cancer-early-detection",
@@ -122,7 +106,25 @@
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-ov"
       }
     ],
-    "providers": [],
+    "providers": [
+      {
+        "id": "2026-11-22-purehealth-and-whoop-partner-to-bring-wearable-health-insights-into-clin",
+        "title": "PureHealth and WHOOP partner to bring wearable health insights into clinical care through Pura",
+        "summary": "Collaboration will explore a new hypertension care programme, connecting everyday health monitoring with personalised medical guidance",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-11-27T08:10:25.577Z",
+        "publishedLabel": "November 27, 2026",
+        "category": "Provider Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/edcde200c30e-pura-x-whoop-2.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.zawya.com/en/press-release/purehealth-and-whoop-partner-to-bring-wearable-health-insights-into-clinical-care-through-pura-2570263",
+        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-purehealth-and-whoop-partner-to-bring-wearable-health-insights-into-clin"
+      }
+    ],
     "diagnostics": [],
     "healthtech": []
   },
@@ -131,14 +133,6 @@
       "segment": "pharma",
       "articleId": "2026-11-22-biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast",
       "title": "Biocon gets Brazilian regulator nod for biosimilar Pertuzumab for breast cancer treatment",
-      "source": "Economic Times Pharma",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "pharma",
-      "articleId": "2026-11-22-hetero-begins-shipments-of-generic-hiv-prevention-drug-to-africa",
-      "title": "Hetero begins shipments of generic HIV prevention drug to Africa",
       "source": "Economic Times Pharma",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
@@ -166,6 +160,22 @@
       "source": "BioSpectrum India Healthcare",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-11-22-stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-ov",
+      "title": "Stock Radar: Lupin stocks showing signs of bottoming out after falling over 20% from highs; time to buy?",
+      "source": "Lupin Updates",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-11-22-purehealth-and-whoop-partner-to-bring-wearable-health-insights-into-clin",
+      "title": "PureHealth and WHOOP partner to bring wearable health insights into clinical care through Pura",
+      "source": "Zawya Pharmaceuticals",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     }
   ]
 }

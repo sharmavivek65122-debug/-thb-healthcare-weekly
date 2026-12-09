@@ -5,16 +5,15 @@
   "startDate": "2026-11-28T18:30:00.000Z",
   "endDate": "2026-12-04T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-09T00:16:00.431Z",
+  "updatedAt": "2026-12-09T18:14:30.509Z",
   "coverage": {
     "pharma": 14,
     "providers": 0,
-    "diagnostics": 1,
+    "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
     "Economic Times Pharma",
-    "Express Healthcare",
     "Janssen India Media",
     "Lupin Updates",
     "Medical Dialogues Pharma"
@@ -261,25 +260,7 @@
       }
     ],
     "providers": [],
-    "diagnostics": [
-      {
-        "id": "2026-11-29-how-genomics-and-alternative-donor-strategies-are-expanding-treatment-po",
-        "title": "How genomics and alternative donor strategies are expanding treatment possibilities",
-        "summary": "Bone marrow transplantation (BMT) is undergoing a fundamental transformation. Once restricted by donor availability, treatment-related complications and limited understanding of disease biology, transplantation is increasingly becoming a personalised,...",
-        "source": "Express Healthcare",
-        "sourceHost": "expresshealthcare.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-05T04:00:13.000Z",
-        "publishedLabel": "December 5, 2026",
-        "category": "Lab Network",
-        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/04142733/Dr-Rahul-Bhargava-Fortis-Memorial-Research-Institute-Gurugram.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://www.expresshealthcare.in/news/how-genomics-and-alternative-donor-strategies-are-expanding-treatment-possibilities/456119/",
-        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-how-genomics-and-alternative-donor-strategies-are-expanding-treatment-po"
-      }
-    ],
+    "diagnostics": [],
     "healthtech": []
   },
   "thbActions": [
@@ -322,14 +303,6 @@
       "source": "Economic Times Pharma",
       "solution": "THB Commercial Analytics",
       "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-11-29-how-genomics-and-alternative-donor-strategies-are-expanding-treatment-po",
-      "title": "How genomics and alternative donor strategies are expanding treatment possibilities",
-      "source": "Express Healthcare",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     }
   ]
 }
