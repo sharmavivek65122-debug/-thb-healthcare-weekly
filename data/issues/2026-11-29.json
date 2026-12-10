@@ -5,17 +5,18 @@
   "startDate": "2026-11-28T18:30:00.000Z",
   "endDate": "2026-12-04T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-10T04:26:47.403Z",
+  "updatedAt": "2026-12-10T20:00:10.171Z",
   "coverage": {
     "pharma": 13,
-    "providers": 0,
+    "providers": 1,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
     "Economic Times Pharma",
     "Janssen India Media",
-    "Lupin Updates"
+    "Lupin Updates",
+    "Zawya Pharmaceuticals"
   ],
   "segments": {
     "pharma": [
@@ -241,7 +242,25 @@
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-stocks-in-news-tata-steel-apl-apollo-tubes-bpcl-dalmia-bharat-zeel-and-l"
       }
     ],
-    "providers": [],
+    "providers": [
+      {
+        "id": "2026-11-29-ikea-alsulaiman-reimagines-the-iconic-catalogue-with-a-single-prompt-unl",
+        "title": "IKEA Alsulaiman reimagines the iconic catalogue with a single prompt, unlocking endless inspiration for every home",
+        "summary": "One page on the floor, a world of possibilities for your home: IKEA Alsulaiman introduces the Prompted Catalogue across Saudi Arabia and Bahrain, bringing endless inspiration to every home",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-01T09:46:38.955Z",
+        "publishedLabel": "December 1, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://assets.zawya.com/prod/assets/arrow-down-fill.d30923dc.svg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/ikea-alsulaiman-reimagines-the-iconic-catalogue-with-a-single-prompt-unlocking-endless-inspiration-for-every-home-2660535",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-ikea-alsulaiman-reimagines-the-iconic-catalogue-with-a-single-prompt-unl"
+      }
+    ],
     "diagnostics": [],
     "healthtech": []
   },
@@ -285,6 +304,14 @@
       "source": "Economic Times Pharma",
       "solution": "THB Commercial Analytics",
       "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-11-29-ikea-alsulaiman-reimagines-the-iconic-catalogue-with-a-single-prompt-unl",
+      "title": "IKEA Alsulaiman reimagines the iconic catalogue with a single prompt, unlocking endless inspiration for every home",
+      "source": "Zawya Pharmaceuticals",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     }
   ]
 }
