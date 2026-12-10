@@ -5,18 +5,18 @@
   "startDate": "2026-12-05T18:30:00.000Z",
   "endDate": "2026-12-11T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-09T18:14:30.509Z",
+  "updatedAt": "2026-12-10T04:26:47.403Z",
   "coverage": {
-    "pharma": 32,
-    "providers": 11,
-    "diagnostics": 4,
-    "healthtech": 0
+    "pharma": 33,
+    "providers": 10,
+    "diagnostics": 3,
+    "healthtech": 1
   },
   "sourcesUsed": [
+    "BioSpectrum Asia Middle East",
     "Economic Times Pharma",
     "Express Healthcare",
     "Healthcare MEA",
-    "Lupin Updates",
     "Medical Dialogues Pharma",
     "Zawya Pharmaceuticals"
   ],
@@ -154,7 +154,7 @@
         "category": "Manufacturing",
         "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-193460,resizemode-75,msid-136588332/industry/healthcare/biotech/pharmaceuticals/strides-pharma-receives-usfda-eir-for-chennai-formulations-facility.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/strides-pharma-receives-usfda-eir-for-chennai-formulations-facility/articleshow/136588332.cms",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-strides-pharma-receives-usfda-eir-for-chennai-formulations-facility"
       },
@@ -174,23 +174,6 @@
         "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/government-of-maharashtra-join-hands-with-medtronic-to-strengthen-stroke-care-pathways-across-the-state/456164/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-government-of-maharashtra-join-hands-with-medtronic-to-strengthen-stroke"
-      },
-      {
-        "id": "2026-12-06-aurobindo-pharma-s-auroactive-pharma-facility-receives-usfda-eir-after-2",
-        "title": "Aurobindo Pharma's Auroactive Pharma Facility Receives USFDA EIR After 2 Observations",
-        "summary": "Hyderabad: Aurobindo Pharma Limited has announced that its wholly owned subsidiary, Auroactive Pharma Private Limited, has received the Establishment Inspection Report (EIR) from the United States...",
-        "source": "Medical Dialogues Pharma",
-        "sourceHost": "medicaldialogues.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-06T04:35:09.000Z",
-        "publishedLabel": "December 6, 2026",
-        "category": "Industry Update",
-        "image": "https://medicaldialogues.in/h-upload/2023/01/10/197265-aurobindo-pharma-2.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/aurobindo-pharmas-auroactive-pharma-facility-receives-usfda-eir-after-2-observations-184713",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-aurobindo-pharma-s-auroactive-pharma-facility-receives-usfda-eir-after-2"
       },
       {
         "id": "2026-12-06-natco-pharma-s-niraparib-tablets-get-cdsco-panel-nod-for-manufacture-and",
@@ -239,7 +222,7 @@
         "category": "Manufacturing",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-09T112013.263.png",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/12/09/zydus-lifesciences-acquires-worldwide-rights-to-gedeon-richters-rgb-17-biosimilar/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-zydus-lifesciences-acquires-worldwide-rights-to-gedeon-richter-s-rgb-17-"
       },
@@ -259,6 +242,40 @@
         "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/glenmark-launches-generic-version-of-abbvies-carafate-oral-suspension-in-us-targets-usd-636-million-market-184871",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-glenmark-launches-generic-version-of-abbvie-s-carafate-oral-suspension-i"
+      },
+      {
+        "id": "2026-12-06-building-a-resilient-biopharma-ecosystem-securing-india-s-path-to-global",
+        "title": "Building a Resilient Biopharma Ecosystem Securing India's Path to Global Leadership",
+        "summary": "Building a Resilient Biopharma Ecosystem Securing India's Path to Global Leadership",
+        "source": "BioSpectrum Asia Middle East",
+        "sourceHost": "biospectrumasia.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-08T18:30:00.000Z",
+        "publishedLabel": "December 9, 2026",
+        "category": "Industry Update",
+        "image": "https://www.biospectrumasia.com/uploads/articles/4-28773.png?v=20261209183025",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.biospectrumasia.com/opinion/25/28773/building-a-resilient-biopharma-ecosystem-securing-indias-path-to-global-leadership.html",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-building-a-resilient-biopharma-ecosystem-securing-india-s-path-to-global"
+      },
+      {
+        "id": "2026-12-06-the-2027-wishlist-what-1-500-readers-want-asia-s-regulators-to-fix-first",
+        "title": "The 2027 Wishlist: What 1,500 Readers Want Asia's Regulators to Fix First",
+        "summary": "The 2027 Wishlist: What 1,500 Readers Want Asia's Regulators to Fix First",
+        "source": "BioSpectrum Asia Middle East",
+        "sourceHost": "biospectrumasia.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-09T18:30:00.000Z",
+        "publishedLabel": "December 10, 2026",
+        "category": "Industry Update",
+        "image": "https://www.biospectrumasia.com/uploads/articles/main_hero_png-28781.png?v=20261210083830",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.biospectrumasia.com/analysis/25/28781/the-2027-wishlist-what-1500-readers-want-asias-regulators-to-fix-first.html",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-the-2027-wishlist-what-1-500-readers-want-asia-s-regulators-to-fix-first"
       },
       {
         "id": "2026-12-06-cdsco-to-publish-stem-cell-trial-framework-and-caregiver-guide-for-autis",
@@ -312,38 +329,21 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-dr-reddy-s-appoints-former-sun-pharma-executive-s-damodharan-as-api-busi"
       },
       {
-        "id": "2026-12-06-maharashtra-fda-flags-medicines-sold-at-over-1-000-markup-seeks-major-dr",
-        "title": "Maharashtra FDA Flags Medicines Sold at Over 1,000% Markup, Seeks Major Drug Pricing Reforms",
-        "summary": "Mumbai: The Maharashtra Food and Drug Administration (FDA) has flagged significant disparities between the procurement costs and maximum retail prices (MRPs) of several medicines, with some drugs...",
+        "id": "2026-12-06-cdsco-mandates-blood-centre-registration-on-ondls-e-raktkosh-by-dec-15",
+        "title": "CDSCO Mandates Blood Centre Registration on ONDLS, e-RaktKosh by Dec 15",
+        "summary": "New Delhi: In a move to ensure uniform registration and regulatory compliance of blood centres across the country, the Central Drugs Standard Control Organisation (CDSCO) has directed all State and...",
         "source": "Medical Dialogues Pharma",
         "sourceHost": "medicaldialogues.in",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-12-06T04:25:48.000Z",
-        "publishedLabel": "December 6, 2026",
-        "category": "Industry Update",
-        "image": "https://medicaldialogues.in/h-upload/2025/09/06/300073-essential-medicines.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/maharashtra-fda-flags-medicines-sold-at-over-1000-markup-seeks-major-drug-pricing-reforms-184712",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-maharashtra-fda-flags-medicines-sold-at-over-1-000-markup-seeks-major-dr"
-      },
-      {
-        "id": "2026-12-06-an-anti-national-notion-indian-startups-need-global-capital-not-ownershi",
-        "title": "An anti-national notion: Indian startups need global capital, not ownership barriers, under some GoI funding s",
-        "summary": "India's startup ecosystem is constrained by a definition of ownership that hampers access to vital funding. Several government funding schemes require a majority of shares to be held by Indian passport holders. This restricts eligibility for many startups...",
-        "source": "Lupin Updates",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-09T17:26:40.000Z",
+        "publishedAt": "2026-12-09T12:45:09.000Z",
         "publishedLabel": "December 9, 2026",
         "category": "Industry Update",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-208444,resizemode-75,msid-136600964/opinion/et-commentary/an-anti-national-notion-indian-startups-need-global-capital-not-ownership-barriers-under-some-goi-funding-schemes.jpg",
+        "image": "https://medicaldialogues.in/h-upload/2026/08/21/366335-blood-bank.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
         "justIn": true,
-        "originalUrl": "https://economictimes.indiatimes.com/opinion/et-commentary/an-anti-national-notion-indian-startups-need-global-capital-not-ownership-barriers-under-some-goi-funding-schemes/articleshow/136600964.cms",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-an-anti-national-notion-indian-startups-need-global-capital-not-ownershi"
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/cdsco-mandates-blood-centre-registration-on-ondls-e-raktkosh-by-dec-15-185027",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-cdsco-mandates-blood-centre-registration-on-ondls-e-raktkosh-by-dec-15"
       },
       {
         "id": "2026-12-06-maharashtra-fda-set-to-get-400-additional-posts-amid-drug-inspector-shor",
@@ -414,23 +414,6 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-nclt-initiates-insolvency-proceedings-against-delius-pharmaceuticals-ove"
       },
       {
-        "id": "2026-12-06-karnataka-flags-72-fold-medical-supply-price-gap-calls-for-stronger-nppa",
-        "title": "Karnataka Flags 72-Fold Medical Supply Price Gap, Calls for Stronger NPPA Monitoring",
-        "summary": "New Delhi: Karnataka Health Minister U T Khader said the state had sought regulatory intervention from the National Pharmaceutical Pricing Authority (NPPA) after finding that the maximum retail price...",
-        "source": "Medical Dialogues Pharma",
-        "sourceHost": "medicaldialogues.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-05T19:22:30.000Z",
-        "publishedLabel": "December 6, 2026",
-        "category": "Industry Update",
-        "image": "https://medicaldialogues.in/h-upload/2026/09/23/476673-glp-1-drug-4.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/karnataka-flags-72-fold-medical-supply-price-gap-calls-for-stronger-nppa-monitoring-184709",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-karnataka-flags-72-fold-medical-supply-price-gap-calls-for-stronger-nppa"
-      },
-      {
         "id": "2026-12-06-sidra-medicine-launches-sovereign-ai-genomics-platform-at-doha-summit-he",
         "title": "Sidra Medicine launches sovereign AI genomics platform at Doha Summit | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
         "summary": "Sidra Medicine unveiled an AI-powered genomic research platform developed with Cisco and its collaborator SoftServe.",
@@ -443,7 +426,7 @@
         "category": "Manufacturing",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-09T113750.157.png",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/12/09/sidra-medicine-launches-sovereign-ai-genomics-platform-at-doha-summit/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-sidra-medicine-launches-sovereign-ai-genomics-platform-at-doha-summit-he"
       },
@@ -460,7 +443,7 @@
         "category": "Manufacturing",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/Untitled-design.png",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/12/09/jubilee-health-urges-diaspora-to-include-health-insurance-in-family-financial-planning/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-jubilee-health-urges-diaspora-to-include-health-insurance-in-family-fina"
       },
@@ -516,38 +499,21 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-former-drug-control-officer-acquitted-in-2021-bribery-case-contractual-p"
       },
       {
-        "id": "2026-12-06-et-explainer-nipah-virus-cases-in-india-and-what-you-need-to-know-about-",
-        "title": "ET Explainer: Nipah virus cases in India and what you need to know about the infection",
-        "summary": "Nipah virus has come into focus after Telangana reported five confirmed deaths in Jagtial and Karimnagar districts this week. The animal-borne virus spreads from infected animals to humans, through contaminated food and between people in close contact.",
-        "source": "Lupin Updates",
-        "sourceHost": "economictimes.indiatimes.com",
+        "id": "2026-12-06-astrazeneca-pharma-india-receives-cdsco-nod-to-import-datopotamab-deruxt",
+        "title": "AstraZeneca Pharma India Receives CDSCO Nod to Import Datopotamab Deruxtecan for Breast Cancer Treatment",
+        "summary": "New Delhi: AstraZeneca Pharma India Ltd on Tuesday said it has received approval from the Central Drugs Standard Control Organisation (CDSCO) to import Datopotamab Deruxtecan (Datverzo) 100 mg for...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-12-09T17:39:36.000Z",
+        "publishedAt": "2026-12-09T06:45:41.000Z",
         "publishedLabel": "December 9, 2026",
-        "category": "Industry Update",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-167416,resizemode-75,msid-136601275/industry/healthcare/biotech/et-explainer-nipah-virus-cases-in-india-and-what-you-need-to-know-about-the-infection.jpg",
+        "category": "Approval",
+        "image": "https://medicaldialogues.in/h-upload/2024/06/17/241275-astrazeneca-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
         "justIn": true,
-        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/et-explainer-nipah-virus-cases-in-india-and-what-you-need-to-know-about-the-infection/articleshow/136601275.cms",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-et-explainer-nipah-virus-cases-in-india-and-what-you-need-to-know-about-"
-      },
-      {
-        "id": "2026-12-06-beyond-the-ai-trade-where-analysts-see-diversification-in-2027",
-        "title": "Beyond the AI trade: Where analysts see diversification in 2027",
-        "summary": "Diversifying investment portfolios is increasingly recommended as AI stocks experience volatility. Emerging-market debt, healthcare stocks, and Indian equities are suggested alternatives. In 2027, emerging-market bonds may attract investors due to low...",
-        "source": "Lupin Updates",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-09T17:37:07.000Z",
-        "publishedLabel": "December 9, 2026",
-        "category": "Market",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1137628,resizemode-75,msid-136601047/markets/us-stocks/wall-street-guide/beyond-the-ai-trade-where-analysts-see-diversification-in-2027.jpg",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
-        "originalUrl": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/beyond-the-ai-trade-where-analysts-see-diversification-in-2027/articleshow/136601047.cms",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-beyond-the-ai-trade-where-analysts-see-diversification-in-2027"
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/cdsco/astrazeneca-pharma-india-receives-cdsco-nod-to-import-datopotamab-deruxtecan-for-breast-cancer-treatment-185029",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-astrazeneca-pharma-india-receives-cdsco-nod-to-import-datopotamab-deruxt"
       },
       {
         "id": "2026-12-06-nigeria-to-host-global-ministerial-conference-on-antimicrobial-resistanc",
@@ -562,9 +528,60 @@
         "category": "Manufacturing",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-09T120426.440.png",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/12/09/nigeria-to-host-global-ministerial-conference-on-antimicrobial-resistance-in-abuja/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-nigeria-to-host-global-ministerial-conference-on-antimicrobial-resistanc"
+      },
+      {
+        "id": "2026-12-06-himachal-dca-seeks-usfda-support-for-training-drug-inspectors-strengthen",
+        "title": "Himachal DCA Seeks USFDA Support for Training Drug Inspectors, Strengthening Regulatory Capacity",
+        "summary": "Shimla: The Himachal Pradesh Drugs Control Administration (DCA) on Tuesday held talks with the US Food and Drug Administration (USFDA) to explore institutional collaboration, technical cooperation and...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-09T04:45:02.000Z",
+        "publishedLabel": "December 9, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2026/02/09/326373-medicine.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/himachal-dca-seeks-usfda-support-for-training-drug-inspectors-strengthening-regulatory-capacity-185026",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-himachal-dca-seeks-usfda-support-for-training-drug-inspectors-strengthen"
+      },
+      {
+        "id": "2026-12-06-mankind-pharma-slapped-with-rs-2-05-crore-gst-penalty-for-fy-2020-21",
+        "title": "Mankind Pharma Slapped with Rs 2.05 Crore GST Penalty for FY 2020-21",
+        "summary": "New Delhi: Mankind Pharma Ltd on Tuesday said it has received a GST order levying a penalty of Rs 2.05 crore for FY 2020-21.The order, received on Monday from the Additional Commissioner, Central...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-09T06:30:00.000Z",
+        "publishedLabel": "December 9, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2023/07/07/213709-gst.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/mankind-pharma-slapped-with-rs-205-crore-gst-penalty-for-fy-2020-21-185028",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-mankind-pharma-slapped-with-rs-2-05-crore-gst-penalty-for-fy-2020-21"
+      },
+      {
+        "id": "2026-12-06-moderna-begins-human-trials-of-experimental-bundibugyo-ebola-vaccine-in-",
+        "title": "Moderna Begins Human Trials of Experimental Bundibugyo Ebola Vaccine in DR Congo",
+        "summary": "Bengaluru: Moderna's experimental vaccine against the Bundibugyo virus has entered clinical testing in the Democratic Republic of the Congo, the Coalition for Epidemic Preparedness Innovations said on...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-09T05:00:18.000Z",
+        "publishedLabel": "December 9, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2026/11/28/485233-ebola-vaccine.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/moderna-begins-human-trials-of-experimental-bundibugyo-ebola-vaccine-in-dr-congo-185024",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-moderna-begins-human-trials-of-experimental-bundibugyo-ebola-vaccine-in-"
       }
     ],
     "providers": [
@@ -581,7 +598,7 @@
         "category": "Hospital",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/09115001/New-Project-5.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/apollo-hospitals-collaborate-with-the-popes-global-alliance-for-childrens-health/456172/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-apollo-hospitals-collaborate-with-the-pope-s-global-alliance-for-childre"
       },
@@ -615,7 +632,7 @@
         "category": "Provider Update",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/09105146/New-Project-4-1.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/union-health-minister-launches-digital-registration-system-for-healthcare-professionals/456167/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-union-health-minister-launches-digital-registration-system-for-healthcar"
       },
@@ -632,7 +649,7 @@
         "category": "Provider Update",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/09120903/New-Project-6.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/t-hub-jhpiego-launch-sambhav-to-tackle-public-health-challenges/456175/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-t-hub-jhpiego-launch-sambhav-to-tackle-public-health-challenges"
       },
@@ -654,21 +671,21 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-gland-pharma-recalls-two-batches-of-vitamin-k-injection-in-us"
       },
       {
-        "id": "2026-12-06-saudi-arabia-launches-rfq-for-umm-al-qura-university-hospital-ppp-projec",
-        "title": "Saudi Arabia launches RFQ for Umm Al-Qura University Hospital PPP project",
-        "summary": "Qualified bidders will be selected for the hospital's completion and operation under a 30-year DBFOM contract.",
+        "id": "2026-12-06-saudi-arabia-s-kingdom-holding-trims-stake-in-four-seasons-in-470mln-dea",
+        "title": "Saudi Arabia's Kingdom Holding trims stake in Four Seasons in $470mln deal",
+        "summary": "The deal is part of its strategy of actively managing its investment portfolio and recycling capital: Prince Alwaleed bin Talal",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
-        "country": "Saudi Arabia",
-        "publishedAt": "2026-12-06T17:03:36.843Z",
-        "publishedLabel": "December 6, 2026",
-        "category": "Hospital",
-        "image": "https://assets.zawya.com/prod/assets/arrow-down-fill.d30923dc.svg",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-09T07:14:06.188Z",
+        "publishedLabel": "December 9, 2026",
+        "category": "Provider Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/583e8f23b6e1-gettyimages-600621622.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/projects/construction/saudi-arabia-launches-rfq-for-umm-al-qura-university-hospital-ppp-project-2825689",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-saudi-arabia-launches-rfq-for-umm-al-qura-university-hospital-ppp-projec"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/capital-markets/saudi-arabias-kingdom-holding-trims-stake-in-four-seasons-in-470mln-deal-2884586",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-saudi-arabia-s-kingdom-holding-trims-stake-in-four-seasons-in-470mln-dea"
       },
       {
         "id": "2026-12-06-modon-announces-almarkaz-adgm-a-1-3-million-square-metre-masterplan-brea",
@@ -705,55 +722,38 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-global-ports-and-logistics-company-names-albedah-as-group-ceo"
       },
       {
-        "id": "2026-12-06-gitex-2026-du-unveils-du-data-centres-as-a-trusted-sub-brand-supporting-",
-        "title": "GITEX 2026: du unveils \"du Data Centres\" as a trusted sub-brand supporting the foundation for UAE’s AI ambitions",
-        "summary": "A new sub-brand of du provides organizations across the UAE the infrastructure, capacity and control to shape AI around their goals",
+        "id": "2026-12-06-adyen-partners-with-royal-jordanian-airlines-to-enable-seamless-payments",
+        "title": "Adyen partners with Royal Jordanian Airlines to enable seamless payments across global travel channels",
+        "summary": "Adyen supports Royal Jordanian Airlines’ digital growth strategy by improving payment performance, reducing checkout complexity, and giving the airline real-time visibility across direct, OTA, and in-person payment channels",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
         "country": "United Arab Emirates",
-        "publishedAt": "2026-12-08T11:47:02.134Z",
-        "publishedLabel": "December 8, 2026",
+        "publishedAt": "2026-12-09T07:15:22.323Z",
+        "publishedLabel": "December 9, 2026",
         "category": "AI Care Delivery",
-        "image": "https://media.zawya.com/prod/images/gm_preview/6ecd56fd8b20-du-project-pyramid-brand-revealjpg.jpeg",
+        "image": "https://media.zawya.com/prod/images/gm_preview/2e0e93f08b9f-photo-1.jpeg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/gitex-2026-du-unveils-du-data-centres-as-a-trusted-sub-brand-supporting-the-foundation-for-uaes-ai-ambitions-2867226",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-gitex-2026-du-unveils-du-data-centres-as-a-trusted-sub-brand-supporting-"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/adyen-partners-with-royal-jordanian-airlines-to-enable-seamless-payments-across-global-travel-channels-2884590",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-adyen-partners-with-royal-jordanian-airlines-to-enable-seamless-payments"
       },
       {
-        "id": "2026-12-06-abu-dhabi-s-adgm-attracts-26-financial-firms-managing-over-6trln-in-asse",
-        "title": "Abu Dhabi's ADGM attracts 26 financial firms managing over $6trln in assets",
-        "summary": "ADGM's fund numbers rose 37% to 301, while Gramercy Funds Management and RTW Investments announced plans to establish local operations.",
+        "id": "2026-12-06-gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs",
+        "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs",
+        "summary": "Total oil exports averaged 20.4mln barrels per day in November",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
-        "country": "United Arab Emirates",
-        "publishedAt": "2026-12-08T03:59:29.301Z",
-        "publishedLabel": "December 8, 2026",
+        "country": "Saudi Arabia",
+        "publishedAt": "2026-12-09T04:48:34.786Z",
+        "publishedLabel": "December 9, 2026",
         "category": "Provider Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/a2569840f84a-qzi06a871ka0zd8pn.jpeg",
+        "image": "https://media.zawya.com/prod/images/gm_preview/f4fa6db875f5-2026-08-26t095117z2021925426rc286natijvcrtrmadp3iran-crisis-hormuz.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/business/equities/abu-dhabis-adgm-attracts-26-financial-firms-managing-over-6trln-in-assets-2857124",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-abu-dhabi-s-adgm-attracts-26-financial-firms-managing-over-6trln-in-asse"
-      },
-      {
-        "id": "2026-12-06-wio-bank-launches-wio-islamic-on-uae-national-day",
-        "title": "Wio Bank launches Wio Islamic on UAE National Day",
-        "summary": "Bringing the UAE’s most loved banking experience to Islamic banking",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "Middle East",
-        "country": "United Arab Emirates",
-        "publishedAt": "2026-12-07T08:38:24.413Z",
-        "publishedLabel": "December 7, 2026",
-        "category": "Provider Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/78d39c5c8599-wio-islamic-early-access-gazelle-1920x1080.png",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/wio-bank-launches-wio-islamic-on-uae-national-day-2826200",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-wio-bank-launches-wio-islamic-on-uae-national-day"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/projects/energy/gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs-2884436",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs"
       }
     ],
     "diagnostics": [
@@ -775,23 +775,6 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-j-p-nadda-reviews-nipah-situation-in-telangana"
       },
       {
-        "id": "2026-12-06-the-role-of-green-vision-centers-in-expanding-access-to-eye-care",
-        "title": "The role of green vision centers in expanding access to eye care",
-        "summary": "For people living in rural and underserved communities, an eye examination may require a long journey, time away from work or school, loss of wages and repeated visits before appropriate treatment is received. The scale of the challenge is significant....",
-        "source": "Express Healthcare",
-        "sourceHost": "expresshealthcare.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-07T08:22:51.000Z",
-        "publishedLabel": "December 7, 2026",
-        "category": "Industry Update",
-        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/07135239/Dr-Rishi-Raj-Borah.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://www.expresshealthcare.in/news/the-role-of-green-vision-centers-in-expanding-access-to-eye-care/456133/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-the-role-of-green-vision-centers-in-expanding-access-to-eye-care"
-      },
-      {
         "id": "2026-12-06-mecanmed-delivers-laboratory-equipment-to-midlands-state-university-in-z",
         "title": "MECANMED delivers laboratory equipment to Midlands State University in Zimbabwe | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
         "summary": "The centre was officially commissioned on 15 July 2022 and serves as a facility for pathology research, diagnostic services, medical training and scientific research.",
@@ -804,7 +787,7 @@
         "category": "Diagnostics",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/Image-4.png",
         "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/12/09/mecanmed-delivers-laboratory-equipment-to-midlands-state-university-in-zimbabwe/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-mecanmed-delivers-laboratory-equipment-to-midlands-state-university-in-z"
       },
@@ -826,7 +809,25 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-kerala-assembly-flags-quality-concerns-over-jan-aushadhi-medicines-govt-"
       }
     ],
-    "healthtech": []
+    "healthtech": [
+      {
+        "id": "2026-12-06-healthkois-fund-iii-announces-80-million-first-close",
+        "title": "HealthKois Fund III announces $80 million first close",
+        "summary": "HealthKois has announced the USD 80 million first close of HealthKois Fund III. HealthKois Fund III is planning an intermediate close in Q1 2027 and targeting a final close at USD 250 million. The first close has attracted a diversified group of international...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-10T04:00:51.000Z",
+        "publishedLabel": "December 10, 2026",
+        "category": "Industry Update",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/09183610/Start-ups.jpg",
+        "thbAction": "",
+        "justIn": false,
+        "originalUrl": "https://www.expresshealthcare.in/news/healthkois-fund-iii-announces-80-million-first-close/456180/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-healthkois-fund-iii-announces-80-million-first-close"
+      }
+    ]
   },
   "thbActions": [
     {
@@ -913,14 +914,6 @@
       "segment": "diagnostics",
       "articleId": "2026-12-06-j-p-nadda-reviews-nipah-situation-in-telangana",
       "title": "J.P. Nadda reviews Nipah situation in Telangana",
-      "source": "Express Healthcare",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-12-06-the-role-of-green-vision-centers-in-expanding-access-to-eye-care",
-      "title": "The role of green vision centers in expanding access to eye care",
       "source": "Express Healthcare",
       "solution": "THB Diagnostics CRM",
       "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
