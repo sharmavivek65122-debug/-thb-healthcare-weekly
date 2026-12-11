@@ -5,11 +5,11 @@
   "startDate": "2026-12-05T18:30:00.000Z",
   "endDate": "2026-12-11T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-10T20:00:10.171Z",
+  "updatedAt": "2026-12-11T06:44:30.534Z",
   "coverage": {
-    "pharma": 35,
+    "pharma": 37,
     "providers": 9,
-    "diagnostics": 4,
+    "diagnostics": 3,
     "healthtech": 1
   },
   "sourcesUsed": [
@@ -17,6 +17,7 @@
     "Economic Times Pharma",
     "Express Healthcare",
     "Healthcare MEA",
+    "Lupin Updates",
     "Medical Dialogues Pharma",
     "Zawya Pharmaceuticals"
   ],
@@ -35,7 +36,7 @@
         "category": "Launch",
         "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-91532,resizemode-75,msid-136634865/industry/healthcare/biotech/pharmaceuticals/sanofi-expects-to-bring-its-blockbuster-drug-dupixent-to-india-next-year.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sanofi-expects-to-bring-its-blockbuster-drug-dupixent-to-india-next-year/articleshow/136634865.cms",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-sanofi-expects-to-bring-its-blockbuster-drug-dupixent-to-india-next-year"
       },
@@ -176,6 +177,23 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-strides-pharma-receives-usfda-eir-for-chennai-formulations-facility"
       },
       {
+        "id": "2026-12-06-what-the-new-saarc-lung-cancer-consensus-means-for-patients-in-india",
+        "title": "What the new SAARC lung cancer consensus means for patients in India",
+        "summary": "Late diagnosis of lung cancer is common in India and then patients typically receive treatment that is financially possible. Doctors previously mainly adhered to American and European medical guidelines. However, these often assume people are able to pay for...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-11T04:05:50.000Z",
+        "publishedLabel": "December 11, 2026",
+        "category": "Industry Update",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/11093535/New-Project-7.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/what-the-new-saarc-lung-cancer-consensus-means-for-patients-in-india/456194/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-what-the-new-saarc-lung-cancer-consensus-means-for-patients-in-india"
+      },
+      {
         "id": "2026-12-06-healthium-medtech-signs-mou-with-manipal-group-of-institutions",
         "title": "Healthium Medtech signs MoU with Manipal Group of Institutions",
         "summary": "Healthium Medtech Limited has signed a Memorandum of Understanding (MoU) with Manipal Academy of Higher Education (MAHE) and Manipal College of Pharmaceutical Sciences (MCOPS) to strengthen industry-academia collaboration and advance innovation in the medtech...",
@@ -188,7 +206,7 @@
         "category": "Industry Update",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/08093451/Acquisition.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/healthium-medtech-signs-mou-with-manipal-group-of-institutions/456189/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-healthium-medtech-signs-mou-with-manipal-group-of-institutions"
       },
@@ -222,9 +240,26 @@
         "category": "Deal",
         "image": "https://medicaldialogues.in/h-upload/2024/02/09/231917-zydus-lifesciences-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/zydus-lifesciences-inks-deal-with-polpharma-biologics-for-proposed-tremfya-biosimilar-in-us-canada-185105",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-zydus-lifesciences-inks-deal-with-polpharma-biologics-for-proposed-tremf"
+      },
+      {
+        "id": "2026-12-06-sobi-expands-haematology-portfolio-through-us-4-4b-ribo-licensing-deal-h",
+        "title": "Sobi expands haematology portfolio through US$4.4B Ribo licensing deal | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "The agreement gives Sobi exclusive options to obtain development and commercialisation rights for six initial programmes targeting cardiometabolic diseases, haematological disorders and kidney dis ...",
+        "source": "Healthcare MEA",
+        "sourceHost": "healthcaremea.com",
+        "region": "Middle East",
+        "country": "Middle East",
+        "publishedAt": "2026-12-11T06:26:54.000Z",
+        "publishedLabel": "December 11, 2026",
+        "category": "Manufacturing",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-11T092105.752.png",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/11/sobi-expands-haematology-portfolio-through-us4-4b-ribo-licensing-deal/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-sobi-expands-haematology-portfolio-through-us-4-4b-ribo-licensing-deal-h"
       },
       {
         "id": "2026-12-06-roche-commits-us-1-45b-to-progentos-acquisition-to-advance-myelin-repair",
@@ -239,7 +274,7 @@
         "category": "Manufacturing",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-10T131235.452.png",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/12/10/roche-commits-us1-45b-to-progentos-acquisition-to-advance-myelin-repair-research/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-roche-commits-us-1-45b-to-progentos-acquisition-to-advance-myelin-repair"
       },
@@ -256,7 +291,7 @@
         "category": "Manufacturing",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-10T124843.160.png",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/12/10/who-warns-of-malaria-setbacks-as-global-cases-reach-287m-in-2025/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-who-warns-of-malaria-setbacks-as-global-cases-reach-287m-in-2025-healthc"
       },
@@ -278,6 +313,23 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-natco-pharma-s-niraparib-tablets-get-cdsco-panel-nod-for-manufacture-and"
       },
       {
+        "id": "2026-12-06-uae-genomics-programme-targets-personalised-disease-prevention-at-gitex-",
+        "title": "UAE genomics programme targets personalised disease prevention at GITEX 2026 | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
+        "summary": "Held at Dubai Exhibition Centre, Expo City Dubai, the discussions examined emerging approaches to repairing age-related cellular damage, developing treatments based on individual genetic profiles ...",
+        "source": "Healthcare MEA",
+        "sourceHost": "healthcaremea.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-11T06:17:20.000Z",
+        "publishedLabel": "December 11, 2026",
+        "category": "Manufacturing",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-11T091406.739.png",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/11/uae-genomics-programme-targets-personalised-disease-prevention-at-gitex-2026/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-uae-genomics-programme-targets-personalised-disease-prevention-at-gitex-"
+      },
+      {
         "id": "2026-12-06-glenmark-launches-generic-version-of-abbvie-s-carafate-oral-suspension-i",
         "title": "Glenmark Launches Generic Version of AbbVie's Carafate Oral Suspension in US, Targets USD 63.6 Million...",
         "summary": "New Delhi: Glenmark Pharmaceuticals Inc., USA (Glenmark) has announced the launch1 of Sucralfate Oral Suspension, 1 g/10 mL. Glenmark's Sucralfate Oral Suspension is bioequivalent and therapeutically...",
@@ -295,6 +347,23 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-glenmark-launches-generic-version-of-abbvie-s-carafate-oral-suspension-i"
       },
       {
+        "id": "2026-12-06-stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-bi",
+        "title": "Stocks in news: Tata Group, Adani Green, Meesho, Lupin, Mphasis and Aditya Birla Capital",
+        "summary": "On Thursday, Indian equity markets saw a downturn, driven by widespread selling activity. The NSE Nifty 50 decreased by 244 points, closing at 25,719. Notably, stocks from Tata Group and Adani Green Energy are signaling major changes. Moreover, firms such as...",
+        "source": "Lupin Updates",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-11T00:30:00.000Z",
+        "publishedLabel": "December 11, 2026",
+        "category": "Market",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-121082,resizemode-75,msid-136636633/markets/stocks/news/stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-birla-capital.jpg",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-birla-capital/articleshow/136636633.cms",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-bi"
+      },
+      {
         "id": "2026-12-06-strides-pharma-receives-usfda-eir-for-alathur-manufacturing-facility-ins",
         "title": "Strides Pharma Receives USFDA EIR for Alathur Manufacturing Facility, Inspection Classified as VAI",
         "summary": "Bengaluru: Strides Pharma Science Limited has announced that its formulations manufacturing facility at Alathur, Chennai, India, has received Establishment Inspection Report (EIR) from the United...",
@@ -307,7 +376,7 @@
         "category": "Manufacturing",
         "image": "https://medicaldialogues.in/h-upload/2024/01/27/231023-strides-pharma-50.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/strides-pharma-receives-usfda-eir-for-alathur-manufacturing-facility-inspection-classified-as-vai-185104",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-strides-pharma-receives-usfda-eir-for-alathur-manufacturing-facility-ins"
       },
@@ -341,26 +410,9 @@
         "category": "Manufacturing",
         "image": "https://medicaldialogues.in/h-upload/2023/11/10/225013-jail.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/chennai-court-upholds-1-year-jail-term-for-pharma-firm-directors-over-substandard-paracetamol-syrup-185107",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-chennai-court-upholds-1-year-jail-term-for-pharma-firm-directors-over-su"
-      },
-      {
-        "id": "2026-12-06-somnomed-launches-global-rollout-of-the-virtus-oral-device-for-sleep-apn",
-        "title": "SomnoMed launches global rollout of the Virtus Oral Device for Sleep Apnea | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "SomnoMed developed Virtus in response to feedback from dental practitioners who identified a need for treatment options for patients experiencing both OSA and sleep bruxism",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-10T08:19:07.000Z",
-        "publishedLabel": "December 10, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-10T102931.058.png",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/10/somnomed-launches-global-rollout-of-the-virtus-oral-device-for-sleep-apnea/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-somnomed-launches-global-rollout-of-the-virtus-oral-device-for-sleep-apn"
       },
       {
         "id": "2026-12-06-cdsco-to-publish-stem-cell-trial-framework-and-caregiver-guide-for-autis",
@@ -380,6 +432,23 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-cdsco-to-publish-stem-cell-trial-framework-and-caregiver-guide-for-autis"
       },
       {
+        "id": "2026-12-06-aster-dm-healthcare-opens-robotic-neuro-rehabilitation-centre-in-dubai",
+        "title": "Aster DM Healthcare opens robotic neuro-rehabilitation centre in Dubai",
+        "summary": "The centre combines robotic rehabilitation technologies with specialist clinical teams to help patients improve movement, regain functional abilities and achieve greater independence.",
+        "source": "Healthcare MEA",
+        "sourceHost": "healthcaremea.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-11T06:40:08.000Z",
+        "publishedLabel": "December 11, 2026",
+        "category": "Industry Update",
+        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-11T093406.868.png",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.healthcaremea.com/2026/12/11/aster-dm-healthcare-opens-robotic-neuro-rehabilitation-centre-in-dubai/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-aster-dm-healthcare-opens-robotic-neuro-rehabilitation-centre-in-dubai"
+      },
+      {
         "id": "2026-12-06-integra-lifesciences-partners-with-marginum-to-distribute-brain-tumor-sy",
         "title": "Integra LifeSciences partners with Marginum to distribute brain tumor systems in UK | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
         "summary": "Integra’s established presence in neurosurgery could help Marginum reach more specialist centres without building a separate commercial infrastructure across the UK and Ireland.",
@@ -392,7 +461,7 @@
         "category": "Manufacturing",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-10T120920.497.png",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/12/10/integra-lifesciences-partners-with-marginum-to-distribute-brain-tumor-systems-in-uk/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-integra-lifesciences-partners-with-marginum-to-distribute-brain-tumor-sy"
       },
@@ -409,7 +478,7 @@
         "category": "Manufacturing",
         "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-10T112941.670.png",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.healthcaremea.com/2026/12/10/nigeria-declared-ebola-free-after-containing-imported-bundibugyo-virus-case/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-nigeria-declared-ebola-free-after-containing-imported-bundibugyo-virus-c"
       },
@@ -463,40 +532,6 @@
         "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/obesity-drug-market-still-in-early-stages-says-eli-lilly-ceo-dave-ricks-184955",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-obesity-drug-market-still-in-early-stages-says-eli-lilly-ceo-dave-ricks"
-      },
-      {
-        "id": "2026-12-06-qatar-advances-newborn-genomic-screening-at-pmfg-2026-summit-healthcare-",
-        "title": "Qatar advances newborn genomic screening at PMFG 2026 summit | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "Discussions covered genomic diversity, equitable access to precision medicine and advances in paediatric genetic care.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Qatar",
-        "publishedAt": "2026-12-10T07:27:39.000Z",
-        "publishedLabel": "December 10, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-10T102342.468.png",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/10/qatar-advances-newborn-genomic-screening-at-pmfg-2026-summit/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-qatar-advances-newborn-genomic-screening-at-pmfg-2026-summit-healthcare-"
-      },
-      {
-        "id": "2026-12-06-zipline-drone-deliveries-improve-access-to-essential-medicines-by-62-in-",
-        "title": "Zipline drone deliveries improve access to essential medicines by 62% in Nigeria | HealthCare Middle East & Africa - No.1 Health & Pharma Manufacturing Industry Publication",
-        "summary": "Zipline, which began operating in Nigeria in 2022 through partnerships with state governments, uses autonomous drone technology to connect medical supply warehouses with healthcare facilities.",
-        "source": "Healthcare MEA",
-        "sourceHost": "healthcaremea.com",
-        "region": "Middle East",
-        "country": "Middle East",
-        "publishedAt": "2026-12-10T08:24:31.000Z",
-        "publishedLabel": "December 10, 2026",
-        "category": "Manufacturing",
-        "image": "https://www.healthcaremea.com/wp-content/uploads/2026/12/image-1600x900-2026-12-10T112142.085.png",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
-        "originalUrl": "https://www.healthcaremea.com/2026/12/10/zipline-drone-deliveries-improve-access-to-essential-medicines-by-62-in-nigeria/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-zipline-drone-deliveries-improve-access-to-essential-medicines-by-62-in-"
       },
       {
         "id": "2026-12-06-zydus-lifesciences-enters-deal-with-gedeon-richter-for-nplate-biosimilar",
@@ -579,9 +614,26 @@
         "category": "Deal",
         "image": "https://medicaldialogues.in/h-upload/2024/01/20/230600-roche-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/roche-to-acquire-progentos-therapeutics-for-up-to-usd-145-billion-gains-experimental-ms-treatment-185102",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-roche-to-acquire-progentos-therapeutics-for-up-to-usd-1-45-billion-gains"
+      },
+      {
+        "id": "2026-12-06-moderna-begins-human-trials-of-experimental-bundibugyo-ebola-vaccine-in-",
+        "title": "Moderna Begins Human Trials of Experimental Bundibugyo Ebola Vaccine in DR Congo",
+        "summary": "Bengaluru: Moderna's experimental vaccine against the Bundibugyo virus has entered clinical testing in the Democratic Republic of the Congo, the Coalition for Epidemic Preparedness Innovations said on...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-11T05:13:28.000Z",
+        "publishedLabel": "December 11, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2026/11/28/485233-ebola-vaccine.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/moderna-begins-human-trials-of-experimental-bundibugyo-ebola-vaccine-in-dr-congo-185024",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-moderna-begins-human-trials-of-experimental-bundibugyo-ebola-vaccine-in-"
       },
       {
         "id": "2026-12-06-mankind-pharma-slapped-with-rs-2-05-crore-gst-penalty-for-fy-2020-21",
@@ -599,23 +651,6 @@
         "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/mankind-pharma-slapped-with-rs-205-crore-gst-penalty-for-fy-2020-21-185028",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-mankind-pharma-slapped-with-rs-2-05-crore-gst-penalty-for-fy-2020-21"
-      },
-      {
-        "id": "2026-12-06-moderna-begins-human-trials-of-experimental-bundibugyo-ebola-vaccine-in-",
-        "title": "Moderna Begins Human Trials of Experimental Bundibugyo Ebola Vaccine in DR Congo",
-        "summary": "Bengaluru: Moderna's experimental vaccine against the Bundibugyo virus has entered clinical testing in the Democratic Republic of the Congo, the Coalition for Epidemic Preparedness Innovations said on...",
-        "source": "Medical Dialogues Pharma",
-        "sourceHost": "medicaldialogues.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-09T05:00:18.000Z",
-        "publishedLabel": "December 9, 2026",
-        "category": "Industry Update",
-        "image": "https://medicaldialogues.in/h-upload/2026/11/28/485233-ebola-vaccine.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/moderna-begins-human-trials-of-experimental-bundibugyo-ebola-vaccine-in-dr-congo-185024",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-moderna-begins-human-trials-of-experimental-bundibugyo-ebola-vaccine-in-"
       }
     ],
     "providers": [
@@ -705,21 +740,38 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-gland-pharma-recalls-two-batches-of-vitamin-k-injection-in-us"
       },
       {
-        "id": "2026-12-06-saudi-arabia-s-kingdom-holding-trims-stake-in-four-seasons-in-470mln-dea",
-        "title": "Saudi Arabia's Kingdom Holding trims stake in Four Seasons in $470mln deal",
-        "summary": "The deal is part of its strategy of actively managing its investment portfolio and recycling capital: Prince Alwaleed bin Talal",
+        "id": "2026-12-06-help-ag-partners-with-ionq-to-advance-quantum-safe-cybersecurity",
+        "title": "Help AG partners with IonQ to advance quantum-safe cybersecurity",
+        "summary": "Expands Help AG's Quantum 360 offering with IonQ's post-quantum cryptography (PQC) and Quantum Key Distribution (QKD) technologies, enabling layered protection for critical infrastructure",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
         "country": "United Arab Emirates",
-        "publishedAt": "2026-12-09T07:14:06.188Z",
+        "publishedAt": "2026-12-10T11:02:04.070Z",
+        "publishedLabel": "December 10, 2026",
+        "category": "Provider Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/47c92f92da66-dr-aleksandar-valjarevic-chief-executive-officer-help-ag.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/help-ag-partners-with-ionq-to-advance-quantum-safe-cybersecurity-2906280",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-help-ag-partners-with-ionq-to-advance-quantum-safe-cybersecurity"
+      },
+      {
+        "id": "2026-12-06-marriott-international-and-wheelbarrow-limited-sign-agreement-to-bring-t",
+        "title": "Marriott International and Wheelbarrow Limited sign agreement to bring The Ritz-Carlton to Nigeria",
+        "summary": "Anticipated to mark the brand’s debut in the country, The Ritz-Carlton, Lagos is set to feature a hotel and private residences",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "Middle East",
+        "publishedAt": "2026-12-09T11:14:34.162Z",
         "publishedLabel": "December 9, 2026",
         "category": "Provider Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/583e8f23b6e1-gettyimages-600621622.jpg",
+        "image": "https://media.zawya.com/prod/images/gm_preview/97cb5dcc8372-ss.png",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/capital-markets/saudi-arabias-kingdom-holding-trims-stake-in-four-seasons-in-470mln-deal-2884586",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-saudi-arabia-s-kingdom-holding-trims-stake-in-four-seasons-in-470mln-dea"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/marriott-international-and-wheelbarrow-limited-sign-agreement-to-bring-the-ritz-carlton-to-nigeria-2889849",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-marriott-international-and-wheelbarrow-limited-sign-agreement-to-bring-t"
       },
       {
         "id": "2026-12-06-global-ports-and-logistics-company-names-albedah-as-group-ceo",
@@ -739,38 +791,21 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-global-ports-and-logistics-company-names-albedah-as-group-ceo"
       },
       {
-        "id": "2026-12-06-adyen-partners-with-royal-jordanian-airlines-to-enable-seamless-payments",
-        "title": "Adyen partners with Royal Jordanian Airlines to enable seamless payments across global travel channels",
-        "summary": "Adyen supports Royal Jordanian Airlines’ digital growth strategy by improving payment performance, reducing checkout complexity, and giving the airline real-time visibility across direct, OTA, and in-person payment channels",
+        "id": "2026-12-06-qatar-forecasts-5-4bln-budget-deficit-for-2027",
+        "title": "Qatar forecasts $5.4bln budget deficit for 2027",
+        "summary": "Qatar projects total spending will fall 5.5% from the 2026 budget to $57.33bln",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
-        "country": "United Arab Emirates",
-        "publishedAt": "2026-12-09T07:15:22.323Z",
-        "publishedLabel": "December 9, 2026",
-        "category": "AI Care Delivery",
-        "image": "https://media.zawya.com/prod/images/gm_preview/2e0e93f08b9f-photo-1.jpeg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/adyen-partners-with-royal-jordanian-airlines-to-enable-seamless-payments-across-global-travel-channels-2884590",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-adyen-partners-with-royal-jordanian-airlines-to-enable-seamless-payments"
-      },
-      {
-        "id": "2026-12-06-gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs",
-        "title": "Gulf oil exports adapting to shipping attacks, says Goldman Sachs",
-        "summary": "Total oil exports averaged 20.4mln barrels per day in November",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "Middle East",
-        "country": "Saudi Arabia",
-        "publishedAt": "2026-12-09T04:48:34.786Z",
-        "publishedLabel": "December 9, 2026",
+        "country": "Qatar",
+        "publishedAt": "2026-12-10T04:18:51.282Z",
+        "publishedLabel": "December 10, 2026",
         "category": "Provider Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/f4fa6db875f5-2026-08-26t095117z2021925426rc286natijvcrtrmadp3iran-crisis-hormuz.jpg",
+        "image": "https://media.zawya.com/prod/images/gm_preview/313076c5f518-gettyimages-1403768983.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/projects/energy/gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs-2884436",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-gulf-oil-exports-adapting-to-shipping-attacks-says-goldman-sachs"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/economy/qatar-forecasts-5.4bln-budget-deficit-for-2027-2900779",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-qatar-forecasts-5-4bln-budget-deficit-for-2027"
       }
     ],
     "diagnostics": [
@@ -787,26 +822,9 @@
         "category": "Screening",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/10124647/Hepatitis-C.jpg",
         "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/abbott-launches-alinity-anti-hcv-assay-to-enable-early-detection-of-hepatitis-c-antibodies/456186/",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-abbott-launches-alinity-anti-hcv-assay-to-enable-early-detection-of-hepa"
-      },
-      {
-        "id": "2026-12-06-j-p-nadda-reviews-nipah-situation-in-telangana",
-        "title": "J.P. Nadda reviews Nipah situation in Telangana",
-        "summary": "Union Minister of Health and Family Welfare, J.P. Nadda, has reviewed the evolving Nipah Virus Disease (NiVD) situation in Telangana and directed senior officials of the Union Health Ministry to ensure that all necessary technical, logistical and public...",
-        "source": "Express Healthcare",
-        "sourceHost": "expresshealthcare.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-08T03:51:50.000Z",
-        "publishedLabel": "December 8, 2026",
-        "category": "Industry Update",
-        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/08092140/New-Project-1-1.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://www.expresshealthcare.in/news/j-p-nadda-reviews-nipah-situation-in-telangana/456155/",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-j-p-nadda-reviews-nipah-situation-in-telangana"
       },
       {
         "id": "2026-12-06-abbott-launches-next-generation-alinity-anti-hcv-assay-for-hepatitis-c-s",
@@ -821,7 +839,7 @@
         "category": "Screening",
         "image": "https://medicaldialogues.in/h-upload/2020/05/16/128887-abott-1.jpg",
         "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/abbott-launches-next-generation-alinity-anti-hcv-assay-for-hepatitis-c-screening-in-india-185103",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-abbott-launches-next-generation-alinity-anti-hcv-assay-for-hepatitis-c-s"
       },
@@ -838,7 +856,7 @@
         "category": "Diagnostics",
         "image": "https://medicaldialogues.in/h-upload/2026/04/30/344599-suspended.jpg",
         "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/nashik-fda-assistant-commissioner-suspended-amid-staff-shortage-10-of-11-drug-inspector-posts-remain-vacant-185106",
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-nashik-fda-assistant-commissioner-suspended-amid-staff-shortage-10-of-11"
       }
@@ -948,14 +966,6 @@
       "segment": "diagnostics",
       "articleId": "2026-12-06-abbott-launches-alinity-anti-hcv-assay-to-enable-early-detection-of-hepa",
       "title": "Abbott launches Alinity Anti-HCV assay to enable early detection of Hepatitis C antibodies",
-      "source": "Express Healthcare",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-12-06-j-p-nadda-reviews-nipah-situation-in-telangana",
-      "title": "J.P. Nadda reviews Nipah situation in Telangana",
       "source": "Express Healthcare",
       "solution": "THB Diagnostics CRM",
       "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
