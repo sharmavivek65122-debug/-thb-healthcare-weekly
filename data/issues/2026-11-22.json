@@ -5,38 +5,20 @@
   "startDate": "2026-11-21T18:30:00.000Z",
   "endDate": "2026-11-27T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-11T06:44:30.534Z",
+  "updatedAt": "2026-12-11T21:13:40.004Z",
   "coverage": {
-    "pharma": 4,
+    "pharma": 3,
     "providers": 1,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
     "BioSpectrum India Healthcare",
-    "Economic Times Pharma",
     "Lupin Updates",
     "Zawya Pharmaceuticals"
   ],
   "segments": {
     "pharma": [
-      {
-        "id": "2026-11-22-biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast",
-        "title": "Biocon gets Brazilian regulator nod for biosimilar Pertuzumab for breast cancer treatment",
-        "summary": "Biocon Ltd has announced that its biosimilar Pertuzumab received approval from Brazil's ANVISA for treating HER2-positive breast cancer. This development follows recent approvals from the US Food and Drug Administration and the European Commission. The drug...",
-        "source": "Economic Times Pharma",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-27T06:38:28.000Z",
-        "publishedLabel": "November 27, 2026",
-        "category": "Approval",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-65896,resizemode-75,msid-136212101/industry/healthcare/biotech/pharmaceuticals/biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast-cancer-treatment.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast-cancer-treatment/articleshow/136212101.cms",
-        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast"
-      },
       {
         "id": "2026-11-22-stocks-in-news-lg-electronics-hdfc-bank-siemens-energy-lupin-and-schaeff",
         "title": "Stocks in news: LG Electronics, HDFC Bank, Siemens Energy, Lupin and Schaeffler India",
@@ -112,14 +94,6 @@
     "healthtech": []
   },
   "thbActions": [
-    {
-      "segment": "pharma",
-      "articleId": "2026-11-22-biocon-gets-brazilian-regulator-nod-for-biosimilar-pertuzumab-for-breast",
-      "title": "Biocon gets Brazilian regulator nod for biosimilar Pertuzumab for breast cancer treatment",
-      "source": "Economic Times Pharma",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
     {
       "segment": "pharma",
       "articleId": "2026-11-22-stocks-in-news-lg-electronics-hdfc-bank-siemens-energy-lupin-and-schaeff",

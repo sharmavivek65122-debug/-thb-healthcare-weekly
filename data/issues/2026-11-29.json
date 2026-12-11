@@ -5,9 +5,9 @@
   "startDate": "2026-11-28T18:30:00.000Z",
   "endDate": "2026-12-04T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-11T06:44:30.534Z",
+  "updatedAt": "2026-12-11T21:13:40.004Z",
   "coverage": {
-    "pharma": 13,
+    "pharma": 11,
     "providers": 1,
     "diagnostics": 0,
     "healthtech": 0
@@ -20,23 +20,6 @@
   ],
   "segments": {
     "pharma": [
-      {
-        "id": "2026-11-29-pharma-department-seeks-1-year-extension-of-import-price-protection-for-",
-        "title": "Pharma department seeks 1-year extension of import-price protection for key inputs",
-        "summary": "The Department of Pharmaceuticals is proposing to extend minimum import price protection for key pharmaceutical inputs. This protection aims to support domestic manufacturers against low-priced imports. Previously, the government set minimum import prices to...",
-        "source": "Economic Times Pharma",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-29T19:28:07.000Z",
-        "publishedLabel": "November 30, 2026",
-        "category": "Industry Update",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-138961,resizemode-75,msid-136275109/industry/healthcare/biotech/pharmaceuticals/pharma-department-seeks-1-year-extension-of-import-price-protection-for-key-inputs.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/pharma-department-seeks-1-year-extension-of-import-price-protection-for-key-inputs/articleshow/136275109.cms",
-        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-pharma-department-seeks-1-year-extension-of-import-price-protection-for-"
-      },
       {
         "id": "2026-11-29-dr-reddy-s-secures-usfda-approval-for-two-biosimilars-to-treat-osteoporo",
         "title": "Dr Reddy's secures USFDA approval for two biosimilars to treat osteoporosis, prevent bone complications in can",
@@ -87,23 +70,6 @@
         "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-expands-european-presence-with-rs-2108-crore-sintetica-buy/articleshow/136295860.cms",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-zydus-lifesciences-expands-european-presence-with-rs-2-108-crore-sinteti"
-      },
-      {
-        "id": "2026-11-29-zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million",
-        "title": "Zydus Life to buy Swiss drugmaker Sintetica in a deal worth $227 million",
-        "summary": "India's Zydus Lifesciences will acquire Swiss injectable drugmaker Sintetica at an enterprise value of 190 million Swiss francs ($227.3 million), the companies said on Monday, strengthening Zydus' presence in the sterile injectables market and expanding in...",
-        "source": "Economic Times Pharma",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-30T08:49:12.000Z",
-        "publishedLabel": "November 30, 2026",
-        "category": "Deal",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-60334,resizemode-75,msid-136288472/industry/healthcare/biotech/pharmaceuticals/zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million.jpg",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million/articleshow/136288472.cms",
-        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million"
       },
       {
         "id": "2026-11-29-aurobindo-pharma-arm-receives-usfda-eir-for-andhra-facility",
@@ -267,14 +233,6 @@
   "thbActions": [
     {
       "segment": "pharma",
-      "articleId": "2026-11-29-pharma-department-seeks-1-year-extension-of-import-price-protection-for-",
-      "title": "Pharma department seeks 1-year extension of import-price protection for key inputs",
-      "source": "Economic Times Pharma",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "pharma",
       "articleId": "2026-11-29-dr-reddy-s-secures-usfda-approval-for-two-biosimilars-to-treat-osteoporo",
       "title": "Dr Reddy's secures USFDA approval for two biosimilars to treat osteoporosis, prevent bone complications in can",
       "source": "Economic Times Pharma",
@@ -299,11 +257,19 @@
     },
     {
       "segment": "pharma",
-      "articleId": "2026-11-29-zydus-life-to-buy-swiss-drugmaker-sintetica-in-a-deal-worth-227-million",
-      "title": "Zydus Life to buy Swiss drugmaker Sintetica in a deal worth $227 million",
+      "articleId": "2026-11-29-aurobindo-pharma-arm-receives-usfda-eir-for-andhra-facility",
+      "title": "Aurobindo Pharma arm receives USFDA EIR for Andhra facility",
       "source": "Economic Times Pharma",
-      "solution": "THB Commercial Analytics",
-      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-11-29-dr-reddy-s-resumes-semaglutide-supplies-after-five-month-disruption",
+      "title": "Dr Reddy's resumes semaglutide supplies after five-month disruption",
+      "source": "Economic Times Pharma",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
     },
     {
       "segment": "providers",
