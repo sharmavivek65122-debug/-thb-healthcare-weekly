@@ -5,19 +5,54 @@
   "startDate": "2026-11-14T18:30:00.000Z",
   "endDate": "2026-11-20T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-11T21:13:40.004Z",
+  "updatedAt": "2026-12-12T06:41:40.170Z",
   "coverage": {
-    "pharma": 1,
-    "providers": 0,
+    "pharma": 3,
+    "providers": 2,
     "diagnostics": 1,
     "healthtech": 0
   },
   "sourcesUsed": [
     "BioSpectrum India Healthcare",
+    "Financial Express Healthcare",
     "Janssen India Media"
   ],
   "segments": {
     "pharma": [
+      {
+        "id": "2026-11-15-govt-extends-knee-implant-price-caps-by-two-months",
+        "title": "Govt extends knee implant price caps by two months",
+        "summary": "The government extends price caps on orthopaedic knee implants till January 2027, retaining existing ceilings to ensure affordability while reviewing industry feedback and market conditions.",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-16T16:22:00.000Z",
+        "publishedLabel": "November 16, 2026",
+        "category": "Market",
+        "image": "https://images.financialexpressdigital.com/2026/11/aa-1.jpg",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare-govt-extends-knee-implant-price-caps-by-two-months-4386221/",
+        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-govt-extends-knee-implant-price-caps-by-two-months"
+      },
+      {
+        "id": "2026-11-15-frequent-drug-price-cuts-may-deter-pharma-investments-warns-oppi",
+        "title": "Frequent drug price cuts may deter pharma investments, warns OPPI",
+        "summary": "A leading pharma association in India warns that frequent government price cuts on medicines risk disrupting business plans, reducing investments, and impacting healthcare services, urging selective use of pricing controls.",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-18T13:03:24.000Z",
+        "publishedLabel": "November 18, 2026",
+        "category": "Industry Update",
+        "image": "https://images.financialexpressdigital.com/2026/11/phat.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare-frequent-drug-price-cuts-may-deter-pharma-investments-warns-oppi-4387870/",
+        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-frequent-drug-price-cuts-may-deter-pharma-investments-warns-oppi"
+      },
       {
         "id": "2026-11-15-johnson-and-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecif",
         "title": "Johnson & Johnson to acquire Ollin Biosciences and late-stage bispecific antibody with best-in-class potential in ophthalmology",
@@ -36,7 +71,42 @@
         "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-johnson-and-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecif"
       }
     ],
-    "providers": [],
+    "providers": [
+      {
+        "id": "2026-11-15-not-just-extra-fluff",
+        "title": "Not just extra fluff",
+        "summary": "Pet obesity is becoming a growing concern. Here's what excess body fat can do to your furry friends, dogs in particular, and why it's important to recognise and address the problem early",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-21T17:59:23.000Z",
+        "publishedLabel": "November 21, 2026",
+        "category": "Provider Update",
+        "image": "https://images.financialexpressdigital.com/2026/11/pet.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare/not-just-extra-fluff/4390832/",
+        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-not-just-extra-fluff"
+      },
+      {
+        "id": "2026-11-15-bones-stones-moans-and-groans",
+        "title": "Bones, stones, moans & groans",
+        "summary": "High calcium levels can be behind many diseases",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-21T15:04:25.000Z",
+        "publishedLabel": "November 21, 2026",
+        "category": "Provider Update",
+        "image": "https://images.financialexpressdigital.com/2026/11/doc.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare/bones-stones-moans-amp-groans/4390743/",
+        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-bones-stones-moans-and-groans"
+      }
+    ],
     "diagnostics": [
       {
         "id": "2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b",
@@ -61,11 +131,43 @@
   "thbActions": [
     {
       "segment": "pharma",
+      "articleId": "2026-11-15-govt-extends-knee-implant-price-caps-by-two-months",
+      "title": "Govt extends knee implant price caps by two months",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Commercial Analytics",
+      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-11-15-frequent-drug-price-cuts-may-deter-pharma-investments-warns-oppi",
+      "title": "Frequent drug price cuts may deter pharma investments, warns OPPI",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
       "articleId": "2026-11-15-johnson-and-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecif",
       "title": "Johnson & Johnson to acquire Ollin Biosciences and late-stage bispecific antibody with best-in-class potential in ophthalmology",
       "source": "Janssen India Media",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-11-15-not-just-extra-fluff",
+      "title": "Not just extra fluff",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-11-15-bones-stones-moans-and-groans",
+      "title": "Bones, stones, moans & groans",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     },
     {
       "segment": "diagnostics",

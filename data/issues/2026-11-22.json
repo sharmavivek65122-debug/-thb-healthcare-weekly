@@ -5,20 +5,55 @@
   "startDate": "2026-11-21T18:30:00.000Z",
   "endDate": "2026-11-27T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-11T21:13:40.004Z",
+  "updatedAt": "2026-12-12T06:41:40.170Z",
   "coverage": {
-    "pharma": 3,
-    "providers": 1,
+    "pharma": 5,
+    "providers": 2,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
     "BioSpectrum India Healthcare",
+    "Financial Express Healthcare",
     "Lupin Updates",
     "Zawya Pharmaceuticals"
   ],
   "segments": {
     "pharma": [
+      {
+        "id": "2026-11-22-lupin-s-gets-usfda-nod-for-injection-to-treat-bacterial-skin-infections",
+        "title": "Lupin’s gets USFDA nod for injection to treat bacterial skin infections",
+        "summary": "Lupin receives USFDA approval via the 505(b)(2) pathway for single-dose Dalbavancin Injection (500 mg/5 mL vial) to treat acute bacterial skin and skin structure infections (ABSSSI) in adults and children.",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-26T10:32:12.000Z",
+        "publishedLabel": "November 26, 2026",
+        "category": "Approval",
+        "image": "https://images.financialexpressdigital.com/2026/11/Lupin.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare/lupins-gets-usfda-nod-for-injection-to-treat-bacterial-skin-infections/4394485/",
+        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-lupin-s-gets-usfda-nod-for-injection-to-treat-bacterial-skin-infections"
+      },
+      {
+        "id": "2026-11-22-good-cholesterol-in-bad-shape-the-hidden-lipid-problem-putting-millions-",
+        "title": "Good cholesterol in bad shape: The hidden lipid problem putting millions of Indians at risk",
+        "summary": "How low HDL-C is becoming the most common lipid abnormality in India, affecting 66.8% of the country’s adults",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-28T17:08:04.000Z",
+        "publishedLabel": "November 28, 2026",
+        "category": "Industry Update",
+        "image": "https://images.financialexpressdigital.com/2026/11/cholestrol.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare/good-cholesterol-in-bad-shape-the-hidden-lipid-problem-putting-millions-of-indians-at-risk/4396182/",
+        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-good-cholesterol-in-bad-shape-the-hidden-lipid-problem-putting-millions-"
+      },
       {
         "id": "2026-11-22-stocks-in-news-lg-electronics-hdfc-bank-siemens-energy-lupin-and-schaeff",
         "title": "Stocks in news: LG Electronics, HDFC Bank, Siemens Energy, Lupin and Schaeffler India",
@@ -73,6 +108,23 @@
     ],
     "providers": [
       {
+        "id": "2026-11-22-fruit-under-the-scanner-is-fructose-really-doing-more-harm-than-good",
+        "title": "Fruit under the scanner: Is fructose really doing more harm than good?",
+        "summary": "An expert clears the air on viral claims of fruit haters",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-28T17:43:06.000Z",
+        "publishedLabel": "November 28, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://images.financialexpressdigital.com/2026/11/glucose.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare/fruit-under-the-scanner-is-fructose-really-doing-more-harm-than-good/4396188/",
+        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-fruit-under-the-scanner-is-fructose-really-doing-more-harm-than-good"
+      },
+      {
         "id": "2026-11-22-purehealth-and-whoop-partner-to-bring-wearable-health-insights-into-clin",
         "title": "PureHealth and WHOOP partner to bring wearable health insights into clinical care through Pura",
         "summary": "Collaboration will explore a new hypertension care programme, connecting everyday health monitoring with personalised medical guidance",
@@ -96,6 +148,22 @@
   "thbActions": [
     {
       "segment": "pharma",
+      "articleId": "2026-11-22-lupin-s-gets-usfda-nod-for-injection-to-treat-bacterial-skin-infections",
+      "title": "Lupin’s gets USFDA nod for injection to treat bacterial skin infections",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-11-22-good-cholesterol-in-bad-shape-the-hidden-lipid-problem-putting-millions-",
+      "title": "Good cholesterol in bad shape: The hidden lipid problem putting millions of Indians at risk",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
       "articleId": "2026-11-22-stocks-in-news-lg-electronics-hdfc-bank-siemens-energy-lupin-and-schaeff",
       "title": "Stocks in news: LG Electronics, HDFC Bank, Siemens Energy, Lupin and Schaeffler India",
       "source": "Lupin Updates",
@@ -117,6 +185,14 @@
       "source": "Lupin Updates",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-11-22-fruit-under-the-scanner-is-fructose-really-doing-more-harm-than-good",
+      "title": "Fruit under the scanner: Is fructose really doing more harm than good?",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     },
     {
       "segment": "providers",
