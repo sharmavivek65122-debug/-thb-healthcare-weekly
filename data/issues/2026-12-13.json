@@ -1,0 +1,77 @@
+{
+  "key": "2026-12-13",
+  "issueNumber": 45,
+  "rangeLabel": "Dec 13 - Dec 19, 2026",
+  "startDate": "2026-12-12T18:30:00.000Z",
+  "endDate": "2026-12-18T18:30:00.000Z",
+  "status": "live",
+  "updatedAt": "2026-12-12T19:56:59.142Z",
+  "coverage": {
+    "pharma": 2,
+    "providers": 0,
+    "diagnostics": 0,
+    "healthtech": 0
+  },
+  "sourcesUsed": [
+    "Lupin Updates"
+  ],
+  "segments": {
+    "pharma": [
+      {
+        "id": "2026-12-13-ageing-india-faces-a-care-gap-as-geriatricians-remain-few",
+        "title": "Ageing India faces a care gap as geriatricians remain few",
+        "summary": "India has fewer than 200 geriatricians for 112 million people aged 65 and above, leaving specialised elder care undersupplied. International benchmarks indicate the country would need about 14,000 specialists, while training programmes currently produce only...",
+        "source": "Lupin Updates",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-12T19:42:31.000Z",
+        "publishedLabel": "December 13, 2026",
+        "category": "Industry Update",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-203572,resizemode-75,msid-136688962/news/india/india-faces-shortage-of-geriatricians-as-elderly-population-surges-to-340-million-by-2050.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://economictimes.indiatimes.com/news/india/india-faces-shortage-of-geriatricians-as-elderly-population-surges-to-340-million-by-2050/articleshow/136688962.cms",
+        "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-ageing-india-faces-a-care-gap-as-geriatricians-remain-few"
+      },
+      {
+        "id": "2026-12-13-first-fully-indigenous-ak-203-sher-handed-over-to-def-minister-rajnath-s",
+        "title": "First fully indigenous AK-203 SHER handed over to Def minister Rajnath Singh",
+        "summary": "India handed its first domestically manufactured AK-203 rifle to Defence Minister Rajnath Singh in Amethi. Production began at Korwa in 2023 through a technology-transfer partnership with Russia, involving Indian industries. Officials reported domestic...",
+        "source": "Lupin Updates",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-12T19:22:00.000Z",
+        "publishedLabel": "December 13, 2026",
+        "category": "Partnership",
+        "image": "https://img.etimg.com/thumb/msid-136688818,width-1200,height-900,imgsize-164090,overlay-etdefence/articleshow.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://economictimes.indiatimes.com/news/defence/first-fully-indigenous-ak-203-sher-handed-over-to-def-minister-rajnath-singh/articleshow/136688576.cms",
+        "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-first-fully-indigenous-ak-203-sher-handed-over-to-def-minister-rajnath-s"
+      }
+    ],
+    "providers": [],
+    "diagnostics": [],
+    "healthtech": []
+  },
+  "thbActions": [
+    {
+      "segment": "pharma",
+      "articleId": "2026-12-13-ageing-india-faces-a-care-gap-as-geriatricians-remain-few",
+      "title": "Ageing India faces a care gap as geriatricians remain few",
+      "source": "Lupin Updates",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-12-13-first-fully-indigenous-ak-203-sher-handed-over-to-def-minister-rajnath-s",
+      "title": "First fully indigenous AK-203 SHER handed over to Def minister Rajnath Singh",
+      "source": "Lupin Updates",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    }
+  ]
+}
