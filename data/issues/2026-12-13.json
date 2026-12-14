@@ -5,19 +5,38 @@
   "startDate": "2026-12-12T18:30:00.000Z",
   "endDate": "2026-12-18T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-13T19:22:07.190Z",
+  "updatedAt": "2026-12-14T04:30:56.696Z",
   "coverage": {
-    "pharma": 4,
-    "providers": 0,
+    "pharma": 7,
+    "providers": 1,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
+    "Economic Times Pharma",
     "Janssen India Media",
-    "Medical Dialogues Pharma"
+    "Medical Dialogues Pharma",
+    "Zawya Pharmaceuticals"
   ],
   "segments": {
     "pharma": [
+      {
+        "id": "2026-12-13-ichnos-glenmark-drug-shows-up-to-100-response-in-blood-cancer-trial",
+        "title": "Ichnos Glenmark drug shows up to 100% response in blood cancer trial",
+        "summary": "Glenmark Pharma subsidiary Ichnos Glenmark Innovation (IGI) said its experimental blood cancer drug ISB 2001 showed an overall response rate of 83% to 100% across difficult-to-treat patient groups in a Phase 1 trial. The drug is being developed with AbbVie to...",
+        "source": "Economic Times Pharma",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-13T19:21:54.000Z",
+        "publishedLabel": "December 14, 2026",
+        "category": "Industry Update",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-61674,resizemode-75,msid-136709251/industry/healthcare/biotech/pharmaceuticals/ichnos-glenmark-drug-shows-up-to-100-response-in-blood-cancer-trial.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/ichnos-glenmark-drug-shows-up-to-100-response-in-blood-cancer-trial/articleshow/136709251.cms",
+        "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-ichnos-glenmark-drug-shows-up-to-100-response-in-blood-cancer-trial"
+      },
       {
         "id": "2026-12-13-torrent-gets-relief-as-delhi-hc-rejects-novo-nordisk-s-semaglutide-injun",
         "title": "Torrent Gets Relief as Delhi HC Rejects Novo Nordisk's Semaglutide Injunction Pleas",
@@ -31,7 +50,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2022/11/23/191711-hammer.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/torrent-gets-relief-as-delhi-hc-rejects-novo-nordisks-semaglutide-injunction-pleas-185257",
         "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-torrent-gets-relief-as-delhi-hc-rejects-novo-nordisk-s-semaglutide-injun"
       },
@@ -48,7 +67,7 @@
         "category": "Approval",
         "image": "https://jnj-content-lab2.brightspotcdn.com/ac/25/bd2078f54d5992dd486ed26140ce/johnson-johnson-logo.svg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-imaavy-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia",
         "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-johnson-and-johnson-announces-imaavy-nipocalimab-aahu-achieved-and-maint"
       },
@@ -65,7 +84,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2023/02/01/200249-alkem-new.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/maharashtra-gst-authority-raises-rs-116-crore-demand-against-alkem-laboratories-for-fy23-185263",
         "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-maharashtra-gst-authority-raises-rs-1-16-crore-demand-against-alkem-labo"
       },
@@ -82,16 +101,76 @@
         "category": "Clinical Trial",
         "image": "https://medicaldialogues.in/h-upload/2024/02/20/232620-eli-lilly-50-1.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/eli-lillys-retatrutide-shows-257-weight-loss-outperforms-zepbound-in-phase-3-head-to-head-trial-185259",
         "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-eli-lilly-s-retatrutide-shows-25-7-weight-loss-outperforms-zepbound-in-p"
+      },
+      {
+        "id": "2026-12-13-al-ghurair-investment-launches-aed-10-00-per-share-voluntary-conditional",
+        "title": "Al Ghurair Investment launches AED 10.00-per-share voluntary conditional offer for National Cement Company",
+        "summary": "Offer price represents a 98.6% premium to the three-month VWAP",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-13T06:43:47.237Z",
+        "publishedLabel": "December 13, 2026",
+        "category": "Launch",
+        "image": "https://assets.zawya.com/prod/assets/arrow-down-fill.d30923dc.svg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/al-ghurair-investment-launches-aed-10.00-per-share-voluntary-conditional-offer-for-national-cement-company-2940576",
+        "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-al-ghurair-investment-launches-aed-10-00-per-share-voluntary-conditional"
+      },
+      {
+        "id": "2026-12-13-teaching-the-robots-of-tomorrow-fahed-jaarah-s-ai46-leads-jordan-s-100ml",
+        "title": "Teaching the robots of tomorrow: Fahed Jaarah’s AI46 leads Jordan’s $100mln physical AI initiative",
+        "summary": "The Jordanian technology company joins forces with CNTXT and the Jordan Industrial Estates Company",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-13T06:43:52.284Z",
+        "publishedLabel": "December 13, 2026",
+        "category": "Industry Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/b665c6549d50-press-release-photo-hd.jpeg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/teaching-the-robots-of-tomorrow-fahed-jaarahs-ai46-leads-jordans-100mln-physical-ai-initiative-2940571",
+        "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-teaching-the-robots-of-tomorrow-fahed-jaarah-s-ai46-leads-jordan-s-100ml"
       }
     ],
-    "providers": [],
+    "providers": [
+      {
+        "id": "2026-12-13-ericsson-ooredoo-qatar-and-net-feasa-collaborate-to-advance-maritime-dig",
+        "title": "Ericsson, Ooredoo Qatar and Net Feasa collaborate to advance maritime digitalization and supply chain resilience",
+        "summary": "Signed at Mobile World Congress Doha, the MoU targets the digital transformation of Qatar’s maritime and logistics ecosystem",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "Qatar",
+        "publishedAt": "2026-12-13T13:58:20.277Z",
+        "publishedLabel": "December 13, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/f48cbad8e559-hero-image.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/ericsson-ooredoo-qatar-and-net-feasa-collaborate-to-advance-maritime-digitalization-and-supply-chain-resilience-2940816",
+        "articlePath": "/article.html?issue=2026-12-13&article=2026-12-13-ericsson-ooredoo-qatar-and-net-feasa-collaborate-to-advance-maritime-dig"
+      }
+    ],
     "diagnostics": [],
     "healthtech": []
   },
   "thbActions": [
+    {
+      "segment": "pharma",
+      "articleId": "2026-12-13-ichnos-glenmark-drug-shows-up-to-100-response-in-blood-cancer-trial",
+      "title": "Ichnos Glenmark drug shows up to 100% response in blood cancer trial",
+      "source": "Economic Times Pharma",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
     {
       "segment": "pharma",
       "articleId": "2026-12-13-torrent-gets-relief-as-delhi-hc-rejects-novo-nordisk-s-semaglutide-injun",
@@ -123,6 +202,14 @@
       "source": "Medical Dialogues Pharma",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-12-13-ericsson-ooredoo-qatar-and-net-feasa-collaborate-to-advance-maritime-dig",
+      "title": "Ericsson, Ooredoo Qatar and Net Feasa collaborate to advance maritime digitalization and supply chain resilience",
+      "source": "Zawya Pharmaceuticals",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     }
   ]
 }
