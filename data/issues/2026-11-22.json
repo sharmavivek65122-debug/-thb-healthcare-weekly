@@ -5,36 +5,18 @@
   "startDate": "2026-11-21T18:30:00.000Z",
   "endDate": "2026-11-27T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-17T11:10:13.302Z",
+  "updatedAt": "2026-12-17T18:34:44.183Z",
   "coverage": {
-    "pharma": 3,
+    "pharma": 1,
     "providers": 0,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
-    "BioSpectrum India Healthcare",
-    "Lupin Updates"
+    "BioSpectrum India Healthcare"
   ],
   "segments": {
     "pharma": [
-      {
-        "id": "2026-11-22-stocks-in-news-lg-electronics-hdfc-bank-siemens-energy-lupin-and-schaeff",
-        "title": "Stocks in news: LG Electronics, HDFC Bank, Siemens Energy, Lupin and Schaeffler India",
-        "summary": "Domestic equities rebounded strongly as the Nifty 50 surged by 470 points post-market holiday. Major players like LG Electronics India and HDFC Bank made headlines with noteworthy updates, reigniting investor enthusiasm. Waaree Renewable Technologies received...",
-        "source": "Lupin Updates",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-26T00:30:00.000Z",
-        "publishedLabel": "November 26, 2026",
-        "category": "Market",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-202774,resizemode-75,msid-136168611/markets/stocks/news/stocks-in-news-lg-electronics-hdfc-bank-siemens-energy-lupin-and-schaeffler-india.jpg",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-lg-electronics-hdfc-bank-siemens-energy-lupin-and-schaeffler-india/articleshow/136168611.cms",
-        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-stocks-in-news-lg-electronics-hdfc-bank-siemens-energy-lupin-and-schaeff"
-      },
       {
         "id": "2026-11-22-gsk-launches-cdsco-approved-blenrep-for-treatment-of-relapsed-refractory",
         "title": "GSK launches CDSCO-approved BLENREP for treatment of relapsed/refractory multiple myeloma",
@@ -51,23 +33,6 @@
         "justIn": false,
         "originalUrl": "https://www.biospectrumindia.com/news/16/28891/gsk-launches-cdsco-approved-blenrep-for-treatment-of-relapsed-refractory-multiple-myeloma.html",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-gsk-launches-cdsco-approved-blenrep-for-treatment-of-relapsed-refractory"
-      },
-      {
-        "id": "2026-11-22-stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-ov",
-        "title": "Stock Radar: Lupin stocks showing signs of bottoming out after falling over 20% from highs; time to buy?",
-        "summary": "Lupin shares have fallen over 20% from their July 2026 high but appear to be forming a strong base around Rs 1,800-1,900. Technical analysts see signs of a potential recovery, with a target of Rs 2,250-2,460 over the next 3-4 months. What should short-term...",
-        "source": "Lupin Updates",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-26T23:30:00.000Z",
-        "publishedLabel": "November 27, 2026",
-        "category": "Industry Update",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-90586,resizemode-75,msid-136185036/markets/stocks/news/stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-over-20-from-highs-time-to-buy.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-over-20-from-highs-time-to-buy/articleshow/136185036.cms",
-        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-ov"
       }
     ],
     "providers": [],
@@ -77,25 +42,9 @@
   "thbActions": [
     {
       "segment": "pharma",
-      "articleId": "2026-11-22-stocks-in-news-lg-electronics-hdfc-bank-siemens-energy-lupin-and-schaeff",
-      "title": "Stocks in news: LG Electronics, HDFC Bank, Siemens Energy, Lupin and Schaeffler India",
-      "source": "Lupin Updates",
-      "solution": "THB Commercial Analytics",
-      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
-    },
-    {
-      "segment": "pharma",
       "articleId": "2026-11-22-gsk-launches-cdsco-approved-blenrep-for-treatment-of-relapsed-refractory",
       "title": "GSK launches CDSCO-approved BLENREP for treatment of relapsed/refractory multiple myeloma",
       "source": "BioSpectrum India Healthcare",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "pharma",
-      "articleId": "2026-11-22-stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-ov",
-      "title": "Stock Radar: Lupin stocks showing signs of bottoming out after falling over 20% from highs; time to buy?",
-      "source": "Lupin Updates",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
     }
