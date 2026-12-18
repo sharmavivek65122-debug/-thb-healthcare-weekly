@@ -5,15 +5,16 @@
   "startDate": "2026-11-21T18:30:00.000Z",
   "endDate": "2026-11-27T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-17T18:34:44.183Z",
+  "updatedAt": "2026-12-18T10:43:10.780Z",
   "coverage": {
-    "pharma": 1,
+    "pharma": 2,
     "providers": 0,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
-    "BioSpectrum India Healthcare"
+    "BioSpectrum India Healthcare",
+    "Lupin Updates"
   ],
   "segments": {
     "pharma": [
@@ -33,6 +34,23 @@
         "justIn": false,
         "originalUrl": "https://www.biospectrumindia.com/news/16/28891/gsk-launches-cdsco-approved-blenrep-for-treatment-of-relapsed-refractory-multiple-myeloma.html",
         "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-gsk-launches-cdsco-approved-blenrep-for-treatment-of-relapsed-refractory"
+      },
+      {
+        "id": "2026-11-22-stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-ov",
+        "title": "Stock Radar: Lupin stocks showing signs of bottoming out after falling over 20% from highs; time to buy?",
+        "summary": "Lupin shares have fallen over 20% from their July 2026 high but appear to be forming a strong base around Rs 1,800-1,900. Technical analysts see signs of a potential recovery, with a target of Rs 2,250-2,460 over the next 3-4 months. What should short-term...",
+        "source": "Lupin Updates",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-26T23:30:00.000Z",
+        "publishedLabel": "November 27, 2026",
+        "category": "Industry Update",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-90586,resizemode-75,msid-136185036/markets/stocks/news/stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-over-20-from-highs-time-to-buy.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-over-20-from-highs-time-to-buy/articleshow/136185036.cms",
+        "articlePath": "/article.html?issue=2026-11-22&article=2026-11-22-stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-ov"
       }
     ],
     "providers": [],
@@ -45,6 +63,14 @@
       "articleId": "2026-11-22-gsk-launches-cdsco-approved-blenrep-for-treatment-of-relapsed-refractory",
       "title": "GSK launches CDSCO-approved BLENREP for treatment of relapsed/refractory multiple myeloma",
       "source": "BioSpectrum India Healthcare",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-11-22-stock-radar-lupin-stocks-showing-signs-of-bottoming-out-after-falling-ov",
+      "title": "Stock Radar: Lupin stocks showing signs of bottoming out after falling over 20% from highs; time to buy?",
+      "source": "Lupin Updates",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
     }
