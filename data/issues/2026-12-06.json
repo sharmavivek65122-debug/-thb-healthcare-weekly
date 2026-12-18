@@ -5,17 +5,16 @@
   "startDate": "2026-12-05T18:30:00.000Z",
   "endDate": "2026-12-11T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-18T10:43:10.780Z",
+  "updatedAt": "2026-12-18T18:18:22.337Z",
   "coverage": {
     "pharma": 9,
-    "providers": 1,
+    "providers": 0,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
     "Economic Times Pharma",
-    "Lupin Updates",
-    "Zawya Pharmaceuticals"
+    "Lupin Updates"
   ],
   "segments": {
     "pharma": [
@@ -173,25 +172,7 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-bi"
       }
     ],
-    "providers": [
-      {
-        "id": "2026-12-06-oman-investment-authority-launches-third-spanish-omani-fund-targeting-22",
-        "title": "Oman Investment Authority launches third Spanish-Omani fund targeting $224mln",
-        "summary": "The new fund builds on the experience of the first two Spanish-Omani funds, which invested in companies across several sectors, including technology, industry, food, telecommunications",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "Middle East",
-        "country": "Oman",
-        "publishedAt": "2026-12-07T07:57:14.924Z",
-        "publishedLabel": "December 7, 2026",
-        "category": "Provider Update",
-        "image": "https://assets.zawya.com/prod/assets/arrow-down-fill.d30923dc.svg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/economy/oman-investment-authority-launches-third-spanish-omani-fund-targeting-224mln-2825191",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-oman-investment-authority-launches-third-spanish-omani-fund-targeting-22"
-      }
-    ],
+    "providers": [],
     "diagnostics": [],
     "healthtech": []
   },
@@ -235,14 +216,6 @@
       "source": "Economic Times Pharma",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-12-06-oman-investment-authority-launches-third-spanish-omani-fund-targeting-22",
-      "title": "Oman Investment Authority launches third Spanish-Omani fund targeting $224mln",
-      "source": "Zawya Pharmaceuticals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     }
   ]
 }
