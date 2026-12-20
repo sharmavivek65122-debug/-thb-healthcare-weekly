@@ -5,15 +5,14 @@
   "startDate": "2026-12-19T18:30:00.000Z",
   "endDate": "2026-12-25T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-20T10:18:53.530Z",
+  "updatedAt": "2026-12-20T17:53:53.392Z",
   "coverage": {
-    "pharma": 3,
+    "pharma": 2,
     "providers": 0,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
-    "Lupin Updates",
     "Medical Dialogues Pharma"
   ],
   "segments": {
@@ -51,23 +50,6 @@
         "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/alembic-pharma-secures-usfda-final-approval-for-generic-adempas-riociguat-tablets-185643",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-alembic-pharma-secures-usfda-final-approval-for-generic-adempas-riocigua"
-      },
-      {
-        "id": "2026-12-20-india-eu-fta-to-draw-fresh-investments-as-european-firms-diversify-suppl",
-        "title": "India-EU FTA to draw fresh investments as European firms diversify supply chains: Experts",
-        "summary": "Agreement signed will take effect in 2027, offering tariff benefits and investment prospects across India. Pact removes duties on Indian exports including textiles, apparel, footwear, marine goods, jewellery and toys. European companies may expand Indian...",
-        "source": "Lupin Updates",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-19T18:30:00.000Z",
-        "publishedLabel": "December 20, 2026",
-        "category": "Industry Update",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-90546,resizemode-75,msid-136893011/news/economy/foreign-trade/india-eu-free-trade-agreement-to-attract-european-investment-and-boost-exports.jpg",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-free-trade-agreement-to-attract-european-investment-and-boost-exports/articleshow/136893011.cms",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-india-eu-fta-to-draw-fresh-investments-as-european-firms-diversify-suppl"
       }
     ],
     "providers": [],
@@ -90,14 +72,6 @@
       "source": "Medical Dialogues Pharma",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
-    {
-      "segment": "pharma",
-      "articleId": "2026-12-20-india-eu-fta-to-draw-fresh-investments-as-european-firms-diversify-suppl",
-      "title": "India-EU FTA to draw fresh investments as European firms diversify supply chains: Experts",
-      "source": "Lupin Updates",
-      "solution": "THB Commercial Analytics",
-      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
     }
   ]
 }
