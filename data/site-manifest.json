@@ -1,12 +1,7 @@
 {
   "cadence": "Weekly issue refreshed daily with newly available articles from Sunday to Saturday. Full issue published every Saturday.",
-  "latestIssueKey": "2026-12-13",
+  "latestIssueKey": "2026-12-20",
   "issues": [
-    {
-      "key": "2026-10-25",
-      "label": "Issue #38 | Oct 25 - Oct 31, 2026",
-      "file": "/newsletter/issues/2026-10-25.md"
-    },
     {
       "key": "2026-11-01",
       "label": "Issue #39 | Nov 1 - Nov 7, 2026",
@@ -41,6 +36,11 @@
       "key": "2026-12-13",
       "label": "Issue #45 | Dec 13 - Dec 19, 2026",
       "file": "/newsletter/issues/2026-12-13.md"
+    },
+    {
+      "key": "2026-12-20",
+      "label": "Issue #46 | Dec 20 - Dec 26, 2026",
+      "file": "/newsletter/issues/2026-12-20.md"
     }
   ]
 }
