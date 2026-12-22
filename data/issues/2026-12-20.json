@@ -5,11 +5,11 @@
   "startDate": "2026-12-19T18:30:00.000Z",
   "endDate": "2026-12-25T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-21T21:47:51.947Z",
+  "updatedAt": "2026-12-22T11:57:04.523Z",
   "coverage": {
-    "pharma": 20,
-    "providers": 4,
-    "diagnostics": 3,
+    "pharma": 22,
+    "providers": 6,
+    "diagnostics": 5,
     "healthtech": 0
   },
   "sourcesUsed": [
@@ -39,21 +39,21 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-there-s-nothing-lupin-won-t-do-india-best-is-yet-to-come-nilesh-gupta-md"
       },
       {
-        "id": "2026-12-20-we-want-to-get-into-areas-that-have-high-barriers-to-entry-ceo-arjun-jun",
-        "title": "'We want to get into areas that have high barriers to entry': CEO Arjun Juneja, Mankind Pharma",
-        "summary": "Mankind Pharma plans to expand consumer wellness, now at least 10% of revenue, with mid-to-high teens growth expected. Coca-Cola partnership products will remain India-focused; new flavours and variants are possible, while hydration launches depend on clear...",
+        "id": "2026-12-20-we-want-to-get-into-areas-that-have-high-barriers-to-entry-coo-arjun-jun",
+        "title": "'We want to get into areas that have high barriers to entry': COO Arjun Juneja, Mankind Pharma",
+        "summary": "Mankind Pharma plans to strengthen its Indian pharmaceutical business while expanding into advanced technologies globally. Consumer wellness contributes 10% of revenue, with mid-to-high-teen growth expected by Mankind over coming years. Mankind helped...",
         "source": "Economic Times Pharma",
         "sourceHost": "economictimes.indiatimes.com",
         "region": "India",
         "country": "India",
         "publishedAt": "2026-12-21T19:22:06.000Z",
         "publishedLabel": "December 22, 2026",
-        "category": "Partnership",
+        "category": "Industry Update",
         "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-67477,resizemode-75,msid-136932690/industry/healthcare/biotech/pharmaceuticals/we-want-to-get-into-areas-that-have-high-barriers-to-entry-ceo-arjun-juneja-mankind-pharma.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
         "justIn": true,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/we-want-to-get-into-areas-that-have-high-barriers-to-entry-ceo-arjun-juneja-mankind-pharma/articleshow/136932690.cms",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-we-want-to-get-into-areas-that-have-high-barriers-to-entry-ceo-arjun-jun"
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-we-want-to-get-into-areas-that-have-high-barriers-to-entry-coo-arjun-jun"
       },
       {
         "id": "2026-12-20-global-drug-companies-ready-for-india-r-and-d-want-clarity-on-rights-ani",
@@ -66,9 +66,9 @@
         "publishedAt": "2026-12-21T19:18:59.000Z",
         "publishedLabel": "December 22, 2026",
         "category": "Industry Update",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-99916,resizemode-75,msid-136932598/industry/healthcare/biotech/pharmaceuticals/global-drug-companies-ready-for-india-rd-want-clarity-on-rights-anil-matai-oppi.jpg",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-180990,resizemode-75,msid-136932598/industry/healthcare/biotech/pharmaceuticals/global-drug-companies-ready-for-india-rd-want-clarity-on-rights-anil-matai-oppi.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/global-drug-companies-ready-for-india-rd-want-clarity-on-rights-anil-matai-oppi/articleshow/136932598.cms",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-global-drug-companies-ready-for-india-r-and-d-want-clarity-on-rights-ani"
       },
@@ -136,9 +136,26 @@
         "category": "Launch",
         "image": "https://assets.zawya.com/prod/assets/arrow-down-fill.d30923dc.svg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.zawya.com/en/press-release/companies-news/mubadala-bio-expands-respiratory-care-portfolio-with-launch-of-inhaler-products-3085921",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-mubadala-bio-expands-respiratory-care-portfolio-with-launch-of-inhaler-p"
+      },
+      {
+        "id": "2026-12-20-stocks-in-news-hcl-tech-adani-enterprises-bank-of-india-iifl-finance-naz",
+        "title": "Stocks in news: HCL Tech, Adani Enterprises, Bank of India, IIFL Finance, Nazara Tech, Oberoi Realty and Welsp",
+        "summary": "Indian markets fell on Monday as company news takes focus on Tuesday. Welspun disclosed a cyber incident; Bank of India reported unauthorised access in Uganda. HCLTech expanded an AI-led services partnership, while Lupin won US approval for Vortioxetine...",
+        "source": "Lupin Updates",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-22T00:30:00.000Z",
+        "publishedLabel": "December 22, 2026",
+        "category": "Approval",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-290788,resizemode-75,msid-136929956/markets/stocks/news/stocks-in-news-hcl-tech-adani-enterprises-bank-of-india-iifl-finance-nazara-tech-oberoi-realty-and-welspun-group.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-hcl-tech-adani-enterprises-bank-of-india-iifl-finance-nazara-tech-oberoi-realty-and-welspun-group/articleshow/136929956.cms",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-stocks-in-news-hcl-tech-adani-enterprises-bank-of-india-iifl-finance-naz"
       },
       {
         "id": "2026-12-20-cdsco-flags-53-drug-samples-including-oxytocin-paracetamol-as-nsq-in-nov",
@@ -153,7 +170,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2024/01/23/230825-cdsco-drug-alert.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/cdsco-flags-53-drug-samples-including-oxytocin-paracetamol-as-nsq-in-november-2026-185741",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-cdsco-flags-53-drug-samples-including-oxytocin-paracetamol-as-nsq-in-nov"
       },
@@ -204,7 +221,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2024/01/20/230651-dr-reddys-new-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/usfda-rejects-dr-reddys-abatacept-biosimilar-application-issues-complete-response-letter-185745",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-usfda-rejects-dr-reddy-s-abatacept-biosimilar-application-issues-complet"
       },
@@ -221,7 +238,7 @@
         "category": "Approval",
         "image": "https://medicaldialogues.in/h-upload/2022/11/01/189542-alembic-pharma-new.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/alembic-pharma-gets-usfda-final-approval-for-generic-depression-drug-trintellix-vortioxetine-tablets-185744",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-alembic-pharma-gets-usfda-final-approval-for-generic-depression-drug-tri"
       },
@@ -260,6 +277,23 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-alembic-pharma-secures-usfda-final-approval-for-generic-adempas-riocigua"
       },
       {
+        "id": "2026-12-20-hikma-pharma-gets-usfda-approval-for-first-generic-version-of-j-and-j-s-",
+        "title": "Hikma Pharma Gets USFDA Approval for First Generic Version of J&J's Spravato Nasal Spray",
+        "summary": "Bengaluru: The US Food and Drug Administration on Monday approved Hikma Pharmaceuticals' generic version of Johnson & Johnson's Spravato nasal spray for adults with depression, whose condition has not...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-22T11:17:54.000Z",
+        "publishedLabel": "December 22, 2026",
+        "category": "Approval",
+        "image": "https://medicaldialogues.in/h-upload/2023/01/03/196159-hikma-pharma-new.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/hikma-pharma-gets-usfda-approval-for-first-generic-version-of-jjs-spravato-nasal-spray-185785",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-hikma-pharma-gets-usfda-approval-for-first-generic-version-of-j-and-j-s-"
+      },
+      {
         "id": "2026-12-20-zydus-lifesciences-to-make-zydus-hospira-oncology-wholly-owned-subsidiar",
         "title": "Zydus Lifesciences to Make Zydus Hospira Oncology Wholly Owned Subsidiary",
         "summary": "Ahmedabad: Zydus Lifesciences Limited has announced its decision to acquire the remaining 50% stake in its joint venture company, Zydus Hospira Oncology Private Limited, from Hospira Australia Pty....",
@@ -272,7 +306,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2024/02/09/231917-zydus-lifesciences-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/zydus-lifesciences-to-make-zydus-hospira-oncology-wholly-owned-subsidiary-185748",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-zydus-lifesciences-to-make-zydus-hospira-oncology-wholly-owned-subsidiar"
       },
@@ -289,7 +323,7 @@
         "category": "Manufacturing",
         "image": "https://medicaldialogues.in/h-upload/2026/01/31/324694-gland-pharma.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/gland-pharma-receives-usfda-eir-for-hyderabad-formulation-facility-classified-as-vai-185747",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-gland-pharma-receives-usfda-eir-for-hyderabad-formulation-facility-class"
       },
@@ -306,7 +340,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2026/09/23/476673-glp-1-drug-4.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/delhi-police-bust-psychotropic-drug-supply-syndicate-involving-alprazolam-teradolam-arrest-5-185743",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-delhi-police-bust-psychotropic-drug-supply-syndicate-involving-alprazola"
       },
@@ -323,7 +357,7 @@
         "category": "Approval",
         "image": "https://medicaldialogues.in/h-upload/2024/06/07/240425-vaccine-9.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/camurus-faces-third-usfda-approval-setback-for-acromegaly-drug-oclaiz-185740",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-camurus-faces-third-usfda-approval-setback-for-acromegaly-drug-oclaiz"
       },
@@ -345,24 +379,58 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-panacea-biotec-subsidiary-gets-seven-usfda-observations-at-baddi-facilit"
       },
       {
-        "id": "2026-12-20-gcc-economy-grows-by-4-7-in-2025-as-non-oil-sector-drives-economic-trans",
-        "title": "GCC economy grows by 4.7% in 2025 as non-oil sector drives economic transformation",
-        "summary": "Growth was spread across several key sectors, with financial and insurance activities growing by 7.0%",
+        "id": "2026-12-20-lucid-appoints-fahad-al-obailan-as-president-middle-east",
+        "title": "Lucid appoints Fahad Al Obailan as President, Middle East",
+        "summary": "Automotive executive brings more than 20 years of experience to lead Lucid's next phase of growth in the Middle East",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
-        "country": "United Arab Emirates",
-        "publishedAt": "2026-12-21T03:23:17.586Z",
+        "country": "Saudi Arabia",
+        "publishedAt": "2026-12-21T10:35:18.777Z",
         "publishedLabel": "December 21, 2026",
         "category": "Industry Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/2c431356330e-gcc-flags-jpg.webp",
+        "image": "https://media.zawya.com/prod/images/gm_preview/5693083f8c6a-fahad-alobailan.jpg",
         "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/economy/gcc-economy-grows-by-4.7-in-2025-as-non-oil-sector-drives-economic-transformation-3085100",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-gcc-economy-grows-by-4-7-in-2025-as-non-oil-sector-drives-economic-trans"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/people-in-the-news/lucid-appoints-fahad-al-obailan-as-president-middle-east-3085896",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-lucid-appoints-fahad-al-obailan-as-president-middle-east"
       }
     ],
     "providers": [
+      {
+        "id": "2026-12-20-s-l-raheja-hospital-hosts-11th-clinical-nutrition-bootcamp",
+        "title": "S.L. Raheja Hospital hosts 11th clinical nutrition bootcamp",
+        "summary": "S.L. Raheja Hospital, Mahim, Mumbai, a Fortis Associate, organised the 11th edition of its Clinical Nutrition Bootcamp on December 20, 2026, in Mumbai. Conceptualised and led by Dr Sanjith Saseedharan, Director – Critical Care, S.L. Raheja Hospital, the...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-22T04:07:08.000Z",
+        "publishedLabel": "December 22, 2026",
+        "category": "Hospital",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/22093700/New-Project-14.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/s-l-raheja-hospital-hosts-11th-clinical-nutrition-bootcamp/456320/",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-s-l-raheja-hospital-hosts-11th-clinical-nutrition-bootcamp"
+      },
+      {
+        "id": "2026-12-20-healing-hands-clinic-to-open-five-new-centres",
+        "title": "Healing Hands Clinic to open five new centres",
+        "summary": "Healing Hands Clinic (HHC), a specialist healthcare network focused on proctology and anorectal care, is set to expand its presence with five new centres by the end of January 2027. The expansion is part of the organisation’s larger goal of growing its...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-22T04:15:10.000Z",
+        "publishedLabel": "December 22, 2026",
+        "category": "Expansion",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/22094500/Business-expansion-1.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/healing-hands-clinic-to-open-five-new-centres/456323/",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-healing-hands-clinic-to-open-five-new-centres"
+      },
       {
         "id": "2026-12-20-rethinking-how-emergency-services-are-measured",
         "title": "Rethinking how emergency services are measured",
@@ -393,7 +461,7 @@
         "category": "Provider Update",
         "image": "https://media.zawya.com/prod/images/gm_preview/fc245cf22a42-img3461.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.zawya.com/en/press-release/companies-news/du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes-and-soho-3085878",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes"
       },
@@ -427,7 +495,7 @@
         "category": "Provider Update",
         "image": "https://assets.zawya.com/prod/assets/arrow-down-fill.d30923dc.svg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.zawya.com/en/business/construction/flow-expands-riyadh-presence-with-second-granada-residential-project-3085274",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-flow-expands-riyadh-presence-with-second-granada-residential-project"
       }
@@ -468,6 +536,23 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-the-future-of-cancer-care-is-precision-led"
       },
       {
+        "id": "2026-12-20-m-o-c-holds-second-edition-of-onco360-oncology-conference",
+        "title": "M|O|C holds second edition of Onco360 oncology conference",
+        "summary": "M|O|C Cancer Care & Research Centre held the second edition of Onco360, a three-day oncology conference that brought together Indian and international oncologists, surgeons and allied healthcare professionals for discussions on emerging evidence, treatment...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-22T09:00:19.000Z",
+        "publishedLabel": "December 22, 2026",
+        "category": "Cancer Testing",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2022/02/04134735/cancer-g527a002d4_640-1.jpg",
+        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/moc-holds-second-edition-of-onco360-oncology-conference/456328/",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-m-o-c-holds-second-edition-of-onco360-oncology-conference"
+      },
+      {
         "id": "2026-12-20-nhgc-convenes-roundtable-to-strengthen-csr-support-for-rare-diseases",
         "title": "NHGC convenes roundtable to strengthen CSR support for rare diseases",
         "summary": "The National Healthcare Governance Council (NHGC), an initiative established under ENCIS, convened a roundtable on “CSR for Rare Diseases” recently, bringing together policymakers, government representatives, clinicians, scientific experts, pharmaceutical and...",
@@ -483,6 +568,23 @@
         "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/nhgc-convenes-roundtable-to-strengthen-csr-support-for-rare-diseases/456313/",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-nhgc-convenes-roundtable-to-strengthen-csr-support-for-rare-diseases"
+      },
+      {
+        "id": "2026-12-20-5c-network-launches-bionic-academy-to-train-india-s-next-generation-ai-n",
+        "title": "5C Network launches Bionic Academy to train India’s next-generation AI-native healthcare workforce",
+        "summary": "5C Network has announced the launch of the 5C Bionic Academy, a month-long in-person training followed by a 3-month internship, designed to prepare young medical imaging professionals across India for new-age role demands. It offers an immersive, in-person...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-22T06:26:21.000Z",
+        "publishedLabel": "December 22, 2026",
+        "category": "Imaging",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/16122009/Healthcare-technology.jpg",
+        "thbAction": "Use this signal to position THB for diagnostics network expansion, channel partner onboarding, and visibility across spoke sites, franchises, and enterprise accounts.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/5c-network-launches-bionic-academy-to-train-indias-next-generation-ai-native-healthcare-workforce/456326/",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-5c-network-launches-bionic-academy-to-train-india-s-next-generation-ai-n"
       }
     ],
     "healthtech": []
@@ -498,11 +600,11 @@
     },
     {
       "segment": "pharma",
-      "articleId": "2026-12-20-we-want-to-get-into-areas-that-have-high-barriers-to-entry-ceo-arjun-jun",
-      "title": "'We want to get into areas that have high barriers to entry': CEO Arjun Juneja, Mankind Pharma",
+      "articleId": "2026-12-20-we-want-to-get-into-areas-that-have-high-barriers-to-entry-coo-arjun-jun",
+      "title": "'We want to get into areas that have high barriers to entry': COO Arjun Juneja, Mankind Pharma",
       "source": "Economic Times Pharma",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+      "solution": "THB Commercial Analytics",
+      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
     },
     {
       "segment": "pharma",
@@ -530,6 +632,22 @@
     },
     {
       "segment": "providers",
+      "articleId": "2026-12-20-s-l-raheja-hospital-hosts-11th-clinical-nutrition-bootcamp",
+      "title": "S.L. Raheja Hospital hosts 11th clinical nutrition bootcamp",
+      "source": "Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-12-20-healing-hands-clinic-to-open-five-new-centres",
+      "title": "Healing Hands Clinic to open five new centres",
+      "source": "Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+    },
+    {
+      "segment": "providers",
       "articleId": "2026-12-20-rethinking-how-emergency-services-are-measured",
       "title": "Rethinking how emergency services are measured",
       "source": "Express Healthcare",
@@ -553,14 +671,6 @@
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     },
     {
-      "segment": "providers",
-      "articleId": "2026-12-20-flow-expands-riyadh-presence-with-second-granada-residential-project",
-      "title": "Flow expands Riyadh presence with second Granada residential project",
-      "source": "Zawya Pharmaceuticals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
       "segment": "diagnostics",
       "articleId": "2026-12-20-predictions-2027-how-ai-and-liquid-biopsy-are-changing-cancer-detection",
       "title": "Predictions 2027: How AI and liquid biopsy are changing cancer detection",
@@ -578,11 +688,27 @@
     },
     {
       "segment": "diagnostics",
+      "articleId": "2026-12-20-m-o-c-holds-second-edition-of-onco360-oncology-conference",
+      "title": "M|O|C holds second edition of Onco360 oncology conference",
+      "source": "Express Healthcare",
+      "solution": "THB Diagnostics CRM",
+      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
+    },
+    {
+      "segment": "diagnostics",
       "articleId": "2026-12-20-nhgc-convenes-roundtable-to-strengthen-csr-support-for-rare-diseases",
       "title": "NHGC convenes roundtable to strengthen CSR support for rare diseases",
       "source": "Express Healthcare",
       "solution": "THB Diagnostics CRM",
       "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
+    },
+    {
+      "segment": "diagnostics",
+      "articleId": "2026-12-20-5c-network-launches-bionic-academy-to-train-india-s-next-generation-ai-n",
+      "title": "5C Network launches Bionic Academy to train India’s next-generation AI-native healthcare workforce",
+      "source": "Express Healthcare",
+      "solution": "THB Network Growth",
+      "action": "Use this signal to position THB for diagnostics network expansion, channel partner onboarding, and visibility across spoke sites, franchises, and enterprise accounts."
     }
   ]
 }
