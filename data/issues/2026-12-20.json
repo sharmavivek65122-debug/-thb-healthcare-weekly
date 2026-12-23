@@ -5,12 +5,12 @@
   "startDate": "2026-12-19T18:30:00.000Z",
   "endDate": "2026-12-25T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-23T11:44:15.258Z",
+  "updatedAt": "2026-12-23T19:40:27.921Z",
   "coverage": {
-    "pharma": 24,
-    "providers": 9,
+    "pharma": 26,
+    "providers": 8,
     "diagnostics": 4,
-    "healthtech": 0
+    "healthtech": 1
   },
   "sourcesUsed": [
     "Economic Times Pharma",
@@ -88,6 +88,23 @@
         "justIn": false,
         "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/alembic-pharmaceuticals-wins-usfda-approval-for-generic-vortioxetine-tablets-for-adult-depression/articleshow/136921006.cms",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-alembic-pharmaceuticals-wins-usfda-approval-for-generic-vortioxetine-tab"
+      },
+      {
+        "id": "2026-12-20-cdsco-calls-for-30-working-day-reviews-of-clinical-trial-protocols",
+        "title": "CDSCO Calls for 30 Working Day Reviews of Clinical Trial Protocols",
+        "summary": "New Delhi: The Central Drugs Standard Control Organization (CDSCO) has advised all registered Ethics Committees to review and grant approval, as applicable. for clinical trial, bioavailability and...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-23T13:45:19.000Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "Approval",
+        "image": "https://medicaldialogues.in/h-upload/2024/03/22/234784-clinical-trial-50.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/cdsco-calls-for-30-working-day-reviews-of-clinical-trial-protocols-185906",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-cdsco-calls-for-30-working-day-reviews-of-clinical-trial-protocols"
       },
       {
         "id": "2026-12-20-cdsco-flags-human-rabies-vaccine-telma-am-batches-as-suspected-spurious",
@@ -175,21 +192,38 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-stocks-in-news-nse-indigo-bank-of-maharashtra-and-zen-tech"
       },
       {
-        "id": "2026-12-20-usfda-clears-glenmark-s-cancer-drug-to-enter-first-in-human-clinical-tri",
-        "title": "USFDA Clears Glenmark's Cancer Drug to Enter First-in-Human Clinical Trials",
-        "summary": "Mumbai: Glenmark Pharmaceuticals Limited has announced that its wholly owned subsidiary, Ichnos Glenmark Innovation, Inc. (IGI), has received a \"Study May Proceed\" notification from the United States...",
+        "id": "2026-12-20-pharma-firm-s-senior-gm-booked-for-allegedly-leaking-confidential-insuli",
+        "title": "Pharma Firm's Senior GM Booked for Allegedly Leaking Confidential Insulin Product Data",
+        "summary": "New Delhi: MIDC Waluj police have registered a criminal case against a senior general manager of a pharmaceutical and biotechnology company for allegedly disclosing confidential information related to...",
         "source": "Medical Dialogues Pharma",
         "sourceHost": "medicaldialogues.in",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-12-20T08:01:04.000Z",
-        "publishedLabel": "December 20, 2026",
-        "category": "Clinical Trial",
-        "image": "https://medicaldialogues.in/h-upload/2024/02/28/233261-glenmark-50.jpg",
+        "publishedAt": "2026-12-23T15:11:07.000Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2025/08/23/298581-booked-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/usfda-clears-glenmarks-cancer-drug-to-enter-first-in-human-clinical-trials-185641",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-usfda-clears-glenmark-s-cancer-drug-to-enter-first-in-human-clinical-tri"
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/pharma-firms-senior-gm-booked-for-allegedly-leaking-confidential-insulin-product-data-185905",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-pharma-firm-s-senior-gm-booked-for-allegedly-leaking-confidential-insuli"
+      },
+      {
+        "id": "2026-12-20-gilead-s-zenddmya-gets-usfda-accelerated-approval-for-multiple-myeloma-p",
+        "title": "Gilead's Zenddmya Gets USFDA Accelerated Approval for Multiple Myeloma, Posing Challenge to J&J's...",
+        "summary": "Bengaluru: The US FDA on Tuesday approved Gilead Sciences' personalized CAR-T blood cancer therapy, the centerpiece of its up to USD7.8 billion buyout of developer Arcellx, sending the drugmaker's...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-23T14:21:25.000Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "Approval",
+        "image": "https://medicaldialogues.in/h-upload/2023/01/10/197341-gilead-sciences-3.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/gileads-zenddmya-gets-usfda-accelerated-approval-for-multiple-myeloma-posing-challenge-to-jjs-carvykti-185901",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-gilead-s-zenddmya-gets-usfda-accelerated-approval-for-multiple-myeloma-p"
       },
       {
         "id": "2026-12-20-usfda-rejects-dr-reddy-s-abatacept-biosimilar-application-issues-complet",
@@ -243,21 +277,21 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-lupin-shares-fall-over-2-as-pharma-major-set-to-exit-brazilian-subsidiar"
       },
       {
-        "id": "2026-12-20-alembic-pharma-secures-usfda-final-approval-for-generic-adempas-riocigua",
-        "title": "Alembic Pharma Secures USFDA Final Approval for Generic Adempas (Riociguat) Tablets",
-        "summary": "New Delhi: Alembic Pharmaceuticals Limited has announced that it has received final approval from the US Food & Drug Administration (USFDA) for its Abbreviated New Drug Application (ANDA) for...",
+        "id": "2026-12-20-centre-reports-210-nsq-medicine-batches-in-jan-aushadhi-scheme-over-four",
+        "title": "Centre Reports 210 NSQ Medicine Batches in Jan Aushadhi Scheme Over Four Years",
+        "summary": "New Delhi: At least 210 batches of medicines supplied to Pradhan Mantri Bhartiya Janaushadhi Kendras (PMBJKs) were found to be Not of Standard Quality (NSQ) by drug regulatory authorities over the...",
         "source": "Medical Dialogues Pharma",
         "sourceHost": "medicaldialogues.in",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-12-20T08:30:40.000Z",
-        "publishedLabel": "December 20, 2026",
-        "category": "Approval",
-        "image": "https://medicaldialogues.in/h-upload/2023/01/10/197273-alembic-pharma-3.jpg",
+        "publishedAt": "2026-12-23T14:53:35.000Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2026/10/08/478840-202610083971565.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/alembic-pharma-secures-usfda-final-approval-for-generic-adempas-riociguat-tablets-185643",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-alembic-pharma-secures-usfda-final-approval-for-generic-adempas-riocigua"
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/centre-reports-210-nsq-medicine-batches-in-jan-aushadhi-scheme-over-four-years-185904",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-centre-reports-210-nsq-medicine-batches-in-jan-aushadhi-scheme-over-four"
       },
       {
         "id": "2026-12-20-strides-pharma-to-invest-usd-22-million-to-fund-sandoz-portfolio-acquisi",
@@ -345,6 +379,23 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-gland-pharma-receives-usfda-eir-for-hyderabad-formulation-facility-class"
       },
       {
+        "id": "2026-12-20-merck-moderna-s-personalized-mrna-cancer-vaccine-gets-usfda-priority-rev",
+        "title": "Merck, Moderna's Personalized mRNA Cancer Vaccine Gets USFDA Priority Review for Melanoma",
+        "summary": "Bengaluru: Merck and Moderna said on Tuesday the US Food and Drug Administration granted priority review to their experimental personalized cancer vaccine, in combination with Merck's immunotherapy...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-23T14:06:06.000Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "Industry Update",
+        "image": "https://medicaldialogues.in/h-upload/2022/11/05/190054-moderna-new.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/merck-modernas-personalized-mrna-cancer-vaccine-gets-usfda-priority-review-for-melanoma-185900",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-merck-moderna-s-personalized-mrna-cancer-vaccine-gets-usfda-priority-rev"
+      },
+      {
         "id": "2026-12-20-delhi-police-bust-psychotropic-drug-supply-syndicate-involving-alprazola",
         "title": "Delhi Police Bust Psychotropic Drug Supply Syndicate Involving Alprazolam, Teradolam, Arrest 5",
         "summary": "New Delhi: The Delhi Police busted an inter-state syndicate allegedly involved in the illegal supply of psychotropic medicines from Uttar Pradesh to the national capital, arresting five people,...",
@@ -377,23 +428,6 @@
         "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/camurus-faces-third-usfda-approval-setback-for-acromegaly-drug-oclaiz-185740",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-camurus-faces-third-usfda-approval-setback-for-acromegaly-drug-oclaiz"
-      },
-      {
-        "id": "2026-12-20-panacea-biotec-subsidiary-gets-seven-usfda-observations-at-baddi-facilit",
-        "title": "Panacea Biotec Subsidiary Gets Seven USFDA Observations at Baddi Facility",
-        "summary": "New Delhi: The United States Food and Drug Administration (USFDA) issued a Form 483 with seven observations to Panacea Biotec Pharma Limited, a material wholly owned subsidiary of Panacea Biotec...",
-        "source": "Medical Dialogues Pharma",
-        "sourceHost": "medicaldialogues.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-20T13:30:26.000Z",
-        "publishedLabel": "December 20, 2026",
-        "category": "Industry Update",
-        "image": "https://medicaldialogues.in/h-upload/2022/10/11/187591-panacea-biotec-new.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/panacea-biotec-subsidiary-gets-seven-usfda-observations-at-baddi-facility-185682",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-panacea-biotec-subsidiary-gets-seven-usfda-observations-at-baddi-facilit"
       },
       {
         "id": "2026-12-20-astrazeneca-pharma-india-independent-director-monica-widhani-passes-away",
@@ -461,7 +495,7 @@
         "category": "Hospital",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/23111620/01.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/healthcare-gets-ready-for-the-dpdp-act/456336/",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-healthcare-gets-ready-for-the-dpdp-act"
       },
@@ -478,7 +512,7 @@
         "category": "Hospital",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/23093246/New-Project-15.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/hospital-and-doctor-penalised-for-retaliatory-reply-on-google-reviews-no-privacy-waiver/456333/",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-hospital-and-doctor-penalised-for-retaliatory-reply-on-google-reviews-no"
       },
@@ -517,38 +551,38 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes"
       },
       {
-        "id": "2026-12-20-cdsco-lists-10-ethics-committees-with-cancelled-registrations",
-        "title": "CDSCO Lists 10 Ethics Committees With Cancelled Registrations",
-        "summary": "New Delhi: The Central Drugs Standard Control Organisation (CDSCO) has listed 10 ethics committees whose registration certificates were cancelled by the Central Licensing Authority (CLA) between...",
-        "source": "Medical Dialogues Pharma",
-        "sourceHost": "medicaldialogues.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-20T10:45:34.000Z",
-        "publishedLabel": "December 20, 2026",
-        "category": "Provider Update",
-        "image": "https://medicaldialogues.in/h-upload/2025/02/10/273544-canceled.jpg",
+        "id": "2026-12-20-bahrain-parliament-approves-10-tax-on-corporate-profits",
+        "title": "Bahrain Parliament approves 10% tax on corporate profits",
+        "summary": "It has been now referred to the Shura Council for review and a vote",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "Oman",
+        "publishedAt": "2026-12-23T06:23:54.042Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/85b092809835-iran-crisis-gulf-bahrain-aftermath.webp",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/cdsco-lists-10-ethics-committees-with-cancelled-registrations-185681",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-cdsco-lists-10-ethics-committees-with-cancelled-registrations"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/economy/bahrain-parliament-approves-10-tax-on-corporate-profits-3137532",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-bahrain-parliament-approves-10-tax-on-corporate-profits"
       },
       {
-        "id": "2026-12-20-wall-street-lower-on-ai-worries-middle-east-attacks-push-up-oil-prices",
-        "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
-        "summary": "MSCI's gauge of stocks across the globe was down 0.37%",
+        "id": "2026-12-20-abu-dhabi-s-irh-global-trading-to-invest-1-25bln-in-energy-unit-of-india",
+        "title": "Abu Dhabi's IRH Global Trading to invest $1.25bln in energy unit of India's Essar",
+        "summary": "The partnership could extend to joint investments acrosssectors in India, the US, Britain and the Middle East",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-12-23T03:28:14.082Z",
+        "publishedAt": "2026-12-23T15:33:23.774Z",
         "publishedLabel": "December 23, 2026",
         "category": "AI Care Delivery",
-        "image": "https://media.zawya.com/prod/images/gm_preview/8b0571d477e8-2026-12-18t164834z1186187923rc2eapacjz96rtrmadp3usa-stocks.jpg",
+        "image": "https://media.zawya.com/prod/images/gm_preview/9c2f7e2abfdf-170821102135ffmh-jpg.webp",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
         "justIn": true,
-        "originalUrl": "https://www.zawya.com/en/capital-markets/wall-street-lower-on-ai-worries-middle-east-attacks-push-up-oil-prices-3137286",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-wall-street-lower-on-ai-worries-middle-east-attacks-push-up-oil-prices"
+        "originalUrl": "https://www.zawya.com/en/business/energy/abu-dhabis-irh-global-trading-to-invest-1.25bln-in-energy-unit-of-indias-essar-3164181",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-abu-dhabi-s-irh-global-trading-to-invest-1-25bln-in-energy-unit-of-india"
       },
       {
         "id": "2026-12-20-uae-issues-decision-to-amend-e-invoicing-system-provisions",
@@ -563,26 +597,9 @@
         "category": "Provider Update",
         "image": "https://media.zawya.com/prod/images/gm_preview/1cff57cbb9e8-bio04un01ka1de0pn.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.zawya.com/en/economy/uae-issues-decision-to-amend-e-invoicing-system-provisions-3086295",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-uae-issues-decision-to-amend-e-invoicing-system-provisions"
-      },
-      {
-        "id": "2026-12-20-pertamina-buys-9mln-barrels-of-crude-including-rare-saudi-jafurah-conden",
-        "title": "Pertamina buys 9mln barrels of crude, including rare Saudi Jafurah condensate, traders say",
-        "summary": "Pertamina has bought about 9million barrels of crude oil for February-March delivery",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "Middle East",
-        "country": "Saudi Arabia",
-        "publishedAt": "2026-12-22T04:54:35.544Z",
-        "publishedLabel": "December 22, 2026",
-        "category": "Provider Update",
-        "image": "https://assets.zawya.com/prod/assets/arrow-down-fill.d30923dc.svg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
-        "originalUrl": "https://www.zawya.com/en/business/pertamina-buys-9mln-barrels-of-crude-including-rare-saudi-jafurah-condensate-traders-say-3086648",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-pertamina-buys-9mln-barrels-of-crude-including-rare-saudi-jafurah-conden"
       }
     ],
     "diagnostics": [
@@ -599,7 +616,7 @@
         "category": "Industry Update",
         "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/23153926/Health-report.jpg",
         "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/pharmeasys-2026-health-report-what-india-bought-tested-and-tracked/456361/",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-pharmeasy-s-2026-health-report-what-india-bought-tested-and-tracked"
       },
@@ -655,7 +672,25 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-5c-network-launches-bionic-academy-to-train-india-s-next-generation-ai-n"
       }
     ],
-    "healthtech": []
+    "healthtech": [
+      {
+        "id": "2026-12-20-novo-nordisk-seeks-us-import-ban-on-semaglutide-alleges-patent-infringem",
+        "title": "Novo Nordisk Seeks US Import Ban on Semaglutide, Alleges Patent Infringement by 32 Entities",
+        "summary": "Washington: Novo Nordisk has filed a complaint at the US International Trade Commission against 32 entities for ​unlawfully importing semaglutide, the active ingredient behind its blockbuster...",
+        "source": "Medical Dialogues Pharma",
+        "sourceHost": "medicaldialogues.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-23T14:40:36.000Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "AI",
+        "image": "https://medicaldialogues.in/h-upload/2024/01/25/230934-novo-nordisk-50.jpg",
+        "thbAction": "",
+        "justIn": false,
+        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/novo-nordisk-seeks-us-import-ban-on-semaglutide-alleges-patent-infringement-by-32-entities-185903",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-novo-nordisk-seeks-us-import-ban-on-semaglutide-alleges-patent-infringem"
+      }
+    ]
   },
   "thbActions": [
     {
@@ -692,8 +727,8 @@
     },
     {
       "segment": "pharma",
-      "articleId": "2026-12-20-cdsco-flags-human-rabies-vaccine-telma-am-batches-as-suspected-spurious",
-      "title": "CDSCO Flags Human Rabies Vaccine, Telma-AM Batches as Suspected Spurious",
+      "articleId": "2026-12-20-cdsco-calls-for-30-working-day-reviews-of-clinical-trial-protocols",
+      "title": "CDSCO Calls for 30 Working Day Reviews of Clinical Trial Protocols",
       "source": "Medical Dialogues Pharma",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
