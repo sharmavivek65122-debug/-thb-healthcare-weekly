@@ -5,11 +5,11 @@
   "startDate": "2026-12-19T18:30:00.000Z",
   "endDate": "2026-12-25T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-23T19:40:27.921Z",
+  "updatedAt": "2026-12-24T11:49:32.470Z",
   "coverage": {
-    "pharma": 26,
-    "providers": 8,
-    "diagnostics": 4,
+    "pharma": 28,
+    "providers": 6,
+    "diagnostics": 3,
     "healthtech": 1
   },
   "sourcesUsed": [
@@ -21,6 +21,23 @@
   ],
   "segments": {
     "pharma": [
+      {
+        "id": "2026-12-20-lupin-s-denosumab-biosimilar-wins-japan-marketing-approval-expanding-acc",
+        "title": "Lupin's Denosumab biosimilar wins Japan marketing approval, expanding access to osteoporosis treatment",
+        "summary": "Lupin’s partner, I’rom Group, received Japan’s PMDA approval to market the company’s denosumab biosimilar injection. The injection treats osteoporosis and increases bone mass for patients at high risk of fracture. Lupin said biosimilars remain central to its...",
+        "source": "Economic Times Pharma",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-24T04:50:10.000Z",
+        "publishedLabel": "December 24, 2026",
+        "category": "Approval",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-72004,resizemode-75,msid-137003149/industry/healthcare/biotech/pharmaceuticals/lupins-denosumab-biosimilar-wins-japan-marketing-approval-expanding-access-to-osteoporosis-treatment.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/lupins-denosumab-biosimilar-wins-japan-marketing-approval-expanding-access-to-osteoporosis-treatment/articleshow/137003149.cms",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-lupin-s-denosumab-biosimilar-wins-japan-marketing-approval-expanding-acc"
+      },
       {
         "id": "2026-12-20-there-s-nothing-lupin-won-t-do-india-best-is-yet-to-come-nilesh-gupta-md",
         "title": "There's nothing Lupin won't do..India best is yet to come: Nilesh Gupta, MD",
@@ -102,7 +119,7 @@
         "category": "Approval",
         "image": "https://medicaldialogues.in/h-upload/2024/03/22/234784-clinical-trial-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/cdsco-calls-for-30-working-day-reviews-of-clinical-trial-protocols-185906",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-cdsco-calls-for-30-working-day-reviews-of-clinical-trial-protocols"
       },
@@ -204,7 +221,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2025/08/23/298581-booked-50.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/pharma-firms-senior-gm-booked-for-allegedly-leaking-confidential-insulin-product-data-185905",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-pharma-firm-s-senior-gm-booked-for-allegedly-leaking-confidential-insuli"
       },
@@ -221,7 +238,7 @@
         "category": "Approval",
         "image": "https://medicaldialogues.in/h-upload/2023/01/10/197341-gilead-sciences-3.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/gileads-zenddmya-gets-usfda-accelerated-approval-for-multiple-myeloma-posing-challenge-to-jjs-carvykti-185901",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-gilead-s-zenddmya-gets-usfda-accelerated-approval-for-multiple-myeloma-p"
       },
@@ -289,7 +306,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2026/10/08/478840-202610083971565.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/centre-reports-210-nsq-medicine-batches-in-jan-aushadhi-scheme-over-four-years-185904",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-centre-reports-210-nsq-medicine-batches-in-jan-aushadhi-scheme-over-four"
       },
@@ -391,7 +408,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2022/11/05/190054-moderna-new.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/merck-modernas-personalized-mrna-cancer-vaccine-gets-usfda-priority-review-for-melanoma-185900",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-merck-moderna-s-personalized-mrna-cancer-vaccine-gets-usfda-priority-rev"
       },
@@ -430,6 +447,40 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-camurus-faces-third-usfda-approval-setback-for-acromegaly-drug-oclaiz"
       },
       {
+        "id": "2026-12-20-citi-receives-approval-to-establish-full-service-banking-branch-in-saudi",
+        "title": "Citi receives approval to establish full-service banking branch in Saudi Arabia",
+        "summary": "Underscoring its commitment to the Kingdom",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "Saudi Arabia",
+        "publishedAt": "2026-12-23T06:46:58.755Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "Approval",
+        "image": "https://assets.zawya.com/prod/assets/arrow-down-fill.d30923dc.svg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/press-release/citi-receives-approval-to-establish-full-service-banking-branch-in-saudi-arabia-3139501",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-citi-receives-approval-to-establish-full-service-banking-branch-in-saudi"
+      },
+      {
+        "id": "2026-12-20-oman-s-gdp-grows-5-1-in-q3-as-oil-services-sectors-expand",
+        "title": "Oman’s GDP grows 5.1% in Q3 as oil, services sectors expand",
+        "summary": "The latest figures also showed that economic growth reached 4.2% during the first nine months of 2026",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "Oman",
+        "publishedAt": "2026-12-23T04:45:26.679Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "Industry Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/9fdc60fba85a-170802092153oewm-jpg.webp",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/economy/omans-gdp-grows-5.1-in-q3-as-oil-services-sectors-expand-3122797",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-oman-s-gdp-grows-5-1-in-q3-as-oil-services-sectors-expand"
+      },
+      {
         "id": "2026-12-20-astrazeneca-pharma-india-independent-director-monica-widhani-passes-away",
         "title": "AstraZeneca Pharma India Independent Director Monica Widhani Passes Away",
         "summary": "New Delhi: AstraZeneca Pharma India Limited has announced the demise of Monica Widhani, who served as a Non-Executive Independent Director of the company. She passed away on December 21, 2026, as...",
@@ -445,42 +496,42 @@
         "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/astrazeneca-pharma-india-independent-director-monica-widhani-passes-away-185797",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-astrazeneca-pharma-india-independent-director-monica-widhani-passes-away"
-      },
-      {
-        "id": "2026-12-20-lucid-appoints-fahad-al-obailan-as-president-middle-east",
-        "title": "Lucid appoints Fahad Al Obailan as President, Middle East",
-        "summary": "Automotive executive brings more than 20 years of experience to lead Lucid's next phase of growth in the Middle East",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "Middle East",
-        "country": "Saudi Arabia",
-        "publishedAt": "2026-12-21T10:35:18.777Z",
-        "publishedLabel": "December 21, 2026",
-        "category": "Industry Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/5693083f8c6a-fahad-alobailan.jpg",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/press-release/people-in-the-news/lucid-appoints-fahad-al-obailan-as-president-middle-east-3085896",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-lucid-appoints-fahad-al-obailan-as-president-middle-east"
       }
     ],
     "providers": [
       {
-        "id": "2026-12-20-s-l-raheja-hospital-hosts-11th-clinical-nutrition-bootcamp",
-        "title": "S.L. Raheja Hospital hosts 11th clinical nutrition bootcamp",
-        "summary": "S.L. Raheja Hospital, Mahim, Mumbai, a Fortis Associate, organised the 11th edition of its Clinical Nutrition Bootcamp on December 20, 2026, in Mumbai. Conceptualised and led by Dr Sanjith Saseedharan, Director – Critical Care, S.L. Raheja Hospital, the...",
+        "id": "2026-12-20-what-really-happens-when-medical-negligence-reaches-a-consumer-forum",
+        "title": "What really happens when medical negligence reaches a consumer forum",
+        "summary": "Most patients don’t get admitted in a hospital with consumer rights or legal remedies at top of their mind. They go there because they are unwell, worried or in pain. They trust the doctor, follow the medical advice given and expect to get better soon. When...",
         "source": "Express Healthcare",
         "sourceHost": "expresshealthcare.in",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-12-22T04:07:08.000Z",
-        "publishedLabel": "December 22, 2026",
+        "publishedAt": "2026-12-24T03:30:37.000Z",
+        "publishedLabel": "December 24, 2026",
         "category": "Hospital",
-        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/22093700/New-Project-14.jpg",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/23175110/Divyanshu-Priyam-Partner-Lex-Curiam-LLP.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.expresshealthcare.in/news/s-l-raheja-hospital-hosts-11th-clinical-nutrition-bootcamp/456320/",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-s-l-raheja-hospital-hosts-11th-clinical-nutrition-bootcamp"
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/what-really-happens-when-medical-negligence-reaches-a-consumer-forum/456373/",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-what-really-happens-when-medical-negligence-reaches-a-consumer-forum"
+      },
+      {
+        "id": "2026-12-20-3m-india-and-ccns-join-hands-to-advance-skin-integrity-and-patient-safet",
+        "title": "3M India and CCNS join hands to advance skin integrity and patient safety",
+        "summary": "3M India and the Critical Care Nurses Society (CCNS) has announced the launch of SKINTEGRITY, a national quality improvement initiative aimed at strengthening skin integrity practices and supporting patient safety across healthcare institutions in India. Skin...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-24T04:00:57.000Z",
+        "publishedLabel": "December 24, 2026",
+        "category": "Patient Care",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2021/06/29113543/Partnership.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/3m-india-and-ccns-join-hands-to-advance-skin-integrity-and-patient-safety/456364/",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-3m-india-and-ccns-join-hands-to-advance-skin-integrity-and-patient-safet"
       },
       {
         "id": "2026-12-20-healthcare-gets-ready-for-the-dpdp-act",
@@ -517,38 +568,21 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-hospital-and-doctor-penalised-for-retaliatory-reply-on-google-reviews-no"
       },
       {
-        "id": "2026-12-20-healing-hands-clinic-to-open-five-new-centres",
-        "title": "Healing Hands Clinic to open five new centres",
-        "summary": "Healing Hands Clinic (HHC), a specialist healthcare network focused on proctology and anorectal care, is set to expand its presence with five new centres by the end of January 2027. The expansion is part of the organisation’s larger goal of growing its...",
-        "source": "Express Healthcare",
-        "sourceHost": "expresshealthcare.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-22T04:15:10.000Z",
-        "publishedLabel": "December 22, 2026",
-        "category": "Expansion",
-        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/22094500/Business-expansion-1.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.expresshealthcare.in/news/healing-hands-clinic-to-open-five-new-centres/456323/",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-healing-hands-clinic-to-open-five-new-centres"
-      },
-      {
-        "id": "2026-12-20-du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes",
-        "title": "Du Pay partners with UP by CBD to digitize business banking for UAE SMEs and SOHO",
-        "summary": "Starting from du Pay app, SMEs and SOHO will be able to digitally open a bank account with UP by CBD, making it simpler to open a business account and run day-to-day finances from their mobile devices",
+        "id": "2026-12-20-uae-president-declares-2027-the-year-of-resilience",
+        "title": "UAE President declares 2027 the ‘Year of Resilience’",
+        "summary": "The Year of Resilience aims to strengthen national resilience and preparedness, and transform challenges into opportunities for growth",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
         "country": "United Arab Emirates",
-        "publishedAt": "2026-12-21T10:18:04.194Z",
-        "publishedLabel": "December 21, 2026",
-        "category": "Provider Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/fc245cf22a42-img3461.jpg",
+        "publishedAt": "2026-12-23T05:34:03.394Z",
+        "publishedLabel": "December 23, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/b7569538ad20-2026-09-10t085436z1327577058rc28gnasccbhrtrmadp3germany-emirates-president.jpg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes-and-soho-3085878",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/economy/uae-president-declares-2027-the-year-of-resilience-3137459",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-uae-president-declares-2027-the-year-of-resilience"
       },
       {
         "id": "2026-12-20-bahrain-parliament-approves-10-tax-on-corporate-profits",
@@ -563,46 +597,29 @@
         "category": "AI Care Delivery",
         "image": "https://media.zawya.com/prod/images/gm_preview/85b092809835-iran-crisis-gulf-bahrain-aftermath.webp",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://www.zawya.com/en/economy/bahrain-parliament-approves-10-tax-on-corporate-profits-3137532",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-bahrain-parliament-approves-10-tax-on-corporate-profits"
-      },
-      {
-        "id": "2026-12-20-abu-dhabi-s-irh-global-trading-to-invest-1-25bln-in-energy-unit-of-india",
-        "title": "Abu Dhabi's IRH Global Trading to invest $1.25bln in energy unit of India's Essar",
-        "summary": "The partnership could extend to joint investments acrosssectors in India, the US, Britain and the Middle East",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-23T15:33:23.774Z",
-        "publishedLabel": "December 23, 2026",
-        "category": "AI Care Delivery",
-        "image": "https://media.zawya.com/prod/images/gm_preview/9c2f7e2abfdf-170821102135ffmh-jpg.webp",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": true,
-        "originalUrl": "https://www.zawya.com/en/business/energy/abu-dhabis-irh-global-trading-to-invest-1.25bln-in-energy-unit-of-indias-essar-3164181",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-abu-dhabi-s-irh-global-trading-to-invest-1-25bln-in-energy-unit-of-india"
-      },
-      {
-        "id": "2026-12-20-uae-issues-decision-to-amend-e-invoicing-system-provisions",
-        "title": "UAE issues decision to amend e-invoicing system provisions",
-        "summary": "The Ministry of Finance (MoF) Headquarters building. Image courtesy: WAM",
-        "source": "Zawya Pharmaceuticals",
-        "sourceHost": "zawya.com",
-        "region": "Middle East",
-        "country": "United Arab Emirates",
-        "publishedAt": "2026-12-22T03:00:17.056Z",
-        "publishedLabel": "December 22, 2026",
-        "category": "Provider Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/1cff57cbb9e8-bio04un01ka1de0pn.jpg",
-        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/economy/uae-issues-decision-to-amend-e-invoicing-system-provisions-3086295",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-uae-issues-decision-to-amend-e-invoicing-system-provisions"
       }
     ],
     "diagnostics": [
+      {
+        "id": "2026-12-20-genetic-testing-grows-over-30-per-cent-in-2026-agilus-diagnostics-year-e",
+        "title": "Genetic testing grows over 30 per cent in 2026: Agilus diagnostics year-end report",
+        "summary": "More Indians are getting tested because of what runs in their family, not only because they feel unwell. Year-end data from Agilus Diagnostics shows that genetic testing grew by more than 30 per cent in 2026. Many of these tests were taken by people with a...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-24T05:00:52.000Z",
+        "publishedLabel": "December 24, 2026",
+        "category": "Diagnostics",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2024/02/12152534/EP_Genomics_DNA_750.jpg",
+        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/genetic-testing-grows-over-30-per-cent-in-2026-agilus-diagnostics-year-end-report/456366/",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-genetic-testing-grows-over-30-per-cent-in-2026-agilus-diagnostics-year-e"
+      },
       {
         "id": "2026-12-20-pharmeasy-s-2026-health-report-what-india-bought-tested-and-tracked",
         "title": "PharmEasy’s 2026 health report: What India bought, tested and tracked",
@@ -621,23 +638,6 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-pharmeasy-s-2026-health-report-what-india-bought-tested-and-tracked"
       },
       {
-        "id": "2026-12-20-the-future-of-cancer-care-is-precision-led",
-        "title": "The future of cancer care is precision-led",
-        "summary": "For decades, cancer treatment has been shaped by three fundamental pillars: surgery, chemotherapy and radiation therapy. Today, advances in medical imaging, biomedical engineering and targeted energy delivery are strengthening a fourth pillar — interventional...",
-        "source": "Express Healthcare",
-        "sourceHost": "expresshealthcare.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-21T09:00:41.000Z",
-        "publishedLabel": "December 21, 2026",
-        "category": "Imaging",
-        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/21113526/Dr-Balaji-Patel-Kola.jpg",
-        "thbAction": "Use this signal to position THB for diagnostics network expansion, channel partner onboarding, and visibility across spoke sites, franchises, and enterprise accounts.",
-        "justIn": false,
-        "originalUrl": "https://www.expresshealthcare.in/news/the-future-of-cancer-care-is-precision-led/456317/",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-the-future-of-cancer-care-is-precision-led"
-      },
-      {
         "id": "2026-12-20-m-o-c-holds-second-edition-of-onco360-oncology-conference",
         "title": "M|O|C holds second edition of Onco360 oncology conference",
         "summary": "M|O|C Cancer Care & Research Centre held the second edition of Onco360, a three-day oncology conference that brought together Indian and international oncologists, surgeons and allied healthcare professionals for discussions on emerging evidence, treatment...",
@@ -653,23 +653,6 @@
         "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/moc-holds-second-edition-of-onco360-oncology-conference/456328/",
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-m-o-c-holds-second-edition-of-onco360-oncology-conference"
-      },
-      {
-        "id": "2026-12-20-5c-network-launches-bionic-academy-to-train-india-s-next-generation-ai-n",
-        "title": "5C Network launches Bionic Academy to train India’s next-generation AI-native healthcare workforce",
-        "summary": "5C Network has announced the launch of the 5C Bionic Academy, a month-long in-person training followed by a 3-month internship, designed to prepare young medical imaging professionals across India for new-age role demands. It offers an immersive, in-person...",
-        "source": "Express Healthcare",
-        "sourceHost": "expresshealthcare.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-22T06:26:21.000Z",
-        "publishedLabel": "December 22, 2026",
-        "category": "Imaging",
-        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/16122009/Healthcare-technology.jpg",
-        "thbAction": "Use this signal to position THB for diagnostics network expansion, channel partner onboarding, and visibility across spoke sites, franchises, and enterprise accounts.",
-        "justIn": false,
-        "originalUrl": "https://www.expresshealthcare.in/news/5c-network-launches-bionic-academy-to-train-indias-next-generation-ai-native-healthcare-workforce/456326/",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-5c-network-launches-bionic-academy-to-train-india-s-next-generation-ai-n"
       }
     ],
     "healthtech": [
@@ -693,6 +676,14 @@
     ]
   },
   "thbActions": [
+    {
+      "segment": "pharma",
+      "articleId": "2026-12-20-lupin-s-denosumab-biosimilar-wins-japan-marketing-approval-expanding-acc",
+      "title": "Lupin's Denosumab biosimilar wins Japan marketing approval, expanding access to osteoporosis treatment",
+      "source": "Economic Times Pharma",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
     {
       "segment": "pharma",
       "articleId": "2026-12-20-there-s-nothing-lupin-won-t-do-india-best-is-yet-to-come-nilesh-gupta-md",
@@ -726,17 +717,17 @@
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
     },
     {
-      "segment": "pharma",
-      "articleId": "2026-12-20-cdsco-calls-for-30-working-day-reviews-of-clinical-trial-protocols",
-      "title": "CDSCO Calls for 30 Working Day Reviews of Clinical Trial Protocols",
-      "source": "Medical Dialogues Pharma",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+      "segment": "providers",
+      "articleId": "2026-12-20-what-really-happens-when-medical-negligence-reaches-a-consumer-forum",
+      "title": "What really happens when medical negligence reaches a consumer forum",
+      "source": "Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     },
     {
       "segment": "providers",
-      "articleId": "2026-12-20-s-l-raheja-hospital-hosts-11th-clinical-nutrition-bootcamp",
-      "title": "S.L. Raheja Hospital hosts 11th clinical nutrition bootcamp",
+      "articleId": "2026-12-20-3m-india-and-ccns-join-hands-to-advance-skin-integrity-and-patient-safet",
+      "title": "3M India and CCNS join hands to advance skin integrity and patient safety",
       "source": "Express Healthcare",
       "solution": "THB Provider CRM",
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
@@ -759,19 +750,19 @@
     },
     {
       "segment": "providers",
-      "articleId": "2026-12-20-healing-hands-clinic-to-open-five-new-centres",
-      "title": "Healing Hands Clinic to open five new centres",
-      "source": "Express Healthcare",
+      "articleId": "2026-12-20-uae-president-declares-2027-the-year-of-resilience",
+      "title": "UAE President declares 2027 the ‘Year of Resilience’",
+      "source": "Zawya Pharmaceuticals",
       "solution": "THB Provider CRM",
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     },
     {
-      "segment": "providers",
-      "articleId": "2026-12-20-du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes",
-      "title": "Du Pay partners with UP by CBD to digitize business banking for UAE SMEs and SOHO",
-      "source": "Zawya Pharmaceuticals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+      "segment": "diagnostics",
+      "articleId": "2026-12-20-genetic-testing-grows-over-30-per-cent-in-2026-agilus-diagnostics-year-e",
+      "title": "Genetic testing grows over 30 per cent in 2026: Agilus diagnostics year-end report",
+      "source": "Express Healthcare",
+      "solution": "THB Diagnostics CRM",
+      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     },
     {
       "segment": "diagnostics",
@@ -783,27 +774,11 @@
     },
     {
       "segment": "diagnostics",
-      "articleId": "2026-12-20-the-future-of-cancer-care-is-precision-led",
-      "title": "The future of cancer care is precision-led",
-      "source": "Express Healthcare",
-      "solution": "THB Network Growth",
-      "action": "Use this signal to position THB for diagnostics network expansion, channel partner onboarding, and visibility across spoke sites, franchises, and enterprise accounts."
-    },
-    {
-      "segment": "diagnostics",
       "articleId": "2026-12-20-m-o-c-holds-second-edition-of-onco360-oncology-conference",
       "title": "M|O|C holds second edition of Onco360 oncology conference",
       "source": "Express Healthcare",
       "solution": "THB Diagnostics CRM",
       "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    },
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-12-20-5c-network-launches-bionic-academy-to-train-india-s-next-generation-ai-n",
-      "title": "5C Network launches Bionic Academy to train India’s next-generation AI-native healthcare workforce",
-      "source": "Express Healthcare",
-      "solution": "THB Network Growth",
-      "action": "Use this signal to position THB for diagnostics network expansion, channel partner onboarding, and visibility across spoke sites, franchises, and enterprise accounts."
     }
   ]
 }

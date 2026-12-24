@@ -5,9 +5,9 @@
   "startDate": "2026-12-05T18:30:00.000Z",
   "endDate": "2026-12-11T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-23T19:40:27.921Z",
+  "updatedAt": "2026-12-24T11:49:32.470Z",
   "coverage": {
-    "pharma": 4,
+    "pharma": 3,
     "providers": 0,
     "diagnostics": 0,
     "healthtech": 0
@@ -18,23 +18,6 @@
   ],
   "segments": {
     "pharma": [
-      {
-        "id": "2026-12-06-ai-can-discover-new-drugs-faster-but-india-has-a-bigger-pharma-problem-t",
-        "title": "AI can discover new drugs faster, but India has a bigger pharma problem to solve",
-        "summary": "Indian drug companies are struggling with clinical trials needed for new drug approval despite advancements in AI. AI has significantly reduced the cost of drug discovery but has not improved effectiveness in proving drug efficacy. India has the resources to...",
-        "source": "Economic Times Pharma",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-11T07:11:14.000Z",
-        "publishedLabel": "December 11, 2026",
-        "category": "Approval",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-636907,resizemode-75,msid-136646384/industry/healthcare/biotech/pharmaceuticals/ai-can-discover-new-drugs-faster-but-india-has-a-bigger-pharma-problem-to-solve.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/ai-can-discover-new-drugs-faster-but-india-has-a-bigger-pharma-problem-to-solve/articleshow/136646384.cms",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-ai-can-discover-new-drugs-faster-but-india-has-a-bigger-pharma-problem-t"
-      },
       {
         "id": "2026-12-06-sun-pharma-completes-11-75-billion-acquisition-of-organon",
         "title": "Sun Pharma completes $11.75 billion acquisition of Organon",
@@ -92,14 +75,6 @@
     "healthtech": []
   },
   "thbActions": [
-    {
-      "segment": "pharma",
-      "articleId": "2026-12-06-ai-can-discover-new-drugs-faster-but-india-has-a-bigger-pharma-problem-t",
-      "title": "AI can discover new drugs faster, but India has a bigger pharma problem to solve",
-      "source": "Economic Times Pharma",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
     {
       "segment": "pharma",
       "articleId": "2026-12-06-sun-pharma-completes-11-75-billion-acquisition-of-organon",
