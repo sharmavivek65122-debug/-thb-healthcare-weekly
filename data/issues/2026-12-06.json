@@ -5,9 +5,9 @@
   "startDate": "2026-12-05T18:30:00.000Z",
   "endDate": "2026-12-11T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-24T11:49:32.470Z",
+  "updatedAt": "2026-12-24T19:37:58.434Z",
   "coverage": {
-    "pharma": 3,
+    "pharma": 2,
     "providers": 0,
     "diagnostics": 0,
     "healthtech": 0
@@ -18,23 +18,6 @@
   ],
   "segments": {
     "pharma": [
-      {
-        "id": "2026-12-06-sun-pharma-completes-11-75-billion-acquisition-of-organon",
-        "title": "Sun Pharma completes $11.75 billion acquisition of Organon",
-        "summary": "Sun Pharma, India’s number one drug maker, said the combined entity has the ability to invest consistently in R&D to solve unmet healthcare needs and become a global innovation company. Earlier in July, shareholders of Organon approved its $11.75 billion...",
-        "source": "Economic Times Pharma",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-11T14:32:02.000Z",
-        "publishedLabel": "December 11, 2026",
-        "category": "Industry Update",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-636907,resizemode-75,msid-136658976/industry/healthcare/biotech/pharmaceuticals/sun-pharmaceutical-completes-acquisition-of-us-based-organon-co.jpg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/sun-pharmaceutical-completes-acquisition-of-us-based-organon-co/articleshow/136658976.cms",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-sun-pharma-completes-11-75-billion-acquisition-of-organon"
-      },
       {
         "id": "2026-12-06-drug-facilities-may-be-allowed-to-manufacture-nutraceuticals-too",
         "title": "Drug facilities may be allowed to manufacture nutraceuticals, too",
@@ -75,14 +58,6 @@
     "healthtech": []
   },
   "thbActions": [
-    {
-      "segment": "pharma",
-      "articleId": "2026-12-06-sun-pharma-completes-11-75-billion-acquisition-of-organon",
-      "title": "Sun Pharma completes $11.75 billion acquisition of Organon",
-      "source": "Economic Times Pharma",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
     {
       "segment": "pharma",
       "articleId": "2026-12-06-drug-facilities-may-be-allowed-to-manufacture-nutraceuticals-too",
