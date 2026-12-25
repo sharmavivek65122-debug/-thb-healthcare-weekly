@@ -5,15 +5,16 @@
   "startDate": "2026-12-05T18:30:00.000Z",
   "endDate": "2026-12-11T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-24T19:37:58.434Z",
+  "updatedAt": "2026-12-25T11:43:23.385Z",
   "coverage": {
-    "pharma": 2,
-    "providers": 0,
+    "pharma": 4,
+    "providers": 2,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
     "Economic Times Pharma",
+    "Financial Express Healthcare",
     "Lupin Updates"
   ],
   "segments": {
@@ -36,6 +37,40 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-drug-facilities-may-be-allowed-to-manufacture-nutraceuticals-too"
       },
       {
+        "id": "2026-12-06-pharma-leaders-back-innovation-fund-reimbursement-of-novel-drugs",
+        "title": "Pharma leaders back innovation fund, reimbursement of novel drugs",
+        "summary": "Pharma leaders urge a government-backed innovation fund and national reimbursement system to boost new drug discovery and make innovative medicines accessible and commercially viable in India.",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-07T18:15:10.000Z",
+        "publishedLabel": "December 7, 2026",
+        "category": "Industry Update",
+        "image": "https://images.financialexpressdigital.com/2026/12/aqsad.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare-pharma-leaders-back-innovation-fund-reimbursement-of-novel-drugs-4403696/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-pharma-leaders-back-innovation-fund-reimbursement-of-novel-drugs"
+      },
+      {
+        "id": "2026-12-06-weight-loss-drug-volumes-fall-for-first-time-in-2026-as-market-loses-mom",
+        "title": "Weight-loss drug volumes fall for first time in 2026 as market loses momentum",
+        "summary": "The weight-loss drug market showed a slowdown in November with semaglutide sales declining for the first time and Mounjaro units falling sharply despite rising sales value amid festive season impacts.",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-07T14:21:18.000Z",
+        "publishedLabel": "December 7, 2026",
+        "category": "Market",
+        "image": "https://images.financialexpressdigital.com/2026/12/weightloss.reutrs_20261207141957.jpg",
+        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare-weight-loss-drug-volumes-fall-for-first-time-in-2026-as-market-loses-momentum-4403648/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-weight-loss-drug-volumes-fall-for-first-time-in-2026-as-market-loses-mom"
+      },
+      {
         "id": "2026-12-06-stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-bi",
         "title": "Stocks in news: Tata Group, Adani Green, Meesho, Lupin, Mphasis and Aditya Birla Capital",
         "summary": "On Thursday, Indian equity markets saw a downturn, driven by widespread selling activity. The NSE Nifty 50 decreased by 244 points, closing at 25,719. Notably, stocks from Tata Group and Adani Green Energy are signaling major changes. Moreover, firms such as...",
@@ -53,7 +88,42 @@
         "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-bi"
       }
     ],
-    "providers": [],
+    "providers": [
+      {
+        "id": "2026-12-06-advice-on-beating-the-winter-health-risks",
+        "title": "Advice on beating the winter health risks",
+        "summary": "How to keep physically and mentally healthy in winter",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-12T13:02:52.000Z",
+        "publishedLabel": "December 12, 2026",
+        "category": "Provider Update",
+        "image": "https://images.financialexpressdigital.com/2026/12/bansal.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare/advice-on-beating-the-winter-health-risks/4408232/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-advice-on-beating-the-winter-health-risks"
+      },
+      {
+        "id": "2026-12-06-why-energy-drinks-hit-children-harder",
+        "title": "Why energy drinks hit children harder",
+        "summary": "Growing bodies are more sensitive to caffeine and other stimulants, raising health concerns",
+        "source": "Financial Express Healthcare",
+        "sourceHost": "financialexpress.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-12T11:58:17.000Z",
+        "publishedLabel": "December 12, 2026",
+        "category": "AI Care Delivery",
+        "image": "https://images.financialexpressdigital.com/2026/12/energy-drink.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.financialexpress.com/business/healthcare/why-energy-drinks-hit-children-harder/4408179/",
+        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-why-energy-drinks-hit-children-harder"
+      }
+    ],
     "diagnostics": [],
     "healthtech": []
   },
@@ -68,11 +138,43 @@
     },
     {
       "segment": "pharma",
+      "articleId": "2026-12-06-pharma-leaders-back-innovation-fund-reimbursement-of-novel-drugs",
+      "title": "Pharma leaders back innovation fund, reimbursement of novel drugs",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-12-06-weight-loss-drug-volumes-fall-for-first-time-in-2026-as-market-loses-mom",
+      "title": "Weight-loss drug volumes fall for first time in 2026 as market loses momentum",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Commercial Analytics",
+      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
+    },
+    {
+      "segment": "pharma",
       "articleId": "2026-12-06-stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-bi",
       "title": "Stocks in news: Tata Group, Adani Green, Meesho, Lupin, Mphasis and Aditya Birla Capital",
       "source": "Lupin Updates",
       "solution": "THB Commercial Analytics",
       "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-12-06-advice-on-beating-the-winter-health-risks",
+      "title": "Advice on beating the winter health risks",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-12-06-why-energy-drinks-hit-children-harder",
+      "title": "Why energy drinks hit children harder",
+      "source": "Financial Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
     }
   ]
 }
