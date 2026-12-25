@@ -5,14 +5,15 @@
   "startDate": "2026-11-14T18:30:00.000Z",
   "endDate": "2026-11-20T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-25T11:43:23.385Z",
+  "updatedAt": "2026-12-25T19:25:02.441Z",
   "coverage": {
     "pharma": 1,
     "providers": 0,
-    "diagnostics": 0,
+    "diagnostics": 1,
     "healthtech": 0
   },
   "sourcesUsed": [
+    "BioSpectrum India Healthcare",
     "Janssen India Media"
   ],
   "segments": {
@@ -36,7 +37,25 @@
       }
     ],
     "providers": [],
-    "diagnostics": [],
+    "diagnostics": [
+      {
+        "id": "2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b",
+        "title": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
+        "summary": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
+        "source": "BioSpectrum India Healthcare",
+        "sourceHost": "biospectrumindia.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-20T18:30:00.000Z",
+        "publishedLabel": "November 21, 2026",
+        "category": "Industry Update",
+        "image": "https://www.biospectrumindia.com/uploads/articles/bbc-28879.jpg",
+        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
+        "justIn": false,
+        "originalUrl": "https://www.biospectrumindia.com/news/16/28879/bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-biotech-sector.html",
+        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b"
+      }
+    ],
     "healthtech": []
   },
   "thbActions": [
@@ -47,6 +66,14 @@
       "source": "Janssen India Media",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "diagnostics",
+      "articleId": "2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b",
+      "title": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
+      "source": "BioSpectrum India Healthcare",
+      "solution": "THB Diagnostics CRM",
+      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     }
   ]
 }
