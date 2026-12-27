@@ -1,19 +1,7 @@
 {
-  "updatedAt": "2026-12-26T18:16:40.582Z",
-  "latestIssueKey": "2026-12-20",
+  "updatedAt": "2026-12-27T11:21:05.438Z",
+  "latestIssueKey": "2026-12-27",
   "issues": [
-    {
-      "key": "2026-11-01",
-      "issueNumber": 39,
-      "rangeLabel": "Nov 1 - Nov 7, 2026",
-      "status": "published",
-      "coverage": {
-        "pharma": 1,
-        "providers": 0,
-        "diagnostics": 0,
-        "healthtech": 0
-      }
-    },
     {
       "key": "2026-11-08",
       "issueNumber": 40,
@@ -80,7 +68,7 @@
       "rangeLabel": "Dec 13 - Dec 19, 2026",
       "status": "published",
       "coverage": {
-        "pharma": 20,
+        "pharma": 19,
         "providers": 1,
         "diagnostics": 2,
         "healthtech": 0
@@ -90,12 +78,24 @@
       "key": "2026-12-20",
       "issueNumber": 46,
       "rangeLabel": "Dec 20 - Dec 26, 2026",
-      "status": "live",
+      "status": "published",
       "coverage": {
-        "pharma": 27,
+        "pharma": 25,
         "providers": 7,
         "diagnostics": 3,
         "healthtech": 1
+      }
+    },
+    {
+      "key": "2026-12-27",
+      "issueNumber": 47,
+      "rangeLabel": "Dec 27 - Jan 2, 2026",
+      "status": "live",
+      "coverage": {
+        "pharma": 3,
+        "providers": 0,
+        "diagnostics": 0,
+        "healthtech": 0
       }
     }
   ]
