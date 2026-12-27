@@ -5,12 +5,12 @@
   "startDate": "2026-12-19T18:30:00.000Z",
   "endDate": "2026-12-25T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-27T11:21:05.438Z",
+  "updatedAt": "2026-12-27T18:33:23.566Z",
   "coverage": {
     "pharma": 25,
-    "providers": 7,
+    "providers": 8,
     "diagnostics": 3,
-    "healthtech": 1
+    "healthtech": 0
   },
   "sourcesUsed": [
     "BioSpectrum Asia Middle East",
@@ -553,6 +553,23 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-spice-saudi-arabia-s-home-for-dining-out-raises-10mln-pre-seed-round-to-"
       },
       {
+        "id": "2026-12-20-du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes",
+        "title": "Du Pay partners with UP by CBD to digitize business banking for UAE SMEs and SOHO",
+        "summary": "Starting from du Pay app, SMEs and SOHO will be able to digitally open a bank account with UP by CBD, making it simpler to open a business account and run day-to-day finances from their mobile devices",
+        "source": "Zawya Pharmaceuticals",
+        "sourceHost": "zawya.com",
+        "region": "Middle East",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-21T10:18:04.194Z",
+        "publishedLabel": "December 21, 2026",
+        "category": "Provider Update",
+        "image": "https://media.zawya.com/prod/images/gm_preview/fc245cf22a42-img3461.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": false,
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes-and-soho-3085878",
+        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-du-pay-partners-with-up-by-cbd-to-digitize-business-banking-for-uae-smes"
+      },
+      {
         "id": "2026-12-20-saudi-arabia-s-merchandise-trade-surplus-surges-159-8-in-october",
         "title": "Saudi Arabia’s merchandise trade surplus surges 159.8% in October",
         "summary": "Image of Saudi Port used for illustrative purpose only. REUTERS.",
@@ -574,7 +591,7 @@
       {
         "id": "2026-12-20-ethealthworld-linkedin",
         "title": "ETHealthWorld | LinkedIn",
-        "summary": "ETHealthWorld | 24,793 followers on LinkedIn. One stop platform that tracks all breaking news & analysis of the pulsating healthcare industry.A Times Internet Product | ETHealthworld.com tracks all the media outlets focusing on healthworld industry and brings...",
+        "summary": "ETHealthWorld | 24,791 followers on LinkedIn. One stop platform that tracks all breaking news & analysis of the pulsating healthcare industry.A Times Internet Product | ETHealthworld.com tracks all the media outlets focusing on healthworld industry and brings...",
         "source": "ET Healthworld Diagnostics",
         "sourceHost": "health.economictimes.indiatimes.com",
         "region": "India",
@@ -623,25 +640,7 @@
         "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-pharmeasy-s-2026-health-report-what-india-bought-tested-and-tracked"
       }
     ],
-    "healthtech": [
-      {
-        "id": "2026-12-20-novo-nordisk-seeks-us-import-ban-on-semaglutide-alleges-patent-infringem",
-        "title": "Novo Nordisk Seeks US Import Ban on Semaglutide, Alleges Patent Infringement by 32 Entities",
-        "summary": "Washington: Novo Nordisk has filed a complaint at the US International Trade Commission against 32 entities for ​unlawfully importing semaglutide, the active ingredient behind its blockbuster...",
-        "source": "Medical Dialogues Pharma",
-        "sourceHost": "medicaldialogues.in",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-23T14:40:36.000Z",
-        "publishedLabel": "December 23, 2026",
-        "category": "AI",
-        "image": "https://medicaldialogues.in/h-upload/2024/01/25/230934-novo-nordisk-50.jpg",
-        "thbAction": "",
-        "justIn": false,
-        "originalUrl": "https://medicaldialogues.in/news/industry/pharma/novo-nordisk-seeks-us-import-ban-on-semaglutide-alleges-patent-infringement-by-32-entities-185903",
-        "articlePath": "/article.html?issue=2026-12-20&article=2026-12-20-novo-nordisk-seeks-us-import-ban-on-semaglutide-alleges-patent-infringem"
-      }
-    ]
+    "healthtech": []
   },
   "thbActions": [
     {
