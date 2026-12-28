@@ -5,37 +5,18 @@
   "startDate": "2026-11-14T18:30:00.000Z",
   "endDate": "2026-11-20T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-27T18:33:23.566Z",
+  "updatedAt": "2026-12-28T13:34:07.009Z",
   "coverage": {
-    "pharma": 1,
+    "pharma": 0,
     "providers": 0,
     "diagnostics": 1,
     "healthtech": 0
   },
   "sourcesUsed": [
-    "BioSpectrum India Healthcare",
-    "Janssen India Media"
+    "BioSpectrum India Healthcare"
   ],
   "segments": {
-    "pharma": [
-      {
-        "id": "2026-11-15-johnson-and-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecif",
-        "title": "Johnson & Johnson to acquire Ollin Biosciences and late-stage bispecific antibody with best-in-class potential in ophthalmology",
-        "summary": "•Acquisition adds OLN324, a Phase 3 investigational bispecific antibody for retinal vascular diseases, including wet AMD and diabetic macular edema •Accelerates Company’s ambition to preserve, restore and enhance vision •Builds on Johnson & Johnson’s...",
-        "source": "Janssen India Media",
-        "sourceHost": "janssen.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-16T13:02:15.119Z",
-        "publishedLabel": "November 16, 2026",
-        "category": "Industry Update",
-        "image": "https://jnj-content-lab2.brightspotcdn.com/ac/25/bd2078f54d5992dd486ed26140ce/johnson-johnson-logo.svg",
-        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": false,
-        "originalUrl": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology",
-        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-johnson-and-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecif"
-      }
-    ],
+    "pharma": [],
     "providers": [],
     "diagnostics": [
       {
@@ -59,14 +40,6 @@
     "healthtech": []
   },
   "thbActions": [
-    {
-      "segment": "pharma",
-      "articleId": "2026-11-15-johnson-and-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecif",
-      "title": "Johnson & Johnson to acquire Ollin Biosciences and late-stage bispecific antibody with best-in-class potential in ophthalmology",
-      "source": "Janssen India Media",
-      "solution": "THB Pharma CRM",
-      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
-    },
     {
       "segment": "diagnostics",
       "articleId": "2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b",
