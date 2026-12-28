@@ -5,48 +5,19 @@
   "startDate": "2026-12-05T18:30:00.000Z",
   "endDate": "2026-12-11T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-28T13:34:07.009Z",
+  "updatedAt": "2026-12-28T23:28:56.664Z",
   "coverage": {
-    "pharma": 1,
+    "pharma": 0,
     "providers": 0,
     "diagnostics": 0,
     "healthtech": 0
   },
-  "sourcesUsed": [
-    "Lupin Updates"
-  ],
+  "sourcesUsed": [],
   "segments": {
-    "pharma": [
-      {
-        "id": "2026-12-06-stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-bi",
-        "title": "Stocks in news: Tata Group, Adani Green, Meesho, Lupin, Mphasis and Aditya Birla Capital",
-        "summary": "On Thursday, Indian equity markets saw a downturn, driven by widespread selling activity. The NSE Nifty 50 decreased by 244 points, closing at 25,719. Notably, stocks from Tata Group and Adani Green Energy are signaling major changes. Moreover, firms such as...",
-        "source": "Lupin Updates",
-        "sourceHost": "economictimes.indiatimes.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-12-11T00:30:00.000Z",
-        "publishedLabel": "December 11, 2026",
-        "category": "Market",
-        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-121082,resizemode-75,msid-136636633/markets/stocks/news/stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-birla-capital.jpg",
-        "thbAction": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams.",
-        "justIn": false,
-        "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-birla-capital/articleshow/136636633.cms",
-        "articlePath": "/article.html?issue=2026-12-06&article=2026-12-06-stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-bi"
-      }
-    ],
+    "pharma": [],
     "providers": [],
     "diagnostics": [],
     "healthtech": []
   },
-  "thbActions": [
-    {
-      "segment": "pharma",
-      "articleId": "2026-12-06-stocks-in-news-tata-group-adani-green-meesho-lupin-mphasis-and-aditya-bi",
-      "title": "Stocks in news: Tata Group, Adani Green, Meesho, Lupin, Mphasis and Aditya Birla Capital",
-      "source": "Lupin Updates",
-      "solution": "THB Commercial Analytics",
-      "action": "Use the article as an entry point to pitch THB's commercial visibility layer for territory planning, account prioritization, and next-best-action for pharma leadership teams."
-    }
-  ]
+  "thbActions": []
 }
