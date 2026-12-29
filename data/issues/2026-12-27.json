@@ -5,11 +5,11 @@
   "startDate": "2026-12-26T18:30:00.000Z",
   "endDate": "2027-01-01T18:30:00.000Z",
   "status": "live",
-  "updatedAt": "2026-12-28T23:28:56.664Z",
+  "updatedAt": "2026-12-29T12:55:49.748Z",
   "coverage": {
-    "pharma": 11,
-    "providers": 4,
-    "diagnostics": 4,
+    "pharma": 12,
+    "providers": 6,
+    "diagnostics": 6,
     "healthtech": 0
   },
   "sourcesUsed": [
@@ -17,6 +17,7 @@
     "Economic Times Pharma",
     "Express Healthcare",
     "Janssen India Media",
+    "Lupin Updates",
     "Medical Dialogues Pharma",
     "Zawya Pharmaceuticals"
   ],
@@ -120,7 +121,7 @@
         "category": "Industry Update",
         "image": "https://medicaldialogues.in/h-upload/2024/06/07/240441-nppa.jpg",
         "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
-        "justIn": true,
+        "justIn": false,
         "originalUrl": "https://medicaldialogues.in/news/industry/pharma/nppa-panel-rejects-20-higher-ceiling-price-for-omnipaque-186197",
         "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-nppa-panel-rejects-20-higher-ceiling-price-for-omnipaque"
       },
@@ -193,6 +194,23 @@
         "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-gsk-pharma-gets-rs-59-14-lakh-gst-order-over-supplier-return-mismatch"
       },
       {
+        "id": "2026-12-27-parliament-passes-anti-doping-bill-criminalises-supply-and-trafficking-o",
+        "title": "Parliament passes anti-doping Bill, criminalises supply and trafficking of banned drugs",
+        "summary": "Parliament passed the amendment, introducing criminal penalties for supplying, trafficking, or administering banned substances in sports. It targets facilitators, while athletes who test positive remain subject to sporting disciplinary procedures, not...",
+        "source": "Lupin Updates",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-29T12:16:50.000Z",
+        "publishedLabel": "December 29, 2026",
+        "category": "Industry Update",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-155440,resizemode-75,msid-137139962/news/india/parliament-passes-anti-doping-bill-criminalises-supply-and-trafficking-of-banned-drugs.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": true,
+        "originalUrl": "https://economictimes.indiatimes.com/news/india/parliament-passes-anti-doping-bill-criminalises-supply-and-trafficking-of-banned-drugs/articleshow/137139962.cms",
+        "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-parliament-passes-anti-doping-bill-criminalises-supply-and-trafficking-o"
+      },
+      {
         "id": "2026-12-27-dubai-developers-build-wellness-as-the-next-residential-selling-point",
         "title": "Dubai developers build wellness as the next residential selling point",
         "summary": "Origami Developments and Fakhruddin Properties pursue wellness-led residential concepts as a market differentiator.",
@@ -229,6 +247,40 @@
         "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-how-digital-platforms-can-strengthen-india-s-healthcare-delivery-ecosyst"
       },
       {
+        "id": "2026-12-27-sir-h-n-reliance-foundation-hospital-upgrades-critical-care-department-t",
+        "title": "Sir H. N. Reliance Foundation Hospital upgrades critical care department to independent institute",
+        "summary": "Sir H. N. Reliance Foundation Hospital and Research Centre (HNRFH) has upgraded its Department of Critical Care Medicine to an independent Institute of Critical Care. The institute will be led by Dr Rahul Pandit, Chair, Institute of Critical Care, Sir H. N....",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-29T05:01:11.000Z",
+        "publishedLabel": "December 29, 2026",
+        "category": "Hospital",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/29103058/New-Project-16.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/uncategorized/sir-h-n-reliance-foundation-hospital-upgrades-critical-care-department-to-independent-institute/456391/",
+        "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-sir-h-n-reliance-foundation-hospital-upgrades-critical-care-department-t"
+      },
+      {
+        "id": "2026-12-27-how-police-bypass-the-supreme-court-s-protection-for-doctors-in-negligen",
+        "title": "How police bypass the supreme court’s protection for doctors in negligence cases",
+        "summary": "In the landmark case of Jacob Mathews v/s State of Punjab, the Supreme Court protected doctors from criminal prosecution for medical negligence as far back as 2005. Although harassment of healthcare providers declined after this ruling, isolated incidents in...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-29T09:27:12.000Z",
+        "publishedLabel": "December 29, 2026",
+        "category": "Provider Update",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/29145659/New-Project-1-8.jpg",
+        "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/how-police-bypass-the-supreme-courts-protection-for-doctors-in-negligence-cases/456407/",
+        "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-how-police-bypass-the-supreme-court-s-protection-for-doctors-in-negligen"
+      },
+      {
         "id": "2026-12-27-why-the-future-of-healthcare-practice-lies-in-shared-infrastructure-and-",
         "title": "Why the future of healthcare practice lies in shared infrastructure and polyclinic models in 2027 and beyond",
         "summary": "Doctors who want to practise independently, particularly those at an early stage of their careers, often face a difficult choice: rely on an established hospital’s infrastructure or set up a clinic of their own. Starting independently requires a substantial...",
@@ -246,51 +298,51 @@
         "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-why-the-future-of-healthcare-practice-lies-in-shared-infrastructure-and-"
       },
       {
-        "id": "2026-12-27-cbuae-forecasts-uae-economy-to-grow-9-4-in-2027",
-        "title": "CBUAE forecasts UAE economy to grow 9.4% in 2027",
-        "summary": "The UAE’s real GDP grew by 0.4 percent year-on-year in the first half of 2026",
+        "id": "2026-12-27-driven-forbes-global-properties-supports-stake-s-first-tokenized-propert",
+        "title": "Driven | Forbes Global Properties supports Stake’s first tokenized property transaction as digital ownership reshapes Dubai real estate investment",
+        "summary": "With two City Walk apartments sourced by Driven Properties, Stake’s first tokenized property transaction represents a digital ownership milestone",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
         "country": "United Arab Emirates",
-        "publishedAt": "2026-12-28T15:02:12.373Z",
+        "publishedAt": "2026-12-28T10:12:26.345Z",
         "publishedLabel": "December 28, 2026",
-        "category": "Provider Update",
-        "image": "https://media.zawya.com/prod/images/gm_preview/48626b71a769-xvs011ln1k812wipn-jpg.webp",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/f2cea5977991-3te-2.jpeg",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
         "justIn": true,
-        "originalUrl": "https://www.zawya.com/en/economy/cbuae-forecasts-uae-economy-to-grow-9.4-in-2027-3298766",
-        "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-cbuae-forecasts-uae-economy-to-grow-9-4-in-2027"
+        "originalUrl": "https://www.zawya.com/en/press-release/companies-news/driven-forbes-global-properties-supports-stakes-first-tokenized-property-transaction-as-digital-ownership-reshapes-dubai-real-estate-investment-3298562",
+        "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-driven-forbes-global-properties-supports-stake-s-first-tokenized-propert"
       },
       {
-        "id": "2026-12-27-saudi-pif-unit-in-deal-to-develop-residential-assets-in-downtown-madinah",
-        "title": "Saudi PIF unit in deal to develop residential assets in Downtown Madinah",
-        "summary": "The agreement covers the development, design and execution of residential units",
+        "id": "2026-12-27-mohammed-bin-rashid-issues-decree-on-settlement-of-family-business-dispu",
+        "title": "Mohammed bin Rashid issues Decree on settlement of family business disputes in Dubai",
+        "summary": "The Decree aims to support business continuity and protect the interests of family business entities",
         "source": "Zawya Pharmaceuticals",
         "sourceHost": "zawya.com",
         "region": "Middle East",
-        "country": "Saudi Arabia",
-        "publishedAt": "2026-12-28T02:56:47.368Z",
+        "country": "United Arab Emirates",
+        "publishedAt": "2026-12-28T14:10:43.881Z",
         "publishedLabel": "December 28, 2026",
-        "category": "Provider Update",
-        "image": "https://assets.zawya.com/prod/assets/arrow-down-fill.d30923dc.svg",
+        "category": "AI Care Delivery",
+        "image": "https://media.zawya.com/prod/images/gm_preview/93e06e2f1284-6j807az31k9166jpn-jpg.webp",
         "thbAction": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks.",
-        "justIn": false,
-        "originalUrl": "https://www.zawya.com/en/business/swf/saudi-pif-unit-in-deal-to-develop-residential-assets-in-downtown-madinah-3277731",
-        "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-saudi-pif-unit-in-deal-to-develop-residential-assets-in-downtown-madinah"
+        "justIn": true,
+        "originalUrl": "https://www.zawya.com/en/economy/mohammed-bin-rashid-issues-decree-on-settlement-of-family-business-disputes-in-dubai-3298705",
+        "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-mohammed-bin-rashid-issues-decree-on-settlement-of-family-business-dispu"
       }
     ],
     "diagnostics": [
       {
         "id": "2026-12-27-ethealthworld-linkedin",
         "title": "ETHealthWorld | LinkedIn",
-        "summary": "ETHealthWorld | 24,793 followers on LinkedIn. One stop platform that tracks all breaking news & analysis of the pulsating healthcare industry.A Times Internet Product | ETHealthworld.com tracks all the media outlets focusing on healthworld industry and brings...",
+        "summary": "ETHealthWorld | 24,794 followers on LinkedIn. One stop platform that tracks all breaking news & analysis of the pulsating healthcare industry.A Times Internet Product | ETHealthworld.com tracks all the media outlets focusing on healthworld industry and brings...",
         "source": "ET Healthworld Diagnostics",
         "sourceHost": "health.economictimes.indiatimes.com",
         "region": "India",
         "country": "India",
-        "publishedAt": "2026-12-28T10:00:21.518Z",
-        "publishedLabel": "December 28, 2026",
+        "publishedAt": "2026-12-29T06:30:21.349Z",
+        "publishedLabel": "December 29, 2026",
         "category": "Industry Update",
         "image": "https://media.licdn.com/dms/image/v2/C4D0BAQGkY82wpU83fQ/company-logo_200_200/company-logo_200_200/0/1639052426314/et_healthworld_logo?e=2147483647&v=beta&t=ct9mSYbprW7EXS1ibfFh-MvcmtEphAO44BtqD2gRVJk",
         "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
@@ -314,6 +366,40 @@
         "justIn": false,
         "originalUrl": "https://www.expresshealthcare.in/news/healthcare-in-india-2027-emerging-trends-and-the-future-of-patient-care/456381/",
         "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-healthcare-in-india-2027-emerging-trends-and-the-future-of-patient-care"
+      },
+      {
+        "id": "2026-12-27-pre-budget-2027-28-healthcare-industry-seeks-stronger-r-and-d-funding-in",
+        "title": "Pre-Budget 2027–28: Healthcare industry seeks stronger R&D funding, infrastructure investment and MedTech incentives",
+        "summary": "With the Union Budget 2027–28 approaching, the healthcare industry is looking for policy measures that can address structural gaps in infrastructure, innovation, affordability and access while strengthening India’s position as a global healthcare and...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-29T06:32:08.000Z",
+        "publishedLabel": "December 29, 2026",
+        "category": "Industry Update",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/29120156/Healthcare-Budget.jpg",
+        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/pre-budget-2027-28-healthcare-industry-seeks-stronger-rd-funding-infrastructure-investment-and-medtech-incentives/456399/",
+        "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-pre-budget-2027-28-healthcare-industry-seeks-stronger-r-and-d-funding-in"
+      },
+      {
+        "id": "2026-12-27-fischer-medical-ventures-expands-digital-eye-care-initiatives-through-ho",
+        "title": "Fischer Medical Ventures expands digital eye care initiatives through hospital partnerships",
+        "summary": "Fischer Medical Ventures is pursuing partnerships with eye hospitals, healthcare institutions and community-based care networks to expand the use of digital healthcare solutions in ophthalmology across India and international markets. The initiative follows...",
+        "source": "Express Healthcare",
+        "sourceHost": "expresshealthcare.in",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-12-29T05:44:51.000Z",
+        "publishedLabel": "December 29, 2026",
+        "category": "Industry Update",
+        "image": "https://cdn.expresshealthcare.in/wp-content/uploads/2026/12/29111430/New-Project-17.jpg",
+        "thbAction": "Use this signal to position THB for diagnostics network expansion, channel partner onboarding, and visibility across spoke sites, franchises, and enterprise accounts.",
+        "justIn": true,
+        "originalUrl": "https://www.expresshealthcare.in/news/fischer-medical-ventures-expands-digital-eye-care-initiatives-through-hospital-partnerships/456396/",
+        "articlePath": "/article.html?issue=2026-12-27&article=2026-12-27-fischer-medical-ventures-expands-digital-eye-care-initiatives-through-ho"
       },
       {
         "id": "2026-12-27-national-policy-for-rare-diseases-expanded-to-cover-68-diseases",
@@ -403,6 +489,22 @@
     },
     {
       "segment": "providers",
+      "articleId": "2026-12-27-sir-h-n-reliance-foundation-hospital-upgrades-critical-care-department-t",
+      "title": "Sir H. N. Reliance Foundation Hospital upgrades critical care department to independent institute",
+      "source": "Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+    },
+    {
+      "segment": "providers",
+      "articleId": "2026-12-27-how-police-bypass-the-supreme-court-s-protection-for-doctors-in-negligen",
+      "title": "How police bypass the supreme court’s protection for doctors in negligence cases",
+      "source": "Express Healthcare",
+      "solution": "THB Provider CRM",
+      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
+    },
+    {
+      "segment": "providers",
       "articleId": "2026-12-27-why-the-future-of-healthcare-practice-lies-in-shared-infrastructure-and-",
       "title": "Why the future of healthcare practice lies in shared infrastructure and polyclinic models in 2027 and beyond",
       "source": "Express Healthcare",
@@ -411,16 +513,8 @@
     },
     {
       "segment": "providers",
-      "articleId": "2026-12-27-cbuae-forecasts-uae-economy-to-grow-9-4-in-2027",
-      "title": "CBUAE forecasts UAE economy to grow 9.4% in 2027",
-      "source": "Zawya Pharmaceuticals",
-      "solution": "THB Provider CRM",
-      "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
-    },
-    {
-      "segment": "providers",
-      "articleId": "2026-12-27-saudi-pif-unit-in-deal-to-develop-residential-assets-in-downtown-madinah",
-      "title": "Saudi PIF unit in deal to develop residential assets in Downtown Madinah",
+      "articleId": "2026-12-27-driven-forbes-global-properties-supports-stake-s-first-tokenized-propert",
+      "title": "Driven | Forbes Global Properties supports Stake’s first tokenized property transaction as digital ownership reshapes Dubai real estate investment",
       "source": "Zawya Pharmaceuticals",
       "solution": "THB Provider CRM",
       "action": "Map the news to THB's provider CRM for referral growth, patient lifecycle engagement, and multi-facility relationship management across hospital and provider networks."
@@ -443,17 +537,25 @@
     },
     {
       "segment": "diagnostics",
-      "articleId": "2026-12-27-national-policy-for-rare-diseases-expanded-to-cover-68-diseases",
-      "title": "National policy for rare diseases expanded to cover 68 diseases",
+      "articleId": "2026-12-27-pre-budget-2027-28-healthcare-industry-seeks-stronger-r-and-d-funding-in",
+      "title": "Pre-Budget 2027–28: Healthcare industry seeks stronger R&D funding, infrastructure investment and MedTech incentives",
       "source": "Express Healthcare",
       "solution": "THB Diagnostics CRM",
       "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     },
     {
       "segment": "diagnostics",
-      "articleId": "2026-12-27-health-canada-seizes-1-618-unauthorized-peptide-products-warns-of-infect",
-      "title": "Health Canada Seizes 1,618 Unauthorized Peptide Products, Warns of Infection Risks",
-      "source": "Medical Dialogues Pharma",
+      "articleId": "2026-12-27-fischer-medical-ventures-expands-digital-eye-care-initiatives-through-ho",
+      "title": "Fischer Medical Ventures expands digital eye care initiatives through hospital partnerships",
+      "source": "Express Healthcare",
+      "solution": "THB Network Growth",
+      "action": "Use this signal to position THB for diagnostics network expansion, channel partner onboarding, and visibility across spoke sites, franchises, and enterprise accounts."
+    },
+    {
+      "segment": "diagnostics",
+      "articleId": "2026-12-27-national-policy-for-rare-diseases-expanded-to-cover-68-diseases",
+      "title": "National policy for rare diseases expanded to cover 68 diseases",
+      "source": "Express Healthcare",
       "solution": "THB Diagnostics CRM",
       "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
     }
