@@ -5,48 +5,19 @@
   "startDate": "2026-11-14T18:30:00.000Z",
   "endDate": "2026-11-20T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-31T12:36:53.521Z",
+  "updatedAt": "2026-12-31T20:39:34.698Z",
   "coverage": {
     "pharma": 0,
     "providers": 0,
-    "diagnostics": 1,
+    "diagnostics": 0,
     "healthtech": 0
   },
-  "sourcesUsed": [
-    "BioSpectrum India Healthcare"
-  ],
+  "sourcesUsed": [],
   "segments": {
     "pharma": [],
     "providers": [],
-    "diagnostics": [
-      {
-        "id": "2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b",
-        "title": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
-        "summary": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
-        "source": "BioSpectrum India Healthcare",
-        "sourceHost": "biospectrumindia.com",
-        "region": "India",
-        "country": "India",
-        "publishedAt": "2026-11-20T18:30:00.000Z",
-        "publishedLabel": "November 21, 2026",
-        "category": "Industry Update",
-        "image": "https://www.biospectrumindia.com/uploads/articles/bbc-28879.jpg",
-        "thbAction": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention.",
-        "justIn": false,
-        "originalUrl": "https://www.biospectrumindia.com/news/16/28879/bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-biotech-sector.html",
-        "articlePath": "/article.html?issue=2026-11-15&article=2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b"
-      }
-    ],
+    "diagnostics": [],
     "healthtech": []
   },
-  "thbActions": [
-    {
-      "segment": "diagnostics",
-      "articleId": "2026-11-15-bangalore-bioinnovation-centre-announces-new-initiatives-to-strengthen-b",
-      "title": "Bangalore Bioinnovation Centre announces new initiatives to strengthen biotech sector",
-      "source": "BioSpectrum India Healthcare",
-      "solution": "THB Diagnostics CRM",
-      "action": "Pitch THB's diagnostics CRM to help labs manage doctor outreach, collection-center expansion, and B2B referral relationships while improving conversion and retention."
-    }
-  ]
+  "thbActions": []
 }

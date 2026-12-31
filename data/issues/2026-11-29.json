@@ -5,15 +5,16 @@
   "startDate": "2026-11-28T18:30:00.000Z",
   "endDate": "2026-12-04T18:30:00.000Z",
   "status": "published",
-  "updatedAt": "2026-12-31T12:36:53.521Z",
+  "updatedAt": "2026-12-31T20:39:34.698Z",
   "coverage": {
-    "pharma": 2,
+    "pharma": 3,
     "providers": 0,
     "diagnostics": 0,
     "healthtech": 0
   },
   "sourcesUsed": [
-    "Janssen India Media"
+    "Janssen India Media",
+    "Lupin Updates"
   ],
   "segments": {
     "pharma": [
@@ -50,6 +51,23 @@
         "justIn": false,
         "originalUrl": "https://www.jnj.com/media-center/press-releases/johnson-johnson-announces-positive-topline-results-for-investigational-bispecific-antibody-jnj-7528-in-atopic-dermatitis",
         "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-johnson-and-johnson-announces-positive-topline-results-for-investigation"
+      },
+      {
+        "id": "2026-11-29-stocks-in-news-tata-steel-apl-apollo-tubes-bpcl-dalmia-bharat-zeel-and-l",
+        "title": "Stocks in news: Tata Steel, APL Apollo Tubes, BPCL, Dalmia Bharat, ZEEL and Lupin",
+        "summary": "Indian equities experienced a downturn following a four-week rally amidst rising crude oil prices and a weaker rupee. The Nifty 50 index closed lower at 25,607, facing resistance at the 26,000 mark. Key corporate developments included Tata Steel's board...",
+        "source": "Lupin Updates",
+        "sourceHost": "economictimes.indiatimes.com",
+        "region": "India",
+        "country": "India",
+        "publishedAt": "2026-11-30T00:30:00.000Z",
+        "publishedLabel": "November 30, 2026",
+        "category": "Industry Update",
+        "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-167542,resizemode-75,msid-136277906/markets/stocks/news/stocks-in-news-tata-steel-apl-apollo-tubes-bpcl-dalmia-bharat-zeel-and-lupin.jpg",
+        "thbAction": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East.",
+        "justIn": false,
+        "originalUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-in-news-tata-steel-apl-apollo-tubes-bpcl-dalmia-bharat-zeel-and-lupin/articleshow/136277906.cms",
+        "articlePath": "/article.html?issue=2026-11-29&article=2026-11-29-stocks-in-news-tata-steel-apl-apollo-tubes-bpcl-dalmia-bharat-zeel-and-l"
       }
     ],
     "providers": [],
@@ -70,6 +88,14 @@
       "articleId": "2026-11-29-johnson-and-johnson-announces-positive-topline-results-for-investigation",
       "title": "Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis",
       "source": "Janssen India Media",
+      "solution": "THB Pharma CRM",
+      "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
+    },
+    {
+      "segment": "pharma",
+      "articleId": "2026-11-29-stocks-in-news-tata-steel-apl-apollo-tubes-bpcl-dalmia-bharat-zeel-and-l",
+      "title": "Stocks in news: Tata Steel, APL Apollo Tubes, BPCL, Dalmia Bharat, ZEEL and Lupin",
+      "source": "Lupin Updates",
       "solution": "THB Pharma CRM",
       "action": "Position THB's pharma CRM and omnichannel HCP engagement workflows to support launch planning, KAM orchestration, and compliant follow-up across India and the Middle East."
     }
